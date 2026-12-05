@@ -1,0 +1,993 @@
+{
+  "schemaVersion": 1,
+  "version": "2026.12.05-1",
+  "checkedAt": "2026-12-05",
+  "note": "Карточки документов вкладки «Документы» (план 18): где и как получить, как подавать, что проверить, что ещё известно. Только fast track (D127), без строк «для красоты» (D133). Движок файл не читает. Числа, по которым считаются окна и цена — срок действия, рабочие дни, стоимость (`validityMonths`, `typicalWorkingDays`, `costEUR`), — остаются в rules.v1.json; карточка их не повторяет. Метку точности приложение ставит по `confidence`: probable — «По опыту заявителей, уточнить у юриста»; сайты-гиды как источник не показываем (D132). Тексты обезличены (D77); вычитка — с Олесей (D119). Срок «заказать до» ждёт q31 (q57 отвечен 16.11); вопросы-проверки — q49.",
+  "blocks": {
+    "foreignPublicDocument": [
+      {
+        "id": "fpd-translation",
+        "kind": "submit",
+        "title": {
+          "ru": "Перевод",
+          "uk": "Переклад",
+          "en": "Translation"
+        },
+        "subtitle": {
+          "ru": "На греческий или английский",
+          "uk": "Грецькою або англійською",
+          "en": "Into Greek or English"
+        },
+        "text": {
+          "ru": "Официальный перевод нужен, если документ не на греческом и не на английском.\n\n**Кто переводит**: присяжный переводчик из реестра Кипра, консульство страны, которая выдала документ, или её госорган.",
+          "uk": "Офіційний переклад потрібен, якщо документ не грецькою й не англійською.\n\n**Хто перекладає**: присяжний перекладач із реєстру Кіпру, консульство країни, що видала документ, або її державний орган.",
+          "en": "An official translation is needed for a document not in Greek or English.\n\n**Who translates**: a sworn translator on the Cyprus register, the consulate of the issuing country or a government department of that country."
+        },
+        "confidence": "confirmed",
+        "sourceIds": [
+          "MOI-M127",
+          "MIGRATION-RATIFICATION",
+          "PIO-TRANSLATORS"
+        ],
+        "note": "MOI-M127: documents «must be duly certified and translated»; MIGRATION-RATIFICATION: translation by sworn translators, a consular authority or a government department of the issuing country; PIO-TRANSLATORS: the Register of Sworn Translators. Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows). Subtitle on 2026-11-21 (Design)."
+      },
+      {
+        "id": "fpd-apostille",
+        "kind": "submit",
+        "title": {
+          "ru": "Апостиль или заверение",
+          "uk": "Апостиль або засвідчення",
+          "en": "Apostille or certification"
+        },
+        "subtitle": {
+          "ru": "В стране выдачи",
+          "uk": "У країні видачі",
+          "en": "In the issuing country"
+        },
+        "text": {
+          "ru": "**Из стран Гаагской конвенции** — с апостилем.\n\n**Из стран вне конвенции** — с дипломатическим заверением. Копии заверяют так же.",
+          "uk": "**З країн Гаазької конвенції** — з апостилем.\n\n**З країн поза конвенцією** — із дипломатичним засвідченням. Копії засвідчують так само.",
+          "en": "**From Hague Convention countries**, an apostille.\n\n**From non-Convention countries**, diplomatic certification. Copies are certified the same way."
+        },
+        "confidence": "confirmed",
+        "sourceIds": [
+          "MIGRATION-RATIFICATION"
+        ],
+        "note": "Q32 closed 2026-11-16: the states a bilateral treaty may exempt are in translations.bilateralExemptionStates (probable). The card still asks for the apostille and does not name them: Cyprus says «In practice, the Apostille Convention is preferred» (HCCH-CY-APOSTILLE-2021), and an apostilled document is always accepted. Partner practice 2026-11-16 (q80): Russia without an apostille, Ukraine and Belarus with one — fpd-apostille-practice (probable). Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows). Subtitle on 2026-11-21 (Design)."
+      },
+      {
+        "id": "fpd-apostille-where",
+        "kind": "where",
+        "text": {
+          "ru": "Апостиль ставят в стране, которая выдала документ. Сам апостиль не истекает — срок бывает только у документа.",
+          "uk": "Апостиль ставлять у країні, яка видала документ. Сам апостиль не спливає — строк буває лише в документа.",
+          "en": "The apostille is issued in the country that issued the document. The apostille itself doesn’t expire; only the document can."
+        },
+        "confidence": "confirmed",
+        "sourceIds": [
+          "HCCH-APOSTILLE-HB-2023"
+        ],
+        "note": "Apostille Handbook (2023), paras 28 and 306; the Competent Authority of the State of origin issues it (Convention arts 3, 6)."
+      },
+      {
+        "id": "fpd-apostille-practice",
+        "kind": "tip",
+        "text": {
+          "ru": "**Документы из России** принимают без апостиля: это позволяет договор Кипра с Россией о правовой помощи.\n\n**Остальные страны** — с апостилем, например Украина, Беларусь, Казахстан, Армения.\n\n**Вне Гаагской конвенции**, как Иордания, — дипломатическое заверение вместо апостиля.",
+          "uk": "**Документи з Росії** приймають без апостиля: це дозволяє договір Кіпру з Росією про правову допомогу.\n\n**Решта країн** — з апостилем, наприклад Україна, Білорусь, Казахстан, Вірменія.\n\n**Поза Гаазькою конвенцією**, як Йорданія, — дипломатичне засвідчення замість апостиля.",
+          "en": "**Documents from Russia** are accepted without an apostille under the Cyprus–Russia legal assistance treaty.\n\n**All other countries** need an apostille — for example, Ukraine, Belarus, Kazakhstan or Armenia.\n\n**Outside the Hague Convention**, as with Jordan, diplomatic certification replaces the apostille."
+        },
+        "confidence": "probable",
+        "sourceIds": [
+          "PARTNER-PRACTICE-2026",
+          "HCCH-CY-APOSTILLE-2021",
+          "HCCH-APOSTILLE-STATUS"
+        ],
+        "note": "Partner practice, 2026-11-16 (q80): Russia without an apostille, Ukraine and Belarus with one. Owner 22.11.2026: the rule for all countries — Russia without, the others with an apostille. Cyprus lists treaties with Russia, Ukraine, Belarus and Georgia (rules translations.bilateralExemptionStates) but says it prefers the apostille (HCCH-CY-APOSTILLE-2021); in practice it is asked for Ukraine and Belarus, so for every country but Russia the card asks for the apostille — an apostilled document is always accepted (Georgia and EU public documents under Regulation 2016/1191 may be exempt, not named on purpose). Hague parties checked on the HCCH status table (HCCH-APOSTILLE-STATUS, last update 30.06.2026, read 2026-11-22): Ukraine, Belarus, Kazakhstan, Armenia are parties; Cyprus objected to no accession (A** of Azerbaijan, Kyrgyzstan, Tajikistan, Uzbekistan, India, China: objections by others only). Jordan is not a party — diplomatic certification (fpd-apostille, MIGRATION-RATIFICATION). Owner 22.11 also asked for bold on the key parts: a view change, waits for the markup agreed with Design. 22.11.2026, Design's board audit: «из остальных стран» (all but Russia), because fpd-apostille next to it uses «из других стран» for countries outside the Hague Convention."
+      },
+      {
+        "id": "fpd-ussr",
+        "kind": "tip",
+        "text": {
+          "ru": "Свидетельство, выданное ещё в СССР, лучше заменить дубликатом из страны, где хранится запись, и переводить уже дубликат — с апостилем, если он нужен документам этой страны.",
+          "uk": "Свідоцтво, видане ще в СРСР, краще замінити дублікатом із країни, де зберігається запис, і перекладати вже дублікат — з апостилем, якщо він потрібен документам цієї країни.",
+          "en": "A certificate issued back in the USSR is best replaced with a duplicate from the country that keeps the record; translate the duplicate, with an apostille if that country’s documents need one."
+        },
+        "confidence": "probable",
+        "sourceIds": [
+          "PARTNER-PRACTICE-2026"
+        ],
+        "note": "Partner practice, 2026-11-16 (q80): for certificates from the former Soviet republics people are advised to get a duplicate, apostille it and only then translate it."
+      }
+    ]
+  },
+  "cards": [
+    {
+      "documentId": "criminal_record_cy",
+      "facts": [
+        {
+          "id": "crcy-where",
+          "kind": "where",
+          "title": {
+            "ru": "Полиция Кипра",
+            "uk": "Поліція Кіпру",
+            "en": "Cyprus Police"
+          },
+          "subtitle": {
+            "ru": "Онлайн или лично",
+            "uk": "Онлайн або особисто",
+            "en": "Online or in person"
+          },
+          "text": {
+            "ru": "Онлайн через DIGIPOL с подтверждённым CY Login или лично в районном отделе выдачи справок. Иностранцам к заявке — ВНЖ и паспорт.",
+            "uk": "Онлайн через DIGIPOL з підтвердженим CY Login або особисто в районному відділі видачі довідок. Іноземцям до заяви — посвідка і паспорт.",
+            "en": "Online via DIGIPOL with a verified CY Login, or in person at the district certificate office. Foreign nationals attach their residence permit and passport."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "POLICE-CRIMINAL-CERT",
+            "POLICE-PCR"
+          ],
+          "note": "Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows). Subtitle on 2026-11-21 (Design). Owner 22.11.2026 («Да, добавить»): the second sentence. The DIGIPOL application page (POLICE-CRIMINAL-CERT, read 2026-11-22): «If you are a foreign national, you must attach: Valid Residence Permit of the Republic of Cyprus; Identity Card or Passport of your country of nationality». The paper form asks the same (passport and residence document)."
+        },
+        {
+          "id": "crcy-who",
+          "kind": "where",
+          "title": {
+            "ru": "Кому выдают",
+            "uk": "Кому видають",
+            "en": "Who can get it"
+          },
+          "text": {
+            "ru": "Справку выдают иностранцам, которые законно живут на Кипре не меньше шести месяцев.",
+            "uk": "Довідку видають іноземцям, які законно живуть на Кіпрі не менше шести місяців.",
+            "en": "It is issued to foreigners living lawfully in Cyprus for at least six months."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "POLICE-PCR"
+          ],
+          "note": "Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows). 22.11.2026 (D267, Design): a full sentence in an item ends with a period, even a single one; a short fragment without a verb does not (D166)."
+        },
+        {
+          "id": "crcy-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "К заявлению — оригинал",
+            "uk": "До заяви — оригінал",
+            "en": "The original goes with the application"
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-DOCS"
+          ],
+          "note": "M127 list, item 2. Validity 6 months — rules documents[criminal_record_cy].validityMonths."
+        },
+        {
+          "id": "crcy-time",
+          "kind": "tip",
+          "text": {
+            "ru": "Онлайн или лично — разницы нет. Справка бывает готова в тот же день, а бывает — через две недели.",
+            "uk": "Онлайн чи особисто — різниці немає. Довідка буває готова того ж дня, а буває — через два тижні.",
+            "en": "Online or in person makes no difference. The certificate can be ready the same day or take two weeks."
+          },
+          "confidence": "probable",
+          "sourceIds": [
+            "PARTNER-PRACTICE-2026"
+          ],
+          "note": "Partner practice, 2026-11-16 (q83): two weeks is the longest she saw (in person); the cause is not known. Official 3 working days — rules typicalWorkingDays."
+        }
+      ]
+    },
+    {
+      "documentId": "means",
+      "facts": [
+        {
+          "id": "means-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "Подтверждение дохода — например, расчётные листы, трудовой договор, соцстрах, подоходный налог, банковские выписки",
+            "uk": "Підтвердження доходу — наприклад, розрахункові листи, трудовий договір, соцстрах, податок на доходи, банківські виписки",
+            "en": "Proof of income — for example payslips, the employment contract, social insurance, income tax, bank statements"
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-DOCS"
+          ],
+          "note": "M127 list, item 12."
+        },
+        {
+          "id": "means-si",
+          "kind": "where",
+          "title": {
+            "ru": "Выписка из соцстраха",
+            "uk": "Виписка із соцстраху",
+            "en": "Social insurance statement"
+          },
+          "subtitle": {
+            "ru": "Онлайн на gov.cy",
+            "uk": "Онлайн на gov.cy",
+            "en": "Online on gov.cy"
+          },
+          "text": {
+            "ru": "Услуга «Social Insurance Account Statement», вход с подтверждённым CY Login. В ней все взносы или взносы за один год; для официальных целей она тоже годится.",
+            "uk": "Послуга «Social Insurance Account Statement», вхід із підтвердженим CY Login. У ній усі внески або внески за один рік; для офіційних цілей вона теж годиться.",
+            "en": "The “Social Insurance Account Statement” service; logging in needs a verified CY Login. It shows all contributions or those of one year and can be used for official purposes."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "GOVCY-SI-STATEMENT"
+          ],
+          "note": "Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows). Subtitle on 2026-11-21 (Design)."
+        },
+        {
+          "id": "means-si-cert",
+          "kind": "where",
+          "title": {
+            "ru": "Справка о взносах",
+            "uk": "Довідка про внески",
+            "en": "Certificate of social contributions"
+          },
+          "subtitle": {
+            "ru": "Письмом или лично",
+            "uk": "Листом або особисто",
+            "en": "By email or in person"
+          },
+          "text": {
+            "ru": "Справку — certificate of social contributions — запрашивают **письмом** в соцстрах своего района.",
+            "uk": "Довідку — certificate of social contributions — запитують **листом** до соцстраху свого району.",
+            "en": "It is requested **by email** from the social insurance office of the district."
+          },
+          "list": [
+            {
+              "text": {
+                "ru": "Никосия",
+                "uk": "Нікосія",
+                "en": "Nicosia"
+              },
+              "email": "veveosisnic@sid.mlsi.gov.cy"
+            },
+            {
+              "text": {
+                "ru": "Лимасол",
+                "uk": "Лімасол",
+                "en": "Limassol"
+              },
+              "email": "veveosislim@sid.mlsi.gov.cy"
+            },
+            {
+              "text": {
+                "ru": "Ларнака",
+                "uk": "Ларнака",
+                "en": "Larnaca"
+              },
+              "email": "veveosislca@sid.mlsi.gov.cy"
+            },
+            {
+              "text": {
+                "ru": "Пафос",
+                "uk": "Пафос",
+                "en": "Paphos"
+              },
+              "email": "veveosispaphos@sid.mlsi.gov.cy"
+            },
+            {
+              "text": {
+                "ru": "Фамагуста",
+                "uk": "Фамагуста",
+                "en": "Famagusta"
+              },
+              "email": "veveosisammocho@sid.mlsi.gov.cy"
+            }
+          ],
+          "textAfter": {
+            "ru": "Или **лично** в центре обслуживания граждан (ΚΕΠ).",
+            "uk": "Або **особисто** в центрі обслуговування громадян (ΚΕΠ).",
+            "en": "Or **in person** at a Citizen Service Centre (ΚΕΠ)."
+          },
+          "confidence": "probable",
+          "sourceIds": [
+            "PARTNER-PRACTICE-2026"
+          ],
+          "note": "Partner practice, 2026-11-16 (q57). The addresses are not on an official page we could open (the Social Insurance site search found none), so probable. The online account statement (means-si) is a different document. Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows). District offices as list[] — one line each with its address (plain text in MVP, handoff 18). Subtitle on 2026-11-21 (Design)."
+        },
+        {
+          "id": "means-tax",
+          "kind": "where",
+          "title": {
+            "ru": "Налоговые декларации",
+            "uk": "Податкові декларації",
+            "en": "Tax returns"
+          },
+          "subtitle": {
+            "ru": "Онлайн в TAXISnet",
+            "uk": "Онлайн у TAXISnet",
+            "en": "Online in TAXISnet"
+          },
+          "text": {
+            "ru": "Это портал Налогового департамента; для входа нужна регистрация в TAXISnet.",
+            "uk": "Це портал Податкового департаменту; для входу потрібна реєстрація в TAXISnet.",
+            "en": "It is the Tax Department portal; logging in needs a TAXISnet registration."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "GOVCY-TAXISNET"
+          ],
+          "note": "Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows). Subtitle on 2026-11-21 (Design). 22.11.2026 (D267, Design): a full sentence in an item ends with a period, even a single one; a short fragment without a verb does not (D166)."
+        },
+        {
+          "id": "means-years",
+          "kind": "tip",
+          "text": {
+            "ru": "Налоги и соцстрах берут за 5 лет, расчётные листы и банковские выписки — за последний год. Срок нигде не закреплён.",
+            "uk": "Податки й соцстрах беруть за 5 років, розрахункові листи й банківські виписки — за останній рік. Строк ніде не закріплено.",
+            "en": "Taxes and social insurance are taken for 5 years, payslips and bank statements for the last year. No rule sets these periods."
+          },
+          "confidence": "probable",
+          "sourceIds": [
+            "FRIEND-GUIDE-FT",
+            "PARTNER-PRACTICE-2026"
+          ],
+          "note": "Same as rules documents[means].depth.naturalisation. Partner 2026-11-16 (q57): 5 years for social insurance and tax returns, «нигде не регламентировано, по опыту»."
+        }
+      ]
+    },
+    {
+      "documentId": "newspaper_notice",
+      "facts": [
+        {
+          "id": "news-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "Два объявления подряд в ежедневной газете о том, что подано заявление о натурализации. К заявлению — копии объявлений.",
+            "uk": "Два оголошення поспіль у щоденній газеті про те, що подано заяву про натуралізацію. До заяви — копії оголошень.",
+            "en": "Two consecutive notices in a daily newspaper saying the naturalisation application has been filed. Copies of the notices go with the application."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-DOCS"
+          ],
+          "note": "M127 list, item 8."
+        },
+        {
+          "id": "news-text",
+          "kind": "where",
+          "title": {
+            "ru": "Текст объявления",
+            "uk": "Текст оголошення",
+            "en": "Notice text"
+          },
+          "subtitle": {
+            "ru": "В бланке M127",
+            "uk": "У бланку M127",
+            "en": "In the M127 form"
+          },
+          "text": {
+            "ru": "Раздел «Δημοσιεύματα»: кто подал заявление, где живёт и куда писать тем, кто знает причину отказать",
+            "uk": "Розділ «Δημοσιεύματα»: хто подав заяву, де живе і куди писати тим, хто знає причину відмовити",
+            "en": "Section «Δημοσιεύματα»: who has applied, where they live, and where anyone who knows a reason to refuse can write"
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-FORM"
+          ],
+          "note": "spec/research/45, page 4 of the form. Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows). Subtitle on 2026-11-21 (Design)."
+        },
+        {
+          "id": "news-order",
+          "kind": "where",
+          "title": {
+            "ru": "Заказать объявление",
+            "uk": "Замовити оголошення",
+            "en": "Order the notice"
+          },
+          "subtitle": {
+            "ru": "Письмом в газету",
+            "uk": "Листом до газети",
+            "en": "By email to a newspaper"
+          },
+          "text": {
+            "ru": "Нужна ежедневная газета.",
+            "uk": "Потрібна щоденна газета.",
+            "en": "It has to be a daily newspaper."
+          },
+          "list": [
+            {
+              "text": "Alithia",
+              "email": "news@alfamedia.press.cy"
+            },
+            {
+              "text": "Cyprus Mail",
+              "hint": {
+                "ru": "на английском",
+                "uk": "англійською",
+                "en": "in English"
+              },
+              "email": "mail@cyprus-mail.com"
+            },
+            {
+              "text": "Haravgi",
+              "email": "haravgi@dialogos.com.cy"
+            },
+            {
+              "text": "O Phileleftheros",
+              "email": "mailbox@phileleftheros.com"
+            },
+            {
+              "text": "Politis",
+              "email": "info@politis-news.com"
+            }
+          ],
+          "textAfter": {
+            "ru": "В ответ присылают счёт, затем сообщают дни публикации.",
+            "uk": "У відповідь надсилають рахунок, потім повідомляють дні публікації.",
+            "en": "They reply with an invoice, then give the publication days."
+          },
+          "confidence": "probable",
+          "sourceIds": [
+            "PARTNER-PRACTICE-2026"
+          ],
+          "note": "Partner practice, 2026-11-16 (q57). Cost — rules documents[newspaper_notice].costEUR (about €50, probable); the card does not repeat it. Split into text, contacts[] and textAfter on 2026-11-16 (Design, board 7 of plan 18): the app lists the papers with their addresses (plain text in MVP, handoff 18). Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows). contacts[] became list[] (name → text). Subtitle on 2026-11-21 (Design)."
+        },
+        {
+          "id": "news-buy",
+          "kind": "where",
+          "title": {
+            "ru": "Купить газету",
+            "uk": "Купити газету",
+            "en": "Buy the paper"
+          },
+          "subtitle": {
+            "ru": "В дни публикации",
+            "uk": "У дні публікації",
+            "en": "On the publication days"
+          },
+          "text": {
+            "ru": "Например, в ближайшем киоске. Объявление набрано мелко — на копии его удобно выделить маркером.",
+            "uk": "Наприклад, у найближчому кіоску. Оголошення надруковане дрібно — на копії його зручно виділити маркером.",
+            "en": "For example, at the nearest kiosk. The notice is printed small, so it helps to highlight it on the copy with a marker."
+          },
+          "confidence": "probable",
+          "sourceIds": [
+            "CYFASTTRACK-DOCS"
+          ],
+          "note": "Owner 2026-11-18 at the Documents show: say where to buy the issue. The guide says to buy the issues and copy the page, the notice highlighted with a marker; where to buy it does not say — «for example at the nearest kiosk» is general knowledge, not a rule. Copies of the notices are on the M127 list (news-submit); the date on the copy — news-age. Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows). Subtitle on 2026-11-21 (Design)."
+        },
+        {
+          "id": "news-age",
+          "kind": "tip",
+          "text": {
+            "ru": "На копии страницы должна быть видна дата выпуска.",
+            "uk": "На копії сторінки має бути видно дату випуску.",
+            "en": "The issue date must be visible on the copy of the page."
+          },
+          "confidence": "probable",
+          "sourceIds": [
+            "PARTNER-PRACTICE-2026"
+          ],
+          "note": "Partner practice, 29.10.2026 (spec/research/48). Newspapers, price and order — news-order and costEUR (q57, 16.11). Validity is open in rules (Q6). 2026-11-18: «no older than a month» moved to rules documents[newspaper_notice].validityMonths (window and documents.card.why.validity say it); the tip keeps only the date on the copy."
+        }
+      ]
+    },
+    {
+      "documentId": "birth_certificate",
+      "blocks": [
+        "foreignPublicDocument"
+      ],
+      "facts": [
+        {
+          "id": "birth-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "К заявлению — оригинал",
+            "uk": "До заяви — оригінал",
+            "en": "The original goes with the application"
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-DOCS"
+          ],
+          "note": "M127 list, item 1. The untitled first paragraph above the item rows (2026-11-21, Design)."
+        }
+      ]
+    },
+    {
+      "documentId": "marriage_certificate",
+      "blocks": [
+        "foreignPublicDocument"
+      ],
+      "facts": [
+        {
+          "id": "marriage-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "Свидетельство о браке или соглашение о зарегистрированном партнёрстве",
+            "uk": "Свідоцтво про шлюб або угода про зареєстроване партнерство",
+            "en": "Marriage certificate or civil partnership agreement"
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-DOCS"
+          ],
+          "note": "M127 list, item 4; only where applicable (rules appliesIf). The untitled first paragraph above the item rows (2026-11-21, Design)."
+        }
+      ]
+    },
+    {
+      "documentId": "photos_certified",
+      "facts": [
+        {
+          "id": "photos-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "Две недавние фотографии паспортного размера, заверенные мухтаром — главой общины",
+            "uk": "Дві нещодавні фотографії паспортного розміру, засвідчені мухтаром — головою громади",
+            "en": "Two recent passport-size photos certified by the community leader (mukhtar)"
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-DOCS"
+          ],
+          "note": "M127 list, item 14: «certified by the Community Leader»."
+        },
+        {
+          "id": "photos-mukhtar",
+          "kind": "where",
+          "text": {
+            "ru": "**Где найти** — мухтар есть у каждой общины, в городах — у каждого района; своего подскажут хозяин жилья или соседи.\n\n**Запись** не нужна, фото заверяют сразу.\n\n**Плата** — обычно добровольный взнос.",
+            "uk": "**Де знайти** — мухтар є в кожній громаді, у містах — у кожному районі; свого підкажуть господар житла або сусіди.\n\n**Запис** не потрібен, фото засвідчують одразу.\n\n**Плата** — зазвичай добровільний внесок.",
+            "en": "**Where to find one**: every community has a mukhtar; in towns, every quarter does. The landlord or neighbours can tell which one is yours.\n\n**No appointment** is needed; the photos are certified on the spot.\n\n**Payment** is usually a donation."
+          },
+          "confidence": "probable",
+          "sourceIds": [
+            "PARTNER-PRACTICE-2026",
+            "CARITAS-MUKHTAR-2026"
+          ],
+          "note": "Partner practice, 2026-11-12 and 2026-11-16 (q83): by quarter in towns, no appointment, donation, on the spot. Caritas Cyprus: no central registry of mukhtars, ask the landlord or neighbours; district lists exist for Nicosia, Limassol and Larnaca only."
+        },
+        {
+          "id": "photos-how",
+          "kind": "tip",
+          "text": {
+            "ru": "Мухтар ставит печать и подпись на обороте фотографий.",
+            "uk": "Мухтар ставить печатку й підпис на звороті фотографій.",
+            "en": "The mukhtar stamps and signs the back of the photos."
+          },
+          "confidence": "probable",
+          "sourceIds": [
+            "FRIEND-GUIDE-FT"
+          ],
+          "note": "Guide retold in spec/research/51. Where to find the mukhtar, appointment and payment — photos-mukhtar (q83, 16.11). 22.11.2026 (D267, Design): a full sentence in an item ends with a period, even a single one; a short fragment without a verb does not (D166)."
+        }
+      ]
+    },
+    {
+      "documentId": "travel_log",
+      "facts": [
+        {
+          "id": "travel-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "Копии страниц паспорта со штампами въезда и выезда и подробная таблица въездов на Кипр и выездов с Кипра",
+            "uk": "Копії сторінок паспорта зі штампами в’їзду та виїзду і докладна таблиця в’їздів на Кіпр і виїздів з Кіпру",
+            "en": "Copies of the passport pages with entry and exit stamps and a detailed table of arrivals to and departures from Cyprus"
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-DOCS"
+          ],
+          "note": "M127 list, items 6 and 7: «Copies of passport pages with arrival and departure stamps.» «Detailed record of arrivals and departures to and from Cyprus.»"
+        },
+        {
+          "id": "travel-form",
+          "kind": "where",
+          "text": {
+            "ru": "В самом бланке M127, раздел V, — страны, где человек был за время жизни на Кипре: страна и даты «с» и «по». Цель поездки бланк не спрашивает.",
+            "uk": "У самому бланку M127, розділ V, — країни, де людина була за час життя на Кіпрі: країна та дати «з» і «по». Мету поїздки бланк не запитує.",
+            "en": "The M127 form itself, section V, lists the countries visited while living in Cyprus: the country and the “from” and “to” dates. The form does not ask the purpose of the trip."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-FORM"
+          ],
+          "note": "Form re-read 2026-11-11 (spec/research/54, section 3): «Κατά το άνω διάστημα διαμονής μου, επεσκέφθην τας ακολούθους χώρας:» — «Όνομα χώρας | Από | Έως». The form period is eight years (1967 wording, spec/research/45). Country names in the app — spec/research/53."
+        }
+      ]
+    },
+    {
+      "documentId": "passport",
+      "facts": [
+        {
+          "id": "passport-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "Копия действующего заграничного паспорта.\n\n**Нет паспорта** — например, у человека без гражданства: список M127 разрешает вместо него другой проездной документ.\n\n**Копии страниц со штампами** въезда и выезда — отдельный пункт списка (см. «Штампы въезда/выезда + таблица поездок»).",
+            "uk": "Копія чинного закордонного паспорта.\n\n**Немає паспорта** — наприклад, в особи без громадянства: список M127 дозволяє замість нього інший проїзний документ.\n\n**Копії сторінок зі штампами** в’їзду та виїзду — окремий пункт списку (див. «Штампи в’їзду/виїзду + таблиця поїздок»).",
+            "en": "A copy of a valid passport.\n\n**No passport**, for example for a stateless person: the M127 list accepts another travel document instead.\n\n**Stamped pages**: copies of the pages with entry and exit stamps are a separate item on the list (see “Entry/exit stamps + travel table”)."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-DOCS"
+          ],
+          "note": "M127 list, item 5: «Copy of valid passport or other travel document.» 5.12.2026: the words split in two (owner at the plan 09 board: «А что за „другой проездной документ“?»): RU and UA name the foreign passport («заграничный», «закордонний») — an internal passport is not a travel document; the other travel document is for those without a national passport, the stateless person is only an example, the meaning of item 5 is unchanged. Item 6 (stamps) is the travel_log card. Passport validity rules stay in rules documents[passport].validity (probable) and are not repeated here."
+        }
+      ]
+    },
+    {
+      "documentId": "residence_permit_history",
+      "facts": [
+        {
+          "id": "permit-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "Копия действующего ВНЖ",
+            "uk": "Копія чинної посвідки на проживання",
+            "en": "A copy of the valid residence permit"
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-DOCS"
+          ],
+          "note": "M127 list, item 3: «Copy of valid residence permit.» Copies of earlier permits are named in no official list (rules documents[residence_permit_history].note). The copy of the main applicant's ARC with the BCS mark, which a spouse attaches, is in the qualifying_company_proof card (qcp-bcs)."
+        }
+      ]
+    },
+    {
+      "documentId": "accommodation",
+      "facts": [
+        {
+          "id": "accommodation-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "Подтверждение места жительства. В списке названы, например:\n\n**Своё жильё** — title deed или договор купли-продажи и квитанции об оплате.\n\n**Аренда** — договор аренды и квитанции об оплате аренды.\n\n**Коммунальные услуги** — квитанции об оплате.\n\nОригинал или копия в списке не указаны.",
+            "uk": "Підтвердження місця проживання. У списку названо, наприклад:\n\n**Власне житло** — title deed або договір купівлі-продажу та квитанції про оплату.\n\n**Оренда** — договір оренди та квитанції про оплату оренди.\n\n**Комунальні послуги** — квитанції про оплату.\n\nОригінал чи копія в списку не зазначені.",
+            "en": "Proof of residence. The list names, for example:\n\n**Own home**: a title deed, or a purchase agreement and payment receipts.\n\n**Rental**: a rental agreement and rent payment receipts.\n\n**Utilities**: payment receipts.\n\nThe list does not say original or copy."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-DOCS"
+          ],
+          "note": "M127 list, item 11 («such as»): owning a home is not the only way. Stamp duty on contracts is in rules documents[accommodation].stampDuty and is not repeated here."
+        }
+      ]
+    },
+    {
+      "documentId": "employment_contract",
+      "facts": [
+        {
+          "id": "employment-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "Трудовой договор назван в списке M127 среди примеров подтверждения дохода — наряду с расчётными листами, соцстрахом, подоходным налогом и банковскими выписками.\n\nОригинал или копия в списке не указаны.",
+            "uk": "Трудовий договір названо в списку M127 серед прикладів підтвердження доходу — поряд із розрахунковими листами, соцстрахом, податком на доходи та банківськими виписками.\n\nОригінал чи копія в списку не зазначені.",
+            "en": "The employment contract is named in the M127 list among examples of proof of income, together with payslips, social insurance, income tax and bank statements.\n\nThe list does not say original or copy."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-DOCS",
+            "MOI-M127"
+          ],
+          "note": "M127 list, item 12; MOI-M127, proof for (f). The contract term and the company rules for FIC permits are in rules documents[employment_contract].rule and are not repeated. See also the means card (means-submit)."
+        }
+      ]
+    },
+    {
+      "documentId": "qualifying_company_proof",
+      "facts": [
+        {
+          "id": "qcp-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "Справка от Business Facilitation Unit или от Миграционного департамента о том, что компания отвечает критериям решения Совета министров.\n\n**Нужна тем**, кто подаёт по ветке «зарплата плюс диплом или опыт», — так требует страница M127.",
+            "uk": "Довідка від Business Facilitation Unit або від Міграційного департаменту про те, що компанія відповідає критеріям рішення Ради міністрів.\n\n**Потрібна тим**, хто подає за гілкою «зарплата плюс диплом або досвід», — так вимагає сторінка M127.",
+            "en": "A certificate from the Business Facilitation Unit or the Migration Department confirming that the company meets the criteria of the Council of Ministers Decision.\n\n**Needed by** applicants in the “salary plus diploma or experience” branch, as the M127 page requires."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-DOCS",
+            "MOI-M127"
+          ],
+          "note": "M127 list, item 13; MOI-M127, category (2). The Decision is no. 92.018 of 15/10/2021 (M127 list). Who issues it, how to ask and the time it takes: not found in the extracts."
+        },
+        {
+          "id": "qcp-bcs",
+          "kind": "tip",
+          "text": {
+            "ru": "**Со статусом BCS** справка не нужна: так сказано в списке M127, страница M127 такого исключения не называет. По практике вместо справки принимают отметку BCS на ARC.\n\n**Супруг** прикладывает копию ARC главного заявителя с этой отметкой.\n\n**Запасной вариант** — письмо компании о том, что она входит в перечень.",
+            "uk": "**Зі статусом BCS** довідка не потрібна: так сказано у списку M127, сторінка M127 такого виключення не називає. За практикою замість довідки приймають позначку BCS на ARC.\n\n**Чоловік або дружина** додає копію ARC головного заявника з цією позначкою.\n\n**Запасний варіант** — лист компанії про те, що вона входить до переліку.",
+            "en": "**With BCS status**, the certificate is not needed: the M127 list says so, though the M127 page names no such exception. In practice the BCS mark on the ARC is accepted instead.\n\n**A spouse** attaches a copy of the main applicant’s ARC with that mark.\n\n**The fallback** is a letter from the company saying it is on the list."
+          },
+          "confidence": "probable",
+          "sourceIds": [
+            "MOI-M127-DOCS",
+            "MOI-M127",
+            "PARTNER-PRACTICE-2026"
+          ],
+          "openQuestion": "Q12",
+          "note": "Same as rules documents[qualifying_company_proof].rule.statusExemption (D97): the list and the page disagree, so probable, not confirmed. The ARC copy for the spouse and the company letter are partner practice."
+        }
+      ]
+    },
+    {
+      "documentId": "diploma",
+      "blocks": [
+        "foreignPublicDocument"
+      ],
+      "facts": [
+        {
+          "id": "diploma-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "**Диплом университета** или равноценная квалификация — один из двух вариантов для ветки по зарплате.\n\n**Второй вариант** — подтверждение опыта работы.\n\nОтдельного пункта в списке документов M127 нет, поэтому оригинал или копия официально не указаны.",
+            "uk": "**Диплом університету** або рівноцінна кваліфікація — один із двох варіантів для гілки за зарплатою.\n\n**Другий варіант** — підтвердження досвіду роботи.\n\nОкремого пункту в списку документів M127 немає, тому оригінал чи копія офіційно не зазначені.",
+            "en": "**A university diploma** or degree, or an equivalent qualification, is one of two options for the salary branch.\n\n**The other option** is proof of work experience.\n\nThe M127 document list has no separate item for it, so original or copy is not stated officially."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127"
+          ],
+          "note": "MOI-M127, category (2): «hold a university diploma or degree or an equivalent qualification, or certificates of experience in a corresponding employment position». rules documents[diploma] (oneOfGroup salary_branch_qualification). The shared block foreignPublicDocument is attached as a proposal: MOI-M127 says documents «must be duly certified and translated»; no official page was found that names the diploma specifically (master to confirm). The untitled first paragraph above the item rows (2026-11-21, Design)."
+        }
+      ]
+    },
+    {
+      "documentId": "experience_proof",
+      "facts": [
+        {
+          "id": "experience-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "Подтверждение опыта работы на соответствующей должности — вместо диплома.\n\n**Например**, налоговые декларации — их называет страница M127.\n\nОтдельного пункта в списке документов нет.",
+            "uk": "Підтвердження досвіду роботи на відповідній посаді — замість диплома.\n\n**Наприклад**, податкові декларації — їх називає сторінка M127.\n\nОкремого пункту в списку документів немає.",
+            "en": "Proof of experience in a corresponding position, in place of a diploma.\n\n**For example**, tax declarations — the M127 page names them.\n\nThe document list has no separate item for it."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127"
+          ],
+          "note": "MOI-M127, category (2): «certificates of experience in a corresponding employment position for a duration of 2 years (e.g., tax declarations)». The length of experience is in rules routes.fast_track_*.employment.salaryBranchMinExperienceYears and is not repeated."
+        },
+        {
+          "id": "experience-tax",
+          "kind": "where",
+          "text": {
+            "ru": "Налоговые декларации — в TAXISnet, портале Налогового департамента; для входа нужна регистрация в TAXISnet.",
+            "uk": "Податкові декларації — у TAXISnet, порталі Податкового департаменту; для входу потрібна реєстрація в TAXISnet.",
+            "en": "Tax returns are in TAXISnet, the Tax Department portal; logging in needs a TAXISnet registration."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "GOVCY-TAXISNET"
+          ],
+          "note": "Same page as means-tax. Only the example named on MOI-M127 (tax declarations). 22.11.2026 (D267, Design): a full sentence in an item ends with a period, even a single one; a short fragment without a verb does not (D166)."
+        }
+      ]
+    },
+    {
+      "documentId": "greek_certificate",
+      "facts": [
+        {
+          "id": "greek-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "Подходит одно из:",
+            "uk": "Підходить одне з:",
+            "en": "One of the following:"
+          },
+          "list": [
+            {
+              "text": {
+                "ru": "**Экзамен A2 или B1** — сертификат об успешной сдаче экзамена по греческому, по случаю",
+                "uk": "**Іспит A2 або B1** — сертифікат про успішне складання іспиту з грецької, за випадком",
+                "en": "**A2 or B1 exam**: a certificate of success in a Greek language exam, as applicable"
+              }
+            },
+            {
+              "text": {
+                "ru": "**Школа UCY** — сертификат Школы современного греческого Университета Кипра",
+                "uk": "**Школа UCY** — сертифікат Школи сучасної грецької Університету Кіпру",
+                "en": "**UCY school**: a certificate from the School of Modern Greek of the University of Cyprus"
+              }
+            },
+            {
+              "text": {
+                "ru": "**Средняя школа** — диплом признанного учебного заведения с греческим языком обучения",
+                "uk": "**Середня школа** — диплом визнаного навчального закладу з грецькою мовою навчання",
+                "en": "**High school**: a diploma from a recognised institution where Greek is the main language of instruction"
+              }
+            },
+            {
+              "text": {
+                "ru": "**Университет** — академическая степень по программе на греческом",
+                "uk": "**Університет** — академічний ступінь за програмою грецькою",
+                "en": "**University**: an academic degree in a programme taught in Greek"
+              }
+            }
+          ],
+          "textAfter": {
+            "ru": "Оригинал или копия в списке не указаны.",
+            "uk": "Оригінал чи копія в списку не зазначені.",
+            "en": "The list does not say original or copy."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-DOCS"
+          ],
+          "note": "M127 list, item 9. Which level applies is in rules routes.*.language; the alternatives are routes.*.language.exemption. Split into text, list[] and textAfter on 2026-11-21: four options, one per line."
+        },
+        {
+          "id": "greek-where-cy",
+          "kind": "where",
+          "title": {
+            "ru": "Сертификат Центра греческого языка",
+            "uk": "Сертифікат Центру грецької мови",
+            "en": "Centre for the Greek Language certificate"
+          },
+          "subtitle": {
+            "ru": "Забирают в Строволосе",
+            "uk": "Забирають у Строволосі",
+            "en": "Collected in Strovolos"
+          },
+          "text": {
+            "ru": "Сертификат по экзамену, который сдавали на Кипре через Службу экзаменов Министерства образования, присылает в экзаменационный центр Центр греческого языка (Греция).\n\n**Где забирают** — в офисе Службы в Строволосе, по кодам кандидатов (по объявлению Службы 2026 года).\n\n**Лично** — с удостоверением личности, паспортом или оригиналом ARC и кодом кандидата.\n\n**Через другого человека** — с подписанной доверенностью.",
+            "uk": "Сертифікат за іспитом, який складали на Кіпрі через Службу іспитів Міністерства освіти, надсилає до екзаменаційного центру Центр грецької мови (Греція).\n\n**Де забирають** — в офісі Служби в Строволосі, за кодами кандидатів (за оголошенням Служби 2026 року).\n\n**Особисто** — з посвідченням особи, паспортом або оригіналом ARC і кодом кандидата.\n\n**Через іншу особу** — з підписаною довіреністю.",
+            "en": "A certificate for an exam taken in Cyprus through the Examinations Service of the Ministry of Education is sent to the exam centre by the Centre for the Greek Language (Greece).\n\n**Where to collect it**: the Service’s office in Strovolos, by candidate code (the Service’s 2026 announcement).\n\n**In person**: with an ID, passport or the original ARC and the candidate code.\n\n**Through another person**: with a signed authorisation form."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOEC-GREEK-2026-CERTS",
+            "GREEK-LANGUAGE-GR-CERT"
+          ],
+          "note": "MOEC-GREEK-2026-CERTS (PDF of 11.09.2026): collection at the Examinations Service, Megaron 23, Strovolos, by candidate-code days, with ID, passport or original ARC, or by another person with the signed authorisation form. GREEK-LANGUAGE-GR-CERT: certificates are sent to the exam centres (May 2026 session). Collection days change every session; the date by which the certificate arrives is rules certificateBy and is not repeated. Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows). Subtitle on 2026-11-21 (Design)."
+        },
+        {
+          "id": "greek-where-ucy",
+          "kind": "where",
+          "title": {
+            "ru": "Сертификат Университета Кипра (UCY)",
+            "uk": "Сертифікат Університету Кіпру (UCY)",
+            "en": "University of Cyprus (UCY) certificate"
+          },
+          "subtitle": {
+            "ru": "Забирают в Никосии",
+            "uk": "Забирають у Нікосії",
+            "en": "Collected in Nicosia"
+          },
+          "text": {
+            "ru": "Его выдают после объявления результатов и забирают в Никосии по записи. Министерство внутренних дел принимает сертификаты UCY уровней A2 и B1 для натурализации.",
+            "uk": "Його видають після оголошення результатів і забирають у Нікосії за записом. Міністерство внутрішніх справ приймає сертифікати UCY рівнів A2 і B1 для натуралізації.",
+            "en": "It is issued after the results are announced and collected in Nicosia by appointment. The Ministry of the Interior accepts UCY certificates at levels A2 and B1 for naturalisation."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "UCY-GREEK-GENERAL"
+          ],
+          "note": "UCY page read in the in-app browser 2026-10-28, 2026-11-04 and 2026-11-13 (Greek version): «Certificates are issued after the announcement of the results»; collection by appointment, 65 Kallipoleos St., Nicosia; «the Ministry of the Interior accepts the certificates … at levels A2 and B1, for naturalization purposes». How to book the collection appointment is not described in the source note. Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows). Subtitle on 2026-11-21 (Design)."
+        },
+        {
+          "id": "greek-noterm",
+          "kind": "tip",
+          "text": {
+            "ru": "Срок годности греческого сертификата в списке M127 не указан — в отличие от справки о несудимости. По практике Министерство внутренних дел принимает сертификат любой давности.",
+            "uk": "Строк чинності грецького сертифіката в списку M127 не зазначено — на відміну від довідки про несудимість. За практикою Міністерство внутрішніх справ приймає сертифікат будь-якої давності.",
+            "en": "The M127 list sets no validity term for the Greek certificate, unlike the criminal record certificate. In practice the Ministry of the Interior accepts a certificate of any age."
+          },
+          "confidence": "probable",
+          "sourceIds": [
+            "PARTNER-PRACTICE-2026",
+            "MOI-M127-DOCS"
+          ],
+          "note": "Same as rules documents[greek_certificate].noValidityTerm (D213, q92, Olesya 2026-11-14; Q34 closed)."
+        }
+      ]
+    },
+    {
+      "documentId": "civic_exam_certificate",
+      "facts": [
+        {
+          "id": "civic-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "Сертификат об успешной сдаче экзамена по основам современной политической и общественной жизни Кипра с результатом не ниже проходного балла.\n\nОригинал или копия в списке не указаны.",
+            "uk": "Сертифікат про успішне складання іспиту з основ сучасного політичного й суспільного життя Кіпру з результатом не нижче прохідного балу.\n\nОригінал чи копія в списку не зазначені.",
+            "en": "A certificate of success in the evaluation exam on the basic elements of the contemporary political and social reality of Cyprus, with a result at or above the pass mark.\n\nThe list does not say original or copy."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-DOCS",
+            "MOI-M127"
+          ],
+          "note": "M127 list, item 10. The pass mark is in rules routes.*.exam.civicPassPercent and is not repeated."
+        },
+        {
+          "id": "civic-where",
+          "kind": "where",
+          "text": {
+            "ru": "Экзамен проводит Служба экзаменов Министерства образования. После объявления результатов сертификаты выдают в офисе Службы в Строволосе в дни, назначенные по кодам кандидатов.",
+            "uk": "Іспит проводить Служба іспитів Міністерства освіти. Після оголошення результатів сертифікати видають в офісі Служби в Строволосі в дні, призначені за кодами кандидатів.",
+            "en": "The exam is run by the Examinations Service of the Ministry of Education. After the results are announced, certificates are collected at the Service’s office in Strovolos on days set by candidate code."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127",
+            "MOEC-CIVIC-RESULTS-2026"
+          ],
+          "note": "MOI-M127: «conducted by the Examination Service of the Ministry of Education, Sports, and Youth». MOEC-CIVIC-RESULTS-2026 (results of 04.09.2026): collection 7–10.09.2026 in Strovolos by candidate code. Collection days change every session; what to bring is not stated in this announcement (for the Greek certificates it is, MOEC-GREEK-2026-CERTS)."
+        },
+        {
+          "id": "civic-noterm",
+          "kind": "tip",
+          "text": {
+            "ru": "Срок годности сертификата экзамена в списке M127 не указан — в отличие от справки о несудимости. По практике сертификат принимают любой давности.",
+            "uk": "Строк чинності сертифіката іспиту в списку M127 не зазначено — на відміну від довідки про несудимість. За практикою сертифікат приймають будь-якої давності.",
+            "en": "The M127 list sets no validity term for the exam certificate, unlike the criminal record certificate. In practice a certificate of any age is accepted."
+          },
+          "confidence": "probable",
+          "sourceIds": [
+            "PARTNER-PRACTICE-2026",
+            "MOI-M127-DOCS"
+          ],
+          "note": "Same as rules documents[civic_exam_certificate].noValidityTerm (D213, q92, Olesya 2026-11-14; Q34 closed)."
+        }
+      ]
+    },
+    {
+      "documentId": "application_fee_receipt",
+      "facts": [
+        {
+          "id": "fee-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "Копия квитанции об оплате сбора за подачу заявления",
+            "uk": "Копія квитанції про сплату збору за подання заяви",
+            "en": "A copy of the receipt for the application fee payment"
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-DOCS"
+          ],
+          "note": "M127 list, item 15. The amount is rules routes.*.fees.applicationEUR and is not repeated. Where and how the fee is paid: not found in the extracts. The untitled first paragraph above the item rows (2026-11-21, Design)."
+        },
+        {
+          "id": "fee-accelerated",
+          "kind": "submit",
+          "title": {
+            "ru": "Ускоренное рассмотрение",
+            "uk": "Прискорений розгляд",
+            "en": "Accelerated examination"
+          },
+          "text": {
+            "ru": "Если заявитель просит ускоренное рассмотрение, к списку добавляется копия квитанции об этой оплате.\n\n**Касается только** высококвалифицированных работников, определённых решением Совета министров, и членов их семей.",
+            "uk": "Якщо заявник просить прискорений розгляд, до списку додається копія квитанції про цю оплату.\n\n**Стосується лише** висококваліфікованих працівників, визначених рішенням Ради міністрів, та членів їхніх родин.",
+            "en": "If the applicant asks for the accelerated examination, a copy of the receipt for that payment is added to the list.\n\n**It concerns only** highly skilled employees determined by a Council of Ministers Decision, and their family members."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127-DOCS"
+          ],
+          "note": "M127 list, item 16. rules documents[application_fee_receipt].note: item 16 is deliberately not a separate document (the acceleration is optional, Q19). The master may drop this fact if the card should stay on the main receipt only. Q19 is about how the rules model this optional document, not about what item 16 says, so the fact stays confirmed without openQuestion (D16). Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows)."
+        }
+      ]
+    },
+    {
+      "documentId": "m127_form",
+      "facts": [
+        {
+          "id": "m127-submit",
+          "kind": "submit",
+          "text": {
+            "ru": "Заявление подают на бланке M127 в районной администрации (District Administration Office) вместе с документами из списка. Бланк на греческом.\n\n**Подписывают в присутствии** судьи, секретаря суда, консульского работника или другого уполномоченного лица.",
+            "uk": "Заяву подають на бланку M127 у районній адміністрації (District Administration Office) разом із документами зі списку. Бланк грецькою.\n\n**Підписують у присутності** судді, секретаря суду, консульського працівника або іншої уповноваженої особи.",
+            "en": "The application is filed on form M127 at the local District Administration Office together with the documents on the list. The form is in Greek.\n\n**Signing**: in the presence of a judge, a court registrar, a consular officer or another authorised person."
+          },
+          "confidence": "confirmed",
+          "sourceIds": [
+            "MOI-M127",
+            "MOI-M127-FORM"
+          ],
+          "note": "MOI-M127: «Applications are submitted using form M127 at the local District Administration Offices … must be signed in the presence of a Registrar»; form, section XI (spec/research/45). The form on the page is the 1967-law edition (scan of 2011). Guarantors and the section-by-section explainer are not in this fact (the explainer screen is separate, D63; guarantors are in rules documents[m127_form].rule)."
+        }
+      ]
+    }
+  ]
+}
