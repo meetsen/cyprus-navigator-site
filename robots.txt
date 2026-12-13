@@ -1,0 +1,8 @@
+# Koumbaros. All bots, including AI search and AI training, are welcome (docs/legal/27).
+# Do not add a separate group for one bot: rules of "User-agent: *" would stop applying to it.
+# /rules/ and /rules-preview/ are data files for the app, not pages for people.
+User-agent: *
+Disallow: /rules/
+Disallow: /rules-preview/
+
+Sitemap: https://koumbaros.app/sitemap.xml

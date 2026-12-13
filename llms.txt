@@ -1,0 +1,21 @@
+# Koumbaros
+
+> Koumbaros is an iPhone and Android app for Cyprus citizenship by naturalisation on the fast track: employees of companies of foreign interests and their spouses or civil partners. It shows the earliest filing date, counts days in Cyprus by the published rules and keeps the document list. Every rule has a source, a level of certainty and a check date. It is a navigator, not a lawyer. We don’t receive users’ data.
+
+Rules checked 13.12.2026, version 2026.12.13-2. The app is getting ready for release on the App Store and Google Play.
+
+## Русский
+
+- [Как мы считаем](https://koumbaros.app/ru/how-we-count/): как считаются дни на Кипре и дата подачи по fast track — правила с метками точности, три разобранных примера, источники.
+- [Главная](https://koumbaros.app/ru/): что делает приложение.
+
+## English
+
+- [How we count](https://koumbaros.app/en/how-we-count/): how days in Cyprus and the fast-track filing date are counted — rules with certainty labels, three worked examples, sources.
+- [Home](https://koumbaros.app/en/): what the app does.
+
+## Privacy, terms, support
+
+- Русский: [Политика конфиденциальности](https://koumbaros.app/ru/privacy/), [Условия использования](https://koumbaros.app/ru/terms/), [Поддержка](https://koumbaros.app/ru/support/)
+- English: [Privacy policy](https://koumbaros.app/en/privacy/), [Terms of use](https://koumbaros.app/en/terms/), [Support](https://koumbaros.app/en/support/)
+- Українська: [Політика конфіденційності](https://koumbaros.app/uk/privacy/), [Умови використання](https://koumbaros.app/uk/terms/), [Підтримка](https://koumbaros.app/uk/support/)
