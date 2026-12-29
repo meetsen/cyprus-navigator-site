@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.13-2",
+  "version": "2026.12.27-1",
   "jurisdiction": "CY",
-  "verifiedAt": "2026-12-13",
+  "verifiedAt": "2026-12-27",
   "note": "Draft. Every item with confidence 'unconfirmed' must yield needsCheck in the engine. See docs/OPEN-QUESTIONS.md. gov.cy pages were read in the in-app browser on 2026-10-19 (spec/research/43, counts as opened per D15); WebFetch gets 403 there and legacy moi.gov.cy/CRMD pages return 404. Structural fields (countsTowardKey, salaryBranchId, branches, requiredForBranch, notRequiredForStatuses) and readings are described in rules/SCHEMA.md. 1.12.2026 (2026.12.01-2): statuses student, asylum_or_protection, temporary_protection — countsSources LAW-149-2023 only; Cap.105 art. 18H (the LTR rule) and MIPMD-LTR removed from them. 1.12.2026 (2026.12.01-3): LTR-only sources out of countsSources of fic_employment, blue_card (GK-LTR), family_reunification and visitor (MIPMD-LTR); blue_card now LAW-149-2023, MOI-M127; visitor gains LAW-149-2023. 1.12.2026 (2026.12.01-4): LTR sources out of the sources of nine fast track documents (passport, residence_permit_history, criminal_record_cy, accommodation, means, marriage_certificate, greek_certificate, civic_exam_certificate, travel_log); each keeps the M127 list or another fast track source; means gains MOI-M127-DOCS (item 12). passport.validity keeps its LTR sources: no fast track source for it. 1.12.2026 (2026.12.01-5): passport.validity note — fast track needs a passport valid on the filing day (M127, item 5); the card does not show this term. 5.12.2026 (2026.12.05-1): civic exam sessions — registrationLink is the Examinations Service's standing page on how to apply (MOEC-YE-CIVIC-REGISTER); the JCC Smart payment page of the 2026 announcements shows «PAGE NOT FOUND» on 5.12.2026, outside a registration window. 5.12.2026 (2026.12.05-2): r38 — GAZETTE-4974-2023 out of countsSources of digital_nomad and pr_6_2_holder (the Gazette copy of LAW-149-2023, which both already list); r40 — GK-4WAYS merged into GK-CITIZENSHIP (one article at one address), dayCounting.residenceStartsAt cites GK-CITIZENSHIP; r42 — routes.ltr.exam.civicPassPercent 50 confirmed by the Examinations Service's page on the exam (MOEC-YE-CIVIC), Q2 closed.",
   "dayCounting": {
     "policy": {
@@ -74,7 +74,7 @@
         "VK-DAYS-2024"
       ],
       "openQuestion": "Q13",
-      "note": "AGP и EY — календарный год; юрист VK — периоды по 365 дней. Считаем оба. Основная дата — худший из двух (решение владельца 20.10.2026), вторая строка — лучший из двух (D26, D30). summaryReading — толкование для строк «Вне Кипра по годам» в шторке «Итог для анкеты», когда оба толкования дают одну дату подачи; если даты разные, строки идут по толкованию, которое держит основную дату. Это способ показать, не правило закона: бланк M127 (MOI-M127-FORM, раздел V, п. 24) считает сроки назад от подачи — 12 месяцев перед заявлением и годы перед ними, а выезды просит списком стран с датами, без деления по годам."
+      "note": "AGP и EY — календарный год; юрист VK — периоды по 365 дней. Считаем оба. Основная дата — худший из двух (решение владельца 20.10.2026), вторая строка — лучший из двух (D26, D30). summaryReading — толкование для строк «Вне Кипра по годам» в шторке «Итог для анкеты», когда оба толкования дают одну дату подачи; если даты разные, строки идут по толкованию, которое держит основную дату. Это способ показать, не правило закона: бланк M127 (MOI-M127-FORM, раздел V, п. 24) считает сроки назад от подачи — 12 месяцев перед заявлением и годы перед ними, а выезды просит списком стран с датами, без деления по годам. Якорь периодов (24.12.2026, «чёрный ящик» 07, p138): периоды «Итога для анкеты» идут назад от дня записи на подачу, если запись есть; без записи — от сегодняшнего дня; после подачи — от дня подачи. Не от нашей ранней даты: анкету заполняют к подаче, и бланк считает назад от неё. Поездки, запланированные до дня записи, входят в периоды, как в счётчике. Последний период кончается накануне дня, от которого считают («по 11 января 2027» при записи на 12 января). Точность строк — худшая из точности дней на Кипре и этого толкования (probable, «по практике»)."
     },
     "annualToleranceExcess": {
       "value": null,
@@ -245,6 +245,17 @@
         "AUDIT-TAPM-01-2025"
       ],
       "note": "Резидентам часто не ставят штамп; департамент сверяет с полицейской базой въездов и выездов. Таблица поездок к M127 — в свободной форме, все въезды и выезды с даты ARC."
+    },
+    "filingDayInCyprus": {
+      "value": true,
+      "confidence": "probable",
+      "basis": "practice",
+      "sources": [
+        "LIMASSOL-DA-APPOINTMENTS",
+        "NICOSIA-DA-APPOINTMENTS",
+        "LARNACA-DA-BOOKING"
+      ],
+      "note": "The filing day is a day in Cyprus: the applicant hands in M127 in person at the District Administration, so a day the counting treats as a day away (a day of a trip, including the departure day when departureDayCountsAsPresent is false) cannot be the filing day, whatever the trip's length, and the final 12-month window is checked at the first day in Cyprus. Sources: the M127 filing is by appointment at the District Administration — Limassol: no service without a booking, the booking only in the applicant's name (read 2026-11-21); Nicosia and Larnaca list «Αίτηση απόκτησης κυπριακής ιθαγένειας» among booked services. No official text says «in person» in so many words, hence probable/practice. The form itself may be signed before a consular officer abroad (M127 note, spec/research/45), but it is filed at the District Administration. spec/research/50-day-counting-A.md, 3a. Asked by «Продукт» 2026-12-23 for the engine (persona 06, black box D367): the engine reads it from here, not from code (CLAUDE.md rule 1)."
     }
   },
   "statusGroups": [
@@ -320,7 +331,7 @@
           "GK-WORK-PERMIT",
           "MONDAQ-FIC-2026"
         ],
-        "note": "Q8 closed 2026-11-16. The official Q&A of the Business Support Centre (BSC-QA-2022, section 3) answers «Is the €2,500 salary requirement immediately applicable for renewing current key personnel's licenses whose salary requirement is €2,000 in the present Policy?» with «No. A grace period of 5 years, until 31.12.2026, is granted to existing Key personnel»: the €2,500 threshold applies to Key Personnel renewals once the grace period ends. The policy page (MIPMD-FIC-POLICY) states only the end date; the law firms state only the end date too. No extension was found in official announcements or news up to 2026-11-16; an extension, if any, is likely announced before 31.12.2026 — recheck in mid-December."
+        "note": "Q8 closed 2026-11-16. The official Q&A of the Business Support Centre (BSC-QA-2022, section 3) answers «Is the €2,500 salary requirement immediately applicable for renewing current key personnel's licenses whose salary requirement is €2,000 in the present Policy?» with «No. A grace period of 5 years, until 31.12.2026, is granted to existing Key personnel»: the €2,500 threshold applies to Key Personnel renewals once the grace period ends. The policy page (MIPMD-FIC-POLICY) states only the end date; the law firms state only the end date too. No extension was found in official announcements or news up to 2026-11-16; an extension, if any, is likely announced before 31.12.2026 — recheck in mid-December. Rechecked 2026-12-26: the Migration Department policy page (MIPMD-FIC-POLICY, re-read in the in-app browser) still says «will continue, for the next 5 years – until 31.12.2026, to renew their residence permit at the same employer»; no extension in official pages or news found that day. So from 1.1.2027 a Key Personnel renewal needs incomeThreshold.grossMonthlyEUR. If an extension is announced, raise a new rules version the same day."
       },
       "permitMaxYears": {
         "value": 3,
@@ -381,6 +392,18 @@
         "LAW-149-2023",
         "MOI-M127"
       ],
+      "countsByKey": {
+        "fastTrack": {
+          "confidence": "confirmed",
+          "sources": [
+            "GAZETTE-4974-2023",
+            "LAW-76-2024",
+            "MOI-M127",
+            "MOI-M127-GR"
+          ],
+          "note": "r80 (24.12.2026, black box 08; wording fixed after QA the same night). Two texts, quoted: (1) the M127 page (MOI-M127, read 2026-10-21, spec/research/43) names as the first fast track category «Individuals holding temporary residence permits for the purpose of employment in companies of foreign interests, provided they belong to the categories: Director, Specialist, Key personnel» — the holders of this permit; (2) art. 111B(1) as amended by Law 149(I)/2023 (Official Gazette 4974) defines residence for naturalisation as «τη φυσική παρουσία του αλλοδαπού στη Δημοκρατία, βάσει των μεταναστευτικών διατυπώσεων που ισχύουν ανά περίπτωση» and leaves out only protection and student permits; art. 111B(2) (opening as amended by Law 76(I)/2024) sums such periods into the 3 or 4 years. The law names no permit type (GAZETTE-4974-2023 note): the count follows from (2) read with (1), and no source read reads it otherwise. Q24 stays open for years on other permits, where no source applies the count to the person of category (2) in so many words, while the M127 page defines the first category by this very permit. If a lawyer or the Ministry reads the BCS years otherwise, this goes back to probable. The common countsConfidence stays probable for the ltr and naturalisation keys (the LTR basis left countsSources on 1.12.2026; v1 is fast track only, D127). Which day the years start is a separate rule, dayCounting.residenceStartsAt (probable). The engine reads countsByKey after build 6 (rules-engine, then the app's label); until then it reads countsConfidence and countsSources for every key."
+        }
+      },
       "ownApplicant": {
         "value": "yes",
         "confidence": "confirmed",
@@ -400,9 +423,9 @@
         "uk": "Робота за наймом через Department of Labour"
       },
       "plainName": {
-        "ru": "Обычный рабочий ВНЖ — через Департамент труда",
-        "en": "Regular work permit — via the Department of Labour",
-        "uk": "Звичайна робоча посвідка — через Департамент праці"
+        "ru": "Рабочий ВНЖ через Департамент труда",
+        "en": "Work permit via the Department of Labour",
+        "uk": "Робоча посвідка через Департамент праці"
       },
       "group": "work",
       "order": 2,
@@ -450,6 +473,17 @@
         "LAW-149-2023",
         "GK-CITIZENSHIP"
       ],
+      "countsByKey": {
+        "fastTrack": {
+          "confidence": "probable",
+          "sources": [
+            "LAW-149-2023",
+            "GK-CITIZENSHIP"
+          ],
+          "openQuestion": "Q24",
+          "note": "r80 (24.12.2026, black box 08). Q24: art. 111B(2) sums lawful residence «βάσει των μεταναστευτικών διατυπώσεων» and excludes only protection and student permits (art. 111B(1)), so years on this permit count by the law's general wording (D263, plan 21); no source says it of this permit in so many words, hence probable. Unlike the BCS permit (fic_employment, confirmed), this is a count by practice: the «Почему» label of a practice rule belongs to these years. The engine reads countsByKey after build 6 (rules-engine, then the app's label); until then it reads countsConfidence and countsSources for every key."
+        }
+      },
       "ownApplicant": {
         "value": "onlyIfQualifyingEmployer",
         "confidence": "probable",
@@ -462,7 +496,7 @@
         "note": "Plan 21, D263 (22.11.2026). Employment only with the employer whose contract the Department of Labour certified; a listed company hires support staff this way. Own filing by category (2) when that employer is a listed company, salary from €2,500 and a degree or 2 years of experience. No case from practice found. spec/research/46-permit-types.md, section 10.2."
       },
       "openQuestion": "Q24",
-      "note": "2.12.2026 (r37): countsSources — LAW-149-2023 (art. 111B(2) as amended by Law 149(I)/2023 sums lawful residence; plan 21, Q24) and GK-CITIZENSHIP (the firm's citizenship article: new address, same article). GAZETTE-4974-2023 removed: a Gazette copy of the same law."
+      "note": "2.12.2026 (r37): countsSources — LAW-149-2023 (art. 111B(2) as amended by Law 149(I)/2023 sums lawful residence; plan 21, Q24) and GK-CITIZENSHIP (the firm's citizenship article: new address, same article). GAZETTE-4974-2023 removed: a Gazette copy of the same law. 26.12.2026 (D393, part В, rules 2026.12.26-1): plainName without «Обычный» / «Regular» / «Звичайна» — a newcomer on a BCS permit took «обычный рабочий ВНЖ» for her own (owner finding 26.12, spec/research/46 section 11). name is unchanged."
     },
     {
       "id": "blue_card",
@@ -698,9 +732,9 @@
         "uk": "Visitor"
       },
       "plainName": {
-        "ru": "Визитёрский ВНЖ, без права на работу",
+        "ru": "Визитёрский ВНЖ без права на работу",
         "en": "Visitor permit, no right to work",
-        "uk": "Посвідка відвідувача, без права на роботу"
+        "uk": "Посвідка відвідувача без права на роботу"
       },
       "shortName": {
         "ru": "Визитёрский ВНЖ",
@@ -775,6 +809,18 @@
         "GK-CITIZENSHIP",
         "GK-PINKSLIP"
       ],
+      "countsByKey": {
+        "fastTrack": {
+          "confidence": "probable",
+          "sources": [
+            "LAW-149-2023",
+            "GK-CITIZENSHIP",
+            "GK-PINKSLIP"
+          ],
+          "openQuestion": "Q24",
+          "note": "r80 (24.12.2026, black box 08). Q24: art. 111B(2) sums lawful residence «βάσει των μεταναστευτικών διατυπώσεων» and excludes only protection and student permits (art. 111B(1)), so years on this permit count by the law's general wording (D263, plan 21); no source says it of this permit in so many words, hence probable. Unlike the BCS permit (fic_employment, confirmed), this is a count by practice: the «Почему» label of a practice rule belongs to these years. The engine reads countsByKey after build 6 (rules-engine, then the app's label); until then it reads countsConfidence and countsSources for every key."
+        }
+      },
       "ownApplicant": {
         "value": "no",
         "confidence": "confirmed",
@@ -874,6 +920,17 @@
         "LAW-149-2023",
         "MIPMD-DN"
       ],
+      "countsByKey": {
+        "fastTrack": {
+          "confidence": "probable",
+          "sources": [
+            "LAW-149-2023",
+            "MIPMD-DN"
+          ],
+          "openQuestion": "Q24",
+          "note": "r80 (24.12.2026, black box 08). Q24: art. 111B(2) sums lawful residence «βάσει των μεταναστευτικών διατυπώσεων» and excludes only protection and student permits (art. 111B(1)), so years on this permit count by the law's general wording (D263, plan 21); no source says it of this permit in so many words, hence probable. Unlike the BCS permit (fic_employment, confirmed), this is a count by practice: the «Почему» label of a practice rule belongs to these years. The engine reads countsByKey after build 6 (rules-engine, then the app's label); until then it reads countsConfidence and countsSources for every key."
+        }
+      },
       "ownApplicant": {
         "value": "no",
         "confidence": "confirmed",
@@ -1043,6 +1100,18 @@
         "MOI-M127",
         "MIPMD-6-2"
       ],
+      "countsByKey": {
+        "fastTrack": {
+          "confidence": "probable",
+          "sources": [
+            "LAW-149-2023",
+            "MOI-M127",
+            "MIPMD-6-2"
+          ],
+          "openQuestion": "Q24",
+          "note": "r80 (24.12.2026, black box 08). Q24: art. 111B(2) sums lawful residence «βάσει των μεταναστευτικών διατυπώσεων» and excludes only protection and student permits (art. 111B(1)), so years on this permit count by the law's general wording (D263, plan 21); no source says it of this permit in so many words, hence probable. Unlike the BCS permit (fic_employment, confirmed), this is a count by practice: the «Почему» label of a practice rule belongs to these years. The engine reads countsByKey after build 6 (rules-engine, then the app's label); until then it reads countsConfidence and countsSources for every key."
+        }
+      },
       "ownApplicant": {
         "value": "onlyIfQualifyingEmployer",
         "confidence": "probable",
@@ -1055,6 +1124,182 @@
       },
       "note": "Fast track: disputed (Q24), set 2026-11-09 for the D128 engine (no key read as unknown before). The fast-track residence years under art. 111B(2) are summed lawful residence; art. 111B(1) excludes only student and protection periods, so the law does not shut 6(2) years out. The right itself needs work: category (2) on the M127 page (MOI-M127) is open to individuals «regardless of their residence status» who earn at least EUR 2,500 in a company under Decision 92.018, but a 6(2) holder may not be employed (pr_6_2.workAllowed, confirmed), except as director of the company the investment went into. So years may count while the work condition is normally not met: disputed, not no. No source says 6(2) years never count. 22.11.2026 (plan 21, D263, rules 2026.11.22-3): countsToward.fastTrack is now yes, countsConfidence probable (Q24 stays open); who can file themselves — ownApplicant. 5.12.2026 (r38): countsSources without GAZETTE-4974-2023 — the Gazette copy of LAW-149-2023, which is listed; two near-identical names in «Почему» confuse.",
       "openQuestion": "Q24"
+    },
+    {
+      "id": "cypriot_family_member",
+      "name": {
+        "ru": "Член семьи гражданина Кипра",
+        "en": "Family member of a Cypriot citizen",
+        "uk": "Член сім’ї громадянина Кіпру"
+      },
+      "plainName": {
+        "ru": "ВНЖ члена семьи гражданина Кипра",
+        "en": "Permit as a family member of a Cypriot citizen",
+        "uk": "Посвідка члена сім’ї громадянина Кіпру"
+      },
+      "group": "other",
+      "order": 8,
+      "retention": {
+        "maxConsecutiveMonthsAbroad": 3,
+        "consequence": "cancellation",
+        "confidence": "confirmed",
+        "sources": [
+          "MIPMD-ENTRY",
+          "MIPMD-CY-FAMILY"
+        ],
+        "note": "r87 (27.12.2026). A temporary residence permit under Cap. 105 (MIPMD-CY-FAMILY): re-entry with a valid permit «provided that the person concerned has not remained outside the Republic for more than three months»; the general rule for temporary residence permits (MIPMD-ENTRY): after more than three months away the permit is cancelled."
+      },
+      "countsToward": {
+        "ltr": "unknown",
+        "naturalisation": "yes",
+        "fastTrack": "yes"
+      },
+      "countsConfidence": "probable",
+      "countsSources": [
+        "LAW-149-2023",
+        "GAZETTE-4974-2023",
+        "MIPMD-CY-FAMILY"
+      ],
+      "countsByKey": {
+        "fastTrack": {
+          "confidence": "probable",
+          "sources": [
+            "LAW-149-2023",
+            "GAZETTE-4974-2023",
+            "MIPMD-CY-FAMILY"
+          ],
+          "openQuestion": "Q24",
+          "note": "r87 (27.12.2026). A temporary residence permit under the Aliens and Immigration Law (Cap. 105), MIPMD-CY-FAMILY: lawful residence under the immigration formalities, not protection or study. Q24: art. 111B(2) sums lawful residence «βάσει των μεταναστευτικών διατυπώσεων» and excludes only protection and student permits (art. 111B(1)), so years on this permit count by the law’s general wording (D263, plan 21); no source says it of this permit in so many words, hence probable, as visitor and dol_employment (r80). The engine reads countsByKey after build 6; until then it reads countsConfidence and countsSources for every key."
+        }
+      },
+      "ownApplicant": {
+        "value": "onlyIfQualifyingEmployer",
+        "confidence": "probable",
+        "sources": [
+          "MOI-M127",
+          "MIPMD-CY-FAMILY"
+        ],
+        "openQuestion": "Q36",
+        "note": "r87 (27.12.2026). «Non-dependent family members of Cypriot citizens, i.e. spouses/ partners and parents of minor Cypriot citizens have free access to the labour market including self-employment» after obtaining a residence and employment permit (MIPMD-CY-FAMILY). Own filing by category (2), «regardless of their residence status» (MOI-M127), when working in a listed company with a salary from €2,500 and a degree or experience. As family_reunification: no case from practice found, hence probable."
+      },
+      "openQuestion": "Q24",
+      "note": "r87 (27.12.2026, TestFlight: a tester could not answer question 3 — his permit before the work permit was as the spouse of a Cypriot). The permit of the spouse or civil partner of a Cypriot citizen, of a parent of a minor Cypriot citizen and of a dependent relative; after divorce or death the person may keep a permit «as other family member» on a personal basis (MIPMD-CY-FAMILY) — the same answer. Not the family branch of art. 111B(3): the Cypriot spouse does not file by fast track, so the years count only toward the person’s own filing (fastTrack yes, ownApplicant onlyIfQualifyingEmployer). Not an EU free-movement card: a spouse of a Cypriot holds a Cap. 105 permit, the MEU2 card is for family members of other EU citizens (eu_family_member). A separate route outside the app: citizenship by marriage, form M125 — three years of marriage or partnership and, for a couple living in Cyprus, at least six months here each year and two of the last three years (MOI-M125); the app does not count it (fast track only, D127). spec/research/46-permit-types.md, section 12."
+    },
+    {
+      "id": "eu_family_member",
+      "name": {
+        "ru": "Член семьи гражданина ЕС (MEU2, MEU3)",
+        "en": "Family member of an EU citizen (MEU2, MEU3)",
+        "uk": "Член сім’ї громадянина ЄС (MEU2, MEU3)"
+      },
+      "plainName": {
+        "ru": "Карта члена семьи гражданина ЕС — MEU2 или MEU3",
+        "en": "Residence card of an EU citizen’s family member — MEU2 or MEU3",
+        "uk": "Картка члена сім’ї громадянина ЄС — MEU2 або MEU3"
+      },
+      "group": "other",
+      "order": 9,
+      "retention": {
+        "maxConsecutiveMonthsAbroad": 6,
+        "consequence": "cancellation",
+        "confidence": "probable",
+        "sources": [
+          "MIPMD-MEU2"
+        ],
+        "note": "r87 (27.12.2026). «The validity of the residence card shall not be affected by temporary absences not exceeding six months a year … or by one absence of a maximum of twelve consecutive months for important reasons … The Residence Card will be revoked when the holder’s absence exceeds these time periods» (MIPMD-MEU2). The field holds one trip only: six months in a row. Six months a year in total and the one absence of up to twelve months are not modelled, hence probable. Permanent card MEU3 — its own rules, not read."
+      },
+      "countsToward": {
+        "ltr": "unknown",
+        "naturalisation": "yes",
+        "fastTrack": "yes"
+      },
+      "countsConfidence": "probable",
+      "countsSources": [
+        "LAW-149-2023",
+        "GAZETTE-4974-2023",
+        "MIPMD-MEU2"
+      ],
+      "countsByKey": {
+        "fastTrack": {
+          "confidence": "probable",
+          "sources": [
+            "LAW-149-2023",
+            "GAZETTE-4974-2023",
+            "MIPMD-MEU2"
+          ],
+          "openQuestion": "Q24",
+          "note": "r87 (27.12.2026). A residence card issued by the Migration Department under the free-movement law (MIPMD-MEU2), not under Cap. 105; that it is residence «βάσει των μεταναστευτικών διατυπώσεων» is our reading — the law names no permit type and excludes only protection and study. Q24: art. 111B(2) sums lawful residence «βάσει των μεταναστευτικών διατυπώσεων» and excludes only protection and student permits (art. 111B(1)), so years on this permit count by the law’s general wording (D263, plan 21); no source says it of this permit in so many words, hence probable, as visitor and dol_employment (r80). The engine reads countsByKey after build 6; until then it reads countsConfidence and countsSources for every key."
+        }
+      },
+      "ownApplicant": {
+        "value": "onlyIfQualifyingEmployer",
+        "confidence": "probable",
+        "sources": [
+          "MOI-M127",
+          "MIPMD-MEU2"
+        ],
+        "openQuestion": "Q36",
+        "note": "r87 (27.12.2026). «Family members of Union citizens enjoy free access to employment, including employed or self-employed activity» (MIPMD-MEU2). Own filing by category (2), «regardless of their residence status» (MOI-M127), when working in a listed company with a salary from €2,500 and a degree or experience. No case from practice found, hence probable."
+      },
+      "openQuestion": "Q24",
+      "note": "r87 (27.12.2026). The third-country spouse, civil partner or other family member of a citizen of an EU country, the EEA or Switzerland: residence card MEU2 (five years), then the permanent card MEU3 (MIPMD-MEU2). Not the family branch of art. 111B(3): the EU citizen does not file by fast track, so the years count only toward the person’s own filing. The spouse of a Cypriot citizen holds another permit (cypriot_family_member). PRADO model of the card: CYP-HO-06002 (spec/research/46, section 2; not opened). spec/research/46-permit-types.md, section 12."
+    },
+    {
+      "id": "other_permit",
+      "name": {
+        "ru": "Другой вид ВНЖ",
+        "en": "Another permit",
+        "uk": "Інший вид посвідки"
+      },
+      "plainName": {
+        "ru": "Другой вид ВНЖ — нет в списке",
+        "en": "Another permit — not in the list",
+        "uk": "Інший вид посвідки — немає в списку"
+      },
+      "group": "other",
+      "order": 99,
+      "catchAll": true,
+      "retention": {
+        "maxConsecutiveMonthsAbroad": 3,
+        "consequence": "cancellation",
+        "confidence": "probable",
+        "sources": [
+          "MIPMD-ENTRY"
+        ],
+        "note": "r87 (27.12.2026). The general rule for temporary residence permits (MIPMD-ENTRY): after more than three months away the permit is cancelled. The permit is not named, so the strictest common rule is shown; a permanent permit or an EU card allows longer absences, hence probable."
+      },
+      "countsToward": {
+        "ltr": "unknown",
+        "naturalisation": "yes",
+        "fastTrack": "yes"
+      },
+      "countsConfidence": "probable",
+      "countsSources": [
+        "LAW-149-2023",
+        "GAZETTE-4974-2023"
+      ],
+      "countsByKey": {
+        "fastTrack": {
+          "confidence": "probable",
+          "sources": [
+            "LAW-149-2023",
+            "GAZETTE-4974-2023"
+          ],
+          "openQuestion": "Q24",
+          "note": "r87 (27.12.2026). The answer names no permit. The permits whose years the law excludes — protection and study (art. 111B(1)) — are answers of their own in the list, so a person who chose this answer holds another lawful permit, and its years count by the law’s general wording. Q24: art. 111B(2) sums lawful residence «βάσει των μεταναστευτικών διατυπώσεων» and excludes only protection and student permits (art. 111B(1)), so years on this permit count by the law’s general wording (D263, plan 21); no source says it of this permit in so many words, hence probable, as visitor and dol_employment (r80). The engine reads countsByKey after build 6; until then it reads countsConfidence and countsSources for every key."
+        }
+      },
+      "ownApplicant": {
+        "value": "onlyIfQualifyingEmployer",
+        "confidence": "probable",
+        "sources": [
+          "MOI-M127"
+        ],
+        "openQuestion": "Q36",
+        "note": "r87 (27.12.2026). Whether the permit allows employment is not known; category (2) admits any permit, «regardless of their residence status» (MOI-M127). The person’s own answer about work in a listed company decides, as for family_reunification; with a permit that forbids work there is no such work to mark."
+      },
+      "openQuestion": "Q24",
+      "note": "r87 (27.12.2026, owner: «добавить опцию „Нет в списке“ — проверить, на что это влияет и как будет считаться»). The catch-all answer of question 3 (catchAll, rules/SCHEMA.md). It counts as a lawful permit of a type the law does not exclude (countsToward, countsByKey), with the practice label, and the app asks the person to name the permit to a lawyer or to change the answer later (plan of «Продукт»; until then old builds count it by these fields alone, without a hint). Documents: the company certificate stays in the list (statusExemption names only fic_employment). spec/research/46-permit-types.md, section 12."
     }
   ],
   "routes": [
@@ -1364,7 +1609,7 @@
       "name": {
         "ru": "Fast track для высококвалифицированных, греческий B1",
         "en": "Highly skilled fast track, Greek B1",
-        "uk": "Fast track для висококваліфікованих, грецька B1"
+        "uk": "Fast track для висококваліфікованих, грецька мова B1"
       },
       "form": {
         "value": "M127",
@@ -1477,9 +1722,10 @@
           "MOI-M127",
           "MOI-M127-GR",
           "MOI-M127-DOCS",
-          "TAX-STAMP-DUTY"
+          "TAX-STAMP-DUTY",
+          "KDP-401-2024"
         ],
-        "note": "Stamps are still listed on the M127 page. The Tax Department notes that fees under other ministries' legislation may still be paid with stamps until the competent authorities make new arrangements."
+        "note": "Stamps are still listed on the M127 page. The Tax Department notes that fees under other ministries' legislation may still be paid with stamps until the competent authorities make new arrangements. 24.12.2026 (r82): acceleratedEUR 5000 is also set by order — KDP 401/2024 (Official Gazette 5910, 29.11.2024, art. 111B(7)): the fee of a naturalisation application «με διαδικασία ταχείας εξέτασης» is €5,000. The order sets only this fee; applicationEUR and onApprovalEUR come from the M127 page."
       },
       "familyBranch": {
         "eligibleRelations": {
@@ -1537,14 +1783,40 @@
           "sources": [
             "PARTNER-PRACTICE-2026"
           ],
-          "note": "q112, the partner's answer in the tracker, 2026-12-07: a family member may file on the family branch «пока заявление рассматривают» — while the main applicant's application is still under consideration. The official M127 page says «together with or after that person» (filingOrder, confirmed) and names no limit; the limit «while pending» is practice of one person, so probable. After the main applicant's decision — followAfterApplicantDecision. The engine does not read the field yet; texts — docs/concept-v8/TEXTS.md, section «7.12: подать следом (q112)»."
+          "note": "q112, the partner's answer in the tracker, 2026-12-07: a family member may file on the family branch «пока заявление рассматривают» — while the main applicant's application is still under consideration. The official M127 page says «together with or after that person» (filingOrder, confirmed) and names no limit; the limit «while pending» is practice of one person, so probable. After the main applicant's decision — followAfterApplicantApproved and followAfterApplicantRefused (build 7 on, D385); builds up to 6 read followAfterApplicantDecision (from p148 on). The engine does not read this field (checked 24.12.2026); texts — docs/concept-v8/TEXTS.md, section «7.12: подать следом (q112)»."
         },
         "followAfterApplicantDecision": {
           "value": null,
           "confidence": "unconfirmed",
-          "sources": [],
+          "sources": [
+            "MOI-M127-GR",
+            "LAW-149-2023",
+            "PARTNER-PRACTICE-2026"
+          ],
           "openQuestion": "Q38",
-          "note": "q112, the partner's answer in the tracker, 2026-12-07: whether a family member may still file on the family branch once the main applicant has a decision (citizenship granted, or refused) is «неясно, нигде не оговорено официально»; no precedents known to her, so the question about filing a year or two later does not arise yet. Neither art. 111B(3) («ταυτόχρονα», together) nor the M127 page («ή μεταγενέστερα», or later) sets the limit. Unconfirmed: the engine must give needsCheck for a family member who has not filed when the main applicant's decision is marked (product rule 3). Q38. The engine does not read the field yet."
+          "note": "q112, the partner's answer in the tracker, 2026-12-07: whether a family member may still file on the family branch once the main applicant has a decision (citizenship granted, or refused) is «неясно, нигде не оговорено официально»; no precedents known to her, so the question about filing a year or two later does not arise yet. Neither art. 111B(3) («ταυτόχρονα», together) nor the M127 page («ή μεταγενέστερα», or later) sets the limit. Unconfirmed: the engine must give needsCheck for a family member who has not filed when the main applicant's decision is marked (product rule 3). Q38. The engine reads it from p148 on (navigator-core family.ts, afterDecisionCheck; this note goes to main only after p148): unconfirmed or no value gives needsCheck applicantDecided with this rule in the trace; true keeps the date. Sources since 2026.12.24-1: MOI-M127-GR, LAW-149-2023, PARTNER-PRACTICE-2026. From rules 2026.12.25-2 (D385) the field stays only for builds up to 6, which read it for both decisions; build 7 and later read followAfterApplicantApproved (approval: probable, the member's own date) and followAfterApplicantRefused (refusal: unconfirmed, needsCheck). Do not change it: an installed build 6 downloads these rules. Remove it once no supported build reads it."
+        },
+        "followAfterApplicantApproved": {
+          "value": true,
+          "confidence": "probable",
+          "basis": "official",
+          "sources": [
+            "MOI-M127-GR",
+            "MOI-M127"
+          ],
+          "openQuestion": "Q38",
+          "note": "D385 (owner, 25.12.2026), Q38: after the main applicant's application is approved, a family member who has not filed still files on the family branch, on their own conditions (residence, exams), as when filing «later». Basis — the official M127 page, section «Μέλη Οικογένειας» (MOI-M127-GR; MOI-M127 in English): family members «δύνανται να υποβάλουν αίτηση ταυτόχρονα με το εν λόγω πρόσωπο ή μεταγενέστερα» / «may submit an application together with or after that person» and the page names no limit to «later» (filingOrder, confirmed). That the limit does not end at the decision is our reading of that text, not practice: the partner knows no family member who filed after the decision (q112, 7.12.2026), and art. 111B(3) of LAW-149-2023 says «ταυτόχρονα» (together). So probable with basis official, Q38 stays open for a lawyer. Its own label is «По нашему прочтению правил, уточните у юриста» (precision.officialReading, canon «25.12: член семьи после одобрения главного заявителя», D385), not the practice label; but a date keeps the worst label of all the rules under it (product rule 4), and the member's date also rests on practice rules (countsConfidence of the family status, annualAbsenceTolerance), so with these rules the date shows the practice label and the «Почему» line names our reading. Read by the engine from build 7 on, with followAfterApplicantRefused; builds up to 6 read followAfterApplicantDecision. Revisit: the partner's or a lawyer's answer to Q38, or the ministry refusing a member's application after an approval."
+        },
+        "followAfterApplicantRefused": {
+          "value": null,
+          "confidence": "unconfirmed",
+          "sources": [
+            "MOI-M127-GR",
+            "LAW-149-2023",
+            "PARTNER-PRACTICE-2026"
+          ],
+          "openQuestion": "Q38",
+          "note": "D385 (owner, 25.12.2026), Q38: after the main applicant's application is refused, whether a family member who has not filed may still file on the family branch is not stated anywhere: the application the member joins is no longer pending, and neither art. 111B(3) («ταυτόχρονα», together) nor the M127 page («ή μεταγενέστερα», or later) speaks of a refusal; the partner knows no such case (q112, 7.12.2026). Unconfirmed: the engine gives needsCheck applicantDecided with this rule in the trace (product rule 3), as before D385. Read by the engine from build 7 on, with followAfterApplicantApproved; builds up to 6 read followAfterApplicantDecision."
         },
         "residence": {
           "value": "own",
@@ -1600,7 +1872,7 @@
       "name": {
         "ru": "Fast track для высококвалифицированных, греческий A2",
         "en": "Highly skilled fast track, Greek A2",
-        "uk": "Fast track для висококваліфікованих, грецька A2"
+        "uk": "Fast track для висококваліфікованих, грецька мова A2"
       },
       "form": {
         "value": "M127",
@@ -1727,9 +1999,10 @@
           "MOI-M127",
           "MOI-M127-GR",
           "MOI-M127-DOCS",
-          "TAX-STAMP-DUTY"
+          "TAX-STAMP-DUTY",
+          "KDP-401-2024"
         ],
-        "note": "Stamps are still listed on the M127 page. The Tax Department notes that fees under other ministries' legislation may still be paid with stamps until the competent authorities make new arrangements."
+        "note": "Stamps are still listed on the M127 page. The Tax Department notes that fees under other ministries' legislation may still be paid with stamps until the competent authorities make new arrangements. 24.12.2026 (r82): acceleratedEUR 5000 is also set by order — KDP 401/2024 (Official Gazette 5910, 29.11.2024, art. 111B(7)): the fee of a naturalisation application «με διαδικασία ταχείας εξέτασης» is €5,000. The order sets only this fee; applicationEUR and onApprovalEUR come from the M127 page."
       },
       "familyBranch": {
         "eligibleRelations": {
@@ -1787,14 +2060,40 @@
           "sources": [
             "PARTNER-PRACTICE-2026"
           ],
-          "note": "q112, the partner's answer in the tracker, 2026-12-07: a family member may file on the family branch «пока заявление рассматривают» — while the main applicant's application is still under consideration. The official M127 page says «together with or after that person» (filingOrder, confirmed) and names no limit; the limit «while pending» is practice of one person, so probable. After the main applicant's decision — followAfterApplicantDecision. The engine does not read the field yet; texts — docs/concept-v8/TEXTS.md, section «7.12: подать следом (q112)»."
+          "note": "q112, the partner's answer in the tracker, 2026-12-07: a family member may file on the family branch «пока заявление рассматривают» — while the main applicant's application is still under consideration. The official M127 page says «together with or after that person» (filingOrder, confirmed) and names no limit; the limit «while pending» is practice of one person, so probable. After the main applicant's decision — followAfterApplicantApproved and followAfterApplicantRefused (build 7 on, D385); builds up to 6 read followAfterApplicantDecision (from p148 on). The engine does not read this field (checked 24.12.2026); texts — docs/concept-v8/TEXTS.md, section «7.12: подать следом (q112)»."
         },
         "followAfterApplicantDecision": {
           "value": null,
           "confidence": "unconfirmed",
-          "sources": [],
+          "sources": [
+            "MOI-M127-GR",
+            "LAW-149-2023",
+            "PARTNER-PRACTICE-2026"
+          ],
           "openQuestion": "Q38",
-          "note": "q112, the partner's answer in the tracker, 2026-12-07: whether a family member may still file on the family branch once the main applicant has a decision (citizenship granted, or refused) is «неясно, нигде не оговорено официально»; no precedents known to her, so the question about filing a year or two later does not arise yet. Neither art. 111B(3) («ταυτόχρονα», together) nor the M127 page («ή μεταγενέστερα», or later) sets the limit. Unconfirmed: the engine must give needsCheck for a family member who has not filed when the main applicant's decision is marked (product rule 3). Q38. The engine does not read the field yet."
+          "note": "q112, the partner's answer in the tracker, 2026-12-07: whether a family member may still file on the family branch once the main applicant has a decision (citizenship granted, or refused) is «неясно, нигде не оговорено официально»; no precedents known to her, so the question about filing a year or two later does not arise yet. Neither art. 111B(3) («ταυτόχρονα», together) nor the M127 page («ή μεταγενέστερα», or later) sets the limit. Unconfirmed: the engine must give needsCheck for a family member who has not filed when the main applicant's decision is marked (product rule 3). Q38. The engine reads it from p148 on (navigator-core family.ts, afterDecisionCheck; this note goes to main only after p148): unconfirmed or no value gives needsCheck applicantDecided with this rule in the trace; true keeps the date. Sources since 2026.12.24-1: MOI-M127-GR, LAW-149-2023, PARTNER-PRACTICE-2026. From rules 2026.12.25-2 (D385) the field stays only for builds up to 6, which read it for both decisions; build 7 and later read followAfterApplicantApproved (approval: probable, the member's own date) and followAfterApplicantRefused (refusal: unconfirmed, needsCheck). Do not change it: an installed build 6 downloads these rules. Remove it once no supported build reads it."
+        },
+        "followAfterApplicantApproved": {
+          "value": true,
+          "confidence": "probable",
+          "basis": "official",
+          "sources": [
+            "MOI-M127-GR",
+            "MOI-M127"
+          ],
+          "openQuestion": "Q38",
+          "note": "D385 (owner, 25.12.2026), Q38: after the main applicant's application is approved, a family member who has not filed still files on the family branch, on their own conditions (residence, exams), as when filing «later». Basis — the official M127 page, section «Μέλη Οικογένειας» (MOI-M127-GR; MOI-M127 in English): family members «δύνανται να υποβάλουν αίτηση ταυτόχρονα με το εν λόγω πρόσωπο ή μεταγενέστερα» / «may submit an application together with or after that person» and the page names no limit to «later» (filingOrder, confirmed). That the limit does not end at the decision is our reading of that text, not practice: the partner knows no family member who filed after the decision (q112, 7.12.2026), and art. 111B(3) of LAW-149-2023 says «ταυτόχρονα» (together). So probable with basis official, Q38 stays open for a lawyer. Its own label is «По нашему прочтению правил, уточните у юриста» (precision.officialReading, canon «25.12: член семьи после одобрения главного заявителя», D385), not the practice label; but a date keeps the worst label of all the rules under it (product rule 4), and the member's date also rests on practice rules (countsConfidence of the family status, annualAbsenceTolerance), so with these rules the date shows the practice label and the «Почему» line names our reading. Read by the engine from build 7 on, with followAfterApplicantRefused; builds up to 6 read followAfterApplicantDecision. Revisit: the partner's or a lawyer's answer to Q38, or the ministry refusing a member's application after an approval."
+        },
+        "followAfterApplicantRefused": {
+          "value": null,
+          "confidence": "unconfirmed",
+          "sources": [
+            "MOI-M127-GR",
+            "LAW-149-2023",
+            "PARTNER-PRACTICE-2026"
+          ],
+          "openQuestion": "Q38",
+          "note": "D385 (owner, 25.12.2026), Q38: after the main applicant's application is refused, whether a family member who has not filed may still file on the family branch is not stated anywhere: the application the member joins is no longer pending, and neither art. 111B(3) («ταυτόχρονα», together) nor the M127 page («ή μεταγενέστερα», or later) speaks of a refusal; the partner knows no such case (q112, 7.12.2026). Unconfirmed: the engine gives needsCheck applicantDecided with this rule in the trace (product rule 3), as before D385. Read by the engine from build 7 on, with followAfterApplicantApproved; builds up to 6 read followAfterApplicantDecision."
         },
         "residence": {
           "value": "own",
@@ -1885,7 +2184,7 @@
       },
       "listName": {
         "ru": "Копия ВНЖ",
-        "uk": "Копія посвідки",
+        "uk": "Копія посвідки на проживання",
         "en": "Residence permit copy"
       },
       "neededFor": [
@@ -2027,7 +2326,7 @@
         "sources": [
           "PARTNER-PRACTICE-2026"
         ],
-        "note": "2026-12-13, «Продукт»: «получить до» should leave room for the practice maximum, not only the official 3 working days. The engine change (the end of the window = the filing date minus max of the longest path) moves visible dates, so it comes after the 21–22.12 build, with an owner show; until then the engine does not read this field for this document. The 6-month validity window (validity) still sets the earliest day."
+        "note": "2026-12-13, «Продукт»: «получить до» should leave room for the practice maximum, not only the official 3 working days. 2026-12-25 (p195, option B, build 7, engine/order-by-p195; replaces t20, which ended the window by this time): the window still ends documentWindows.readyBeforeFilingDays before filing or the filing appointment (D51), as for every document; this time gives «заказать до» = the window's last day minus max of orderByPath. Filing 1 Mar 2028: get it by 23 Feb 2028, order by 9 Feb 2028. The date carries the worse precision of the window and this rule (probable: «По опыту заявителей»); a malformed field, an unconfirmed rule or path, or an «order by» day before the window's first day give needsCheck and no «order by» line. The card says why with documents.card.why.leadTime (canon 25.12, p195). With a `when` condition the engine gives no «order by»: the schedule does not get the answer. The 6-month validity window (validity) still sets the earliest day."
       },
       "where": {
         "ru": "Полиция или онлайн через CY Login",
@@ -2079,11 +2378,11 @@
       "name": {
         "ru": "Медицинская страховка",
         "en": "Health insurance",
-        "uk": "Медична страховка"
+        "uk": "Поліс медичного страхування"
       },
       "listName": {
         "ru": "Медицинская страховка",
-        "uk": "Медична страховка",
+        "uk": "Поліс медичного страхування",
         "en": "Health insurance"
       },
       "neededFor": [
@@ -2110,9 +2409,9 @@
     {
       "id": "accommodation",
       "name": {
-        "ru": "Жильё: title deed или аренда, коммунальные счета",
+        "ru": "Жильё: собственность или аренда, коммунальные счета",
         "en": "Accommodation: title deed or lease, utility bills",
-        "uk": "Житло: title deed або оренда, комунальні рахунки"
+        "uk": "Житло: власність або оренда, рахунки за комунальні послуги"
       },
       "listName": {
         "ru": "Документы на жильё",
@@ -2140,9 +2439,9 @@
     {
       "id": "means",
       "name": {
-        "ru": "Доход и средства: payslips, social insurance, налоги, выписки",
+        "ru": "Доход и средства: расчётные листы, соцстрах, налоги, выписки",
         "en": "Means: payslips, social insurance, tax returns, bank statements",
-        "uk": "Дохід і кошти: payslips, social insurance, податки, виписки"
+        "uk": "Дохід і кошти: розрахункові листи, соцстрах, податки, виписки"
       },
       "listName": {
         "ru": "Доход и средства",
@@ -2344,49 +2643,11 @@
       ],
       "sovietCertificate": {
         "options": [
-          "russia",
-          "ukraine",
-          "otherUssr",
+          "before1992",
+          "after1991",
           "notSoviet"
         ],
-        "note": "Plan 26, variant A (owner, 2026-12-13): the birth certificate card asks which certificate the person has; the answer is kept for each adult on the phone. The advice depends on where the birth record is kept, not on citizenship (D349): a Russian citizen born in the Ukrainian SSR answers «ukraine». «Soviet» means issued in the USSR, before it ended in 1991 (UA-APOSTILLE-RULES-2023, p. 4: documents of the former Soviet republics). notSoviet — issued later by an independent state (for example in Ukraine after 1991) or in another country: the general translation and apostille advice applies. Not checked: whether a certificate issued after 1991 on an old USSR form can be apostilled. The card shows the facts of document-cards block sovietCertificate filtered by forSovietCertificate; with no answer it shows all of them."
-      },
-      "leadTime": {
-        "when": {
-          "sovietCertificate": "ukraine"
-        },
-        "orderByPath": "embassy",
-        "paths": [
-          {
-            "id": "proxy",
-            "min": 7,
-            "max": 10,
-            "unit": "days",
-            "confidence": "confirmed",
-            "sources": [
-              "UA-EMBASSY-CY-DOCS-REQUEST",
-              "UA-MINJUST-REPEAT-CERT"
-            ],
-            "note": "Embassy of Ukraine in Cyprus, page of 17.03.2025 (read 2026-12-12): a third person in Ukraine with a power of attorney sends the document «протягом 7-10 днів»; a parent needs no power of attorney. Calendar days, as the page says. The page does not say whether the apostille is inside the 7-10 days; the translation in Cyprus is not. The power of attorney itself is made at the embassy first (28-55 €)."
-          },
-          {
-            "id": "embassy",
-            "min": 3,
-            "max": 12,
-            "unit": "months",
-            "confidence": "confirmed",
-            "sources": [
-              "UA-EMBASSY-CY-DOCS-REQUEST"
-            ],
-            "note": "Same page: a request through the embassy takes «від 3 до 6 місяців (в даний час до 1 року)», 45 € with an apostille plus the apostille state fee. max is the current «up to a year». The certificate comes from a civil registry office in Ukraine, not from the embassy; a certificate issued by the embassy itself is a different case (olesya q116), not promised."
-          }
-        ],
-        "confidence": "probable",
-        "sources": [
-          "UA-APOSTILLE-RULES-2023",
-          "PARTNER-PRACTICE-2026"
-        ],
-        "note": "Plan 26, variant A (owner, 2026-12-13): with a Soviet certificate whose record is in Ukraine a repeat certificate in the current format with an apostille is needed (D349): Ukraine does not apostille Soviet originals (UA-APOSTILLE-RULES-2023, p. 4, official), and that Cyprus wants the apostille on Ukrainian documents is partner practice — hence probable. The «order by» date = the filing date (or the filing appointment) minus the max of the orderByPath path, so the slowest route still makes it. When that date has passed, the card says the embassy route is too late; the proxy path stays shown. The filing date does not move: the engine does not move it for documents. First «order by» in the app (q31, q57); texts — canon «13.12: свидетельство о рождении — какое и где выдано»."
+        "note": "D360 (owner, 2026-12-15; q116): what matters is when the certificate was issued, not where. The card asks in two steps (D359, words revised by D360): «Is the certificate on a USSR form?» — «No» is notSoviet; after «Yes», «When was it issued?» — before1992 or after1991. «Yes» alone is not a value. before1992 — issued in the USSR (it ended on 26.12.1991): accepted as it is from any republic, Ukraine included, no apostille and no repeat certificate, the certificate itself is translated. after1991 — a USSR form issued in 1992 or later: a repeat certificate in the current format from the country that keeps the record (leadTime), apostilled if that country's documents need it (fpd-apostille-practice: Russia without). notSoviet — any other certificate: the general translation and apostille advice applies. Both are partner practice (PARTNER-PRACTICE-2026, 14–15.12) and the owner's own filing (FOUNDER-USSR-BIRTH-CERT); no Cyprus source speaks of Soviet certificates (the M127 list says «original birth certificate»), so probable. The likely legal reason for before1992 is article 15 of the USSR–Cyprus legal assistance treaty of 19.01.1984 (docs/hq/research-2026-12-14-ussr-birth-cert.md); not an official CRMD position, not said on the card. Not checked: whether certificates on post-1991 forms of a republic's own design (for example Ukraine's transitional forms before 2004) are accepted; they answer «No» and get the general advice. The card shows the facts of document-cards block sovietCertificate filtered by forSovietCertificate; with no answer it shows all of them. Before D360 (2026-12-13–15): russia, ukraine, otherUssr, notSoviet, by where the record is kept (D349). 2026-12-16 night (D362, owner «А коротко», q118): the short card — no leadTime any more (paths ruProxy, uaProxy, uaEmbassy and orderByPath gone: Olesya found the times too much, and no source gives one time for every country, spec/research/63, «16.12, вечер»). The question stays: the answer picks the card's tips (forSovietCertificate) and the «Есть» hint at after1991."
       },
       "note": "M127 list, item 1: \"Original birth certificate.\" family_reunification removed from neededFor: no source found."
     },
@@ -2425,14 +2686,14 @@
     {
       "id": "children_birth_certificates",
       "name": {
-        "ru": "Свидетельства о рождении детей до 18 лет",
-        "en": "Birth certificates of children under 18",
-        "uk": "Свідоцтва про народження дітей до 18 років"
+        "ru": "Свидетельства о рождении детей до 18 лет",
+        "en": "Birth certificates of children under 18",
+        "uk": "Свідоцтва про народження дітей до 18 років"
       },
       "listName": {
-        "ru": "Свидетельства о рождении детей до 18 лет",
+        "ru": "Свидетельства о рождении детей до 18 лет",
         "uk": "Свідоцтва про народження неповнолітніх",
-        "en": "Birth certificates of children under 18"
+        "en": "Birth certificates of children under 18"
       },
       "neededFor": [
         "naturalisation_general",
@@ -2463,11 +2724,11 @@
       "name": {
         "ru": "Сертификат греческого A2/B1",
         "en": "Greek A2/B1 certificate",
-        "uk": "Сертифікат з грецької A2/B1"
+        "uk": "Сертифікат з грецької мови A2/B1"
       },
       "listName": {
         "ru": "Сертификат греческого",
-        "uk": "Сертифікат з грецької",
+        "uk": "Сертифікат з грецької мови",
         "en": "Greek certificate"
       },
       "neededFor": [
@@ -2500,7 +2761,7 @@
       "name": {
         "ru": "Сертификат экзамена о политической и общественной жизни Кипра",
         "en": "Certificate: political and social life of Cyprus exam",
-        "uk": "Сертифікат іспиту про політичне та суспільне життя Кіпру"
+        "uk": "Сертифікат про складання іспиту з політичного та суспільного життя Кіпру"
       },
       "listName": {
         "ru": "Сертификат экзамена о Кипре",
@@ -2682,7 +2943,7 @@
   "documentWindows": {
     "readyBeforeFilingDays": 7,
     "decision": "D51",
-    "note": "An app setting, not a law rule. A document window (plan 18) ends this many calendar days before filing (or the filing appointment): the document is in hand a week before, with time to check names and dates and to get it again if something is wrong. Filing 1 Mar 2027: get the Cyprus criminal record certificate by 22 Feb 2027. The start of the window is set by validityMonths and dayCounting.validityEnd. Canon §8 «не позже чем за неделю до подачи», approved by the owner 26.10 (working version, D51)."
+    "note": "An app setting, not a law rule. A document window (plan 18) ends this many calendar days before filing (or the filing appointment): the document is in hand a week before, with time to check names and dates and to get it again if something is wrong. Filing 1 Mar 2027: get the Cyprus criminal record certificate by 22 Feb 2027. The start of the window is set by validityMonths and dayCounting.validityEnd. A document's leadTime does not move the end: it gives the «order by» day inside the window (p195). Canon §8 «не позже чем за неделю до подачи», approved by the owner 26.10 (working version, D51)."
   },
   "translations": {
     "rule": "documents not in Greek or English need an official translation into one of them by a sworn translator, a consular authority of the issuing country or a government department of the issuing country; in Cyprus official certified translations are made by sworn translators on the Register of the Council of Sworn Translators; public documents from Hague Apostille Convention states need an apostille, from other states diplomatic certification; certified copies are authenticated the same way",
@@ -3110,7 +3371,7 @@
       "date": "2026-01-01",
       "ru": "Законы о гербовом сборе отменены с этой даты. Документы, подписанные хотя бы одной стороной раньше, гербуются по прежним правилам. Сборы других ведомств можно по-прежнему платить марками, пока эти ведомства не введут новый порядок.",
       "en": "The Stamp Duty Laws are abolished from this date. Documents signed by at least one party earlier are stamped under the previous rules. Fees of other departments may still be paid with stamps until those departments set new arrangements.",
-      "uk": "Закони про гербовий збір скасовано з цієї дати. Документи, підписані хоча б однією стороною раніше, оформлюються гербовим збором за попередніми правилами. Збори інших відомств можна й далі сплачувати марками, доки ці відомства не запровадять новий порядок.",
+      "uk": "Закони про гербовий збір скасовано з цієї дати. Документи, підписані хоча б однією стороною раніше, підлягають сплаті гербового збору за попередніми правилами. Збори інших відомств можна й далі сплачувати марками, доки ці відомства не запровадять новий порядок.",
       "confidence": "confirmed",
       "sources": [
         "TAX-STAMP-DUTY",
@@ -3134,7 +3395,7 @@
       "date": "2027-01-01",
       "ru": "С этой даты продление ВНЖ подаётся только онлайн на gov.cy через верифицированный CY Login, приём в отделениях прекращается. Пять категорий: работа по найму (тот же работодатель); домашняя работа (тот же работодатель); работа в компании иностранных интересов (тот же работодатель); долгосрочные резиденты (LTR); воссоединение семьи для членов семей LTR и работников компаний иностранных интересов.",
       "en": "From this date residence permit renewals are submitted only online on gov.cy with a verified CY Login; in-person submission ends. Five categories: remunerated employment (same employer); domestic employment (same employer); employment in companies of foreign interests (same employer); long-term residents (LTR); family reunification for family members of LTR holders and of employees of companies of foreign interests.",
-      "uk": "З цієї дати продовження посвідки на проживання подається лише онлайн на gov.cy через верифікований CY Login, прийом у відділеннях припиняється. П’ять категорій: робота за наймом (той самий роботодавець); домашня робота (той самий роботодавець); робота в компанії іноземних інтересів (той самий роботодавець); довгострокові резиденти (LTR); возз’єднання сім’ї для членів сімей LTR і працівників компаній іноземних інтересів.",
+      "uk": "З цієї дати заяву на продовження посвідки на проживання можна подати лише онлайн на gov.cy через верифікований CY Login. Приймання заяв у відділеннях припиняється. П’ять категорій: робота за наймом (той самий роботодавець); домашня робота (той самий роботодавець); робота в компанії іноземних інтересів (той самий роботодавець); довгострокові резиденти (LTR); возз’єднання сім’ї для членів сімей LTR і працівників компаній іноземних інтересів.",
       "confidence": "confirmed",
       "sources": [
         "MIPMD-ONLINE-RENEWAL-2027",
@@ -3154,6 +3415,10 @@
       14
     ],
     "examRegistrationLeadDays": [
+      14,
+      2
+    ],
+    "orderByLeadDays": [
       14,
       2
     ],
@@ -3195,7 +3460,7 @@
       "afterWeeks": 2,
       "ru": "Через ~2 недели — два сертификата натурализации, забирают в районной администрации; о готовности обычно звонят, если звонка нет — спросить в администрации",
       "en": "After ~2 weeks — two naturalisation certificates, collected at the District Administration; usually someone calls when they are ready, if not — ask at the administration",
-      "uk": "Через ~2 тижні — два сертифікати про натуралізацію, забирають у районній адміністрації; про готовність зазвичай телефонують, якщо дзвінка немає — запитати в адміністрації",
+      "uk": "Через ~2 тижні — два сертифікати про натуралізацію, забрати в районній адміністрації; про готовність зазвичай телефонують, якщо дзвінка немає — зателефонувати до адміністрації самостійно",
       "confidence": "probable",
       "sources": [
         "FRIEND-GUIDE-FT",
@@ -3207,16 +3472,16 @@
       "step": 3,
       "id": "court",
       "stampEUR": 9,
-      "ru": "Суд: подписать сертификат натурализации в течение 3 месяцев после получения; марки €9 на один сертификат, без записи; аффидевит о смене фамилии матери (если была)",
-      "en": "Court: sign the naturalisation certificate within 3 months of receiving it; stamps of €9 on one certificate, no appointment; affidavit on the mother's change of surname (if any)",
-      "uk": "Суд: підписати сертифікат про натуралізацію протягом 3 місяців після отримання; марки €9 на один сертифікат, без запису; афідевіт про зміну прізвища матері (якщо була)",
+      "ru": "Суд: подписать сертификат натурализации в течение 3 месяцев после получения; марки €9 на один сертификат, без записи; если мать меняла фамилию, могут попросить аффидевит об этом",
+      "en": "Court: sign the naturalisation certificate within 3 months of receiving it; stamps of €9 on one certificate, no appointment; if the mother changed her surname, an affidavit about it may be asked for",
+      "uk": "Суд: підписати сертифікат про натуралізацію протягом 3 місяців після отримання; марки €9 на один сертифікат, без запису; якщо мати змінювала прізвище, можуть попросити афідевіт про це",
       "confidence": "probable",
       "sources": [
         "FRIEND-GUIDE-FT",
         "PARTNER-PRACTICE-2026",
         "CYLAW-141-FULL"
       ],
-      "note": "At the court the stamps are put on the certificate, €9, no appointment — partner practice, q67 (2026-11-06). Signing within 3 months — partner practice, Figma comment 2026-11-09. Law 141(I)/2002, art. 111(1) (read 2026-11-09): the person granted the certificate «μόλις δώσει επίσημη διαβεβαίωση πίστεως στη Δημοκρατία, στον τύπο που καθορίζεται στο Δεύτερο Πίνακα, καθίσταται πολίτης» — the signature at the court is probably this affirmation (spec/research/51, 2.9); the law text sets no time limit. q99 (2026-11-21): the partner confirms — signature and stamps on one certificate only, the other stays with the person (as in FRIEND-GUIDE-FT).",
+      "note": "At the court the stamps are put on the certificate, €9, no appointment — partner practice, q67 (2026-11-06). Signing within 3 months — partner practice, Figma comment 2026-11-09. Law 141(I)/2002, art. 111(1) (read 2026-11-09): the person granted the certificate «μόλις δώσει επίσημη διαβεβαίωση πίστεως στη Δημοκρατία, στον τύπο που καθορίζεται στο Δεύτερο Πίνακα, καθίσταται πολίτης» — the signature at the court is probably this affirmation (spec/research/51, 2.9); the law text sets no time limit. q99 (2026-11-21): the partner confirms — signature and stamps on one certificate only, the other stays with the person (as in FRIEND-GUIDE-FT). 13.12.2026: a native reader of the UA texts wrote that the affidavit on the mother's change of surname is no longer required. Not confirmed by any source; asked the partner. 14.12.2026, partner (q117): there is no official source; the affidavit is easy to make and may be asked for, her clients were asked for it; keep the line. Wording «могут попросить» instead of «нужен» (canon, section «14.12: ответы Олеси — аффидевит в суде (q117) и название экзамена ΚΕΓ (q109)»).",
       "deadlineMonths": {
         "value": 3,
         "from": "certificateReceived",
@@ -3254,7 +3519,7 @@
       "idCardWorkingDays": 15,
       "ru": "Паспорт и ID-карта — за один визит, по записи в районной администрации; свободные даты бывают через несколько недель. Паспорт: €70, ускоренно ещё €50 — готов в тот же день при подаче до 11:30, забрать в администрации Никосии; ID-карта €30, обычно около 15 рабочих дней, с оригиналом сертификата натурализации",
       "en": "Passport and ID card — in one visit, by appointment at the District Administration; free slots may be several weeks ahead. Passport: €70, express €50 extra — ready the same day if submitted before 11:30, collected at the Nicosia District Administration; ID card €30, usually about 15 working days, with the original naturalisation certificate",
-      "uk": "Паспорт і ID-картка — за один візит, за записом у районній адміністрації; вільні дати бувають через кілька тижнів. Паспорт: €70, терміново ще €50 — готовий того ж дня, якщо подати до 11:30, забрати в адміністрації Нікосії; ID-картка €30, зазвичай близько 15 робочих днів, з оригіналом сертифіката про натуралізацію",
+      "uk": "Паспорт та ID-картка — за один візит, за записом у районній адміністрації; вільні дати бувають через кілька тижнів. Паспорт: €70, терміново ще €50 — готовий того ж дня, якщо подати до 11:30, забрати в адміністрації Нікосії; ID-картка €30, зазвичай близько 15 робочих днів, з оригіналом сертифіката про натуралізацію",
       "confidence": "probable",
       "sources": [
         "GOVCY-PASSPORT-SERVICE",
@@ -3330,7 +3595,7 @@
       },
       "ru": "Дети (бланк M126) — после ID-карты родителя: пошлина €80, решение — от 8 месяцев",
       "en": "Children (form M126) — after the parent's ID card: fee €80, decision in 8 months or more",
-      "uk": "Діти (бланк M126) — після ID-картки батька чи матері: мито €80, рішення — від 8 місяців",
+      "uk": "Діти (бланк M126) — після ID-картки батька чи матері: збір €80, рішення — від 8 місяців",
       "confidence": "probable",
       "sources": [
         "MOI-M126",
@@ -3370,9 +3635,9 @@
         ],
         "note": "Art. 23(1)(ι): exempt are those not of Cypriot origin who served «χωρίς εξαγορά» (without buying out) in their country of origin before naturalisation; art. 23(2): not from the reserve; art. 23(3): on the person's request. GEEF-EXEMPTIONS: application at the local recruitment office with the naturalisation certificate (or a Civil Registry confirmation) and a certificate of service from the official authorities of that country. D237: the screen does not say «без выкупа» («это непонятно, и никто не признается») and ends with «могут получить освобождение по справке о службе» (owner 19.11: «Да, по справке», instead of «как, уточните в военкомате»). Translation, apostille, deadline and a military department course without service — not stated officially (tracker q102). Olesya 24.11 (q102, partner practice): information on how the exemption is proved in practice is fragmented — ask the army (the recruitment office) directly. Translation, apostille, deadline and a military department course stay unknown; the screen text stays as decided in D237."
       },
-      "ru": "Национальная гвардия: натурализованные мужчины до 45 лет — сокращённая служба по заявлению: 3 месяца, или 6, если гражданство получено до 26 лет; при поступлении в течение 2 лет после натурализации, позже — на 2 месяца дольше; служившие без выкупа в армии своей страны освобождаются по заявлению в военкомат со справкой о службе",
+      "ru": "Национальная гвардия: натурализованные мужчины до 45 лет — сокращённая служба по заявлению: 3 месяца или 6, если гражданство получено до 26 лет; при поступлении в течение 2 лет после натурализации, позже — на 2 месяца дольше; служившие без выкупа в армии своей страны освобождаются по заявлению в военкомат со справкой о службе",
       "en": "National Guard: naturalised men under 45 — reduced service on application: 3 months, or 6 if naturalised before 26; when enlisting within 2 years of naturalisation, otherwise 2 months longer; those who served without buying out in their country's army are exempted on application at the recruitment office with a certificate of service",
-      "uk": "Національна гвардія: натуралізовані чоловіки до 45 років — скорочена служба за заявою: 3 місяці, або 6, якщо громадянство отримано до 26 років; якщо вступити протягом 2 років після натуралізації, інакше на 2 місяці довше; ті, хто служив без викупу в армії своєї країни, звільняються за заявою до військкомату з довідкою про службу",
+      "uk": "Національна гвардія: натуралізовані чоловіки до 45 років — скорочена служба за заявою: 3 місяці або 6, якщо громадянство отримано до 26 років; якщо вступити протягом 2 років після натуралізації, інакше на 2 місяці довше; ті, хто служив без викупу в армії своєї країни, звільняються за заявою до військкомату з довідкою про службу",
       "confidence": "confirmed",
       "sources": [
         "CYLAW-19-2011",
@@ -3417,7 +3682,7 @@
         "UCY-GREEK-GENERAL"
       ],
       "decision": "D30",
-      "note": "Session given only as examPeriod (UCY sends each candidate an individual date separately): the engine counts from the last day of the period, the cautious choice. Master decision D30 (21.10.2026). Re-read 13.11.2026: «Οι ακριβείς ημερομηνίες, ώρες και ο τόπος διεξαγωγής θα κοινοποιηθούν σε κάθε υποψήφιο ξεχωριστά» (UCY-GREEK-GENERAL)."
+      "note": "Session given only as examPeriod (UCY sends each candidate an individual date separately): the engine counts from the last day of the period, the cautious choice. Master decision D30 (21.10.2026). Re-read 13.11.2026: «Οι ακριβείς ημερομηνίες, ώρες και ο τόπος διεξαγωγής θα κοινοποιηθούν σε κάθε υποψήφιο ξεχωριστά» (UCY-GREEK-GENERAL). 24.12.2026 (p135, «чёрный ящик» 01; canon «24.12, ночь: «Экзамен сдан» — прошлая сдача старше списка сессий»): a pass older than the sessions of examCalendar (the last 12 months, D194), given only by month and year, takes the last day of that month by this rule; no archive of old sessions is kept in the rules. The day moves no filing date: Greek and civic certificates do not expire (D213). How the app hands the month to the engine is the app team's; the view waits for the owner."
     },
     "greek_state": {
       "resultsAfterDays": 77,

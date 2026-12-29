@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "version": "2026.12.13-2",
-  "checkedAt": "2026-12-13",
-  "note": "Карточки документов вкладки «Документы» (план 18): где и как получить, как подавать, что проверить, что ещё известно. Только fast track (D127), без строк «для красоты» (D133). Движок файл не читает. Числа, по которым считаются окна и цена — срок действия, рабочие дни, стоимость (`validityMonths`, `typicalWorkingDays`, `costEUR`), — остаются в rules.v1.json; карточка их не повторяет. Метку точности приложение ставит по `confidence`: probable — «По опыту заявителей, уточнить у юриста»; сайты-гиды как источник не показываем (D132). Тексты обезличены (D77); вычитка — с Олесей (D119). Срок «заказать до» ждёт q31 (q57 отвечен 16.11); вопросы-проверки — q49.",
+  "version": "2026.12.22-1",
+  "checkedAt": "2026-12-15",
+  "note": "Карточки документов вкладки «Документы» (план 18): где и как получить, как подавать, что проверить, что ещё известно. Только fast track (D127), без строк «для красоты» (D133). Движок файл не читает. Числа, по которым считаются окна и цена — срок действия, рабочие дни, стоимость (`validityMonths`, `typicalWorkingDays`, `costEUR`), — остаются в rules.v1.json; карточка их не повторяет. Метку точности приложение ставит по `confidence`: probable — «По опыту заявителей, уточнить у юриста»; сайты-гиды как источник не показываем (D132). Тексты обезличены (D77); вычитка — с Олесей (D119). Срок «заказать до» ждёт q31 (q57 отвечен 16.11); вопросы-проверки — q49. 2026.12.16-4 (D362, owner 16.12 «А коротко»): the birth certificate card is short — «Выдано до 1992 года» (accepted as is; whether a repeat certificate is needed — ask a lawyer) and «Выдано с 1992 года» on a USSR form (a repeat certificate is needed); block sovietCertificateBirth is gone (birth-ussr-ua-passport, birth-ussr-repeat-remote).",
   "blocks": {
     "foreignPublicDocument": [
       {
@@ -19,8 +19,8 @@
           "en": "Into Greek or English"
         },
         "text": {
-          "ru": "Официальный перевод нужен, если документ не на греческом и не на английском.\n\n**Кто переводит**: присяжный переводчик из реестра Кипра, консульство страны, которая выдала документ, или её госорган.",
-          "uk": "Офіційний переклад потрібен, якщо документ не грецькою й не англійською.\n\n**Хто перекладає**: присяжний перекладач із реєстру Кіпру, консульство країни, що видала документ, або її державний орган.",
+          "ru": "Нужен официальный перевод, если документ не на греческом и не на английском.\n\n**Кто переводит**: присяжный переводчик из реестра Кипра, консульство страны, где выдан документ, или ведомство этой страны.",
+          "uk": "Потрібен офіційний переклад, якщо документ не грецькою й не англійською.\n\n**Хто перекладає**: присяжний перекладач із реєстру Кіпру, консульство країни, де видано документ, або відомство цієї країни.",
           "en": "An official translation is needed for a document not in Greek or English.\n\n**Who translates**: a sworn translator on the Cyprus register, the consulate of the issuing country or a government department of that country."
         },
         "confidence": "confirmed",
@@ -29,7 +29,21 @@
           "MIGRATION-RATIFICATION",
           "PIO-TRANSLATORS"
         ],
-        "note": "MOI-M127: documents «must be duly certified and translated»; MIGRATION-RATIFICATION: translation by sworn translators, a consular authority or a government department of the issuing country; PIO-TRANSLATORS: the Register of Sworn Translators. Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows). Subtitle on 2026-11-21 (Design)."
+        "note": "MOI-M127: documents «must be duly certified and translated»; MIGRATION-RATIFICATION: translation by sworn translators, a consular authority or a government department of the issuing country; PIO-TRANSLATORS: the Register of Sworn Translators. Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows). Subtitle on 2026-11-21 (Design). 2026-12-15 evening (D361, «each fact once», owner by the board card-length-26; texts wait for Olesya's proofreading): plainer words only: «госорган» → «ведомство этой страны», «страны, которая выдала документ» → «страны, где выдан документ». Same facts and items."
+      },
+      {
+        "id": "fpd-name-spelling",
+        "kind": "tip",
+        "text": {
+          "ru": "**Имя и фамилия** во всех переводах — как в загранпаспорте. Покажите его переводчику.",
+          "uk": "**Ім’я та прізвище** в усіх перекладах — як у закордонному паспорті. Покажіть його перекладачеві.",
+          "en": "**Names** in every translation are spelled as in the passport. Show it to the translator."
+        },
+        "confidence": "probable",
+        "sourceIds": [
+          "PARTNER-PRACTICE-2026"
+        ],
+        "note": "D360 (2026-12-15): the partner, 15.12 — the real pitfall is different spellings of the name across documents; keep every translation consistent (the owner gave his translators the spelling from his passport). One place (D326): this block — the birth, marriage and diploma cards, the documents that are translated; not in fpd-translation, whose rule is confirmed. 2026-12-15 evening (D361, «each fact once», owner by the board card-length-26; texts wait for Olesya's proofreading): «как в загранпаспорте» and «написание из паспорта» said the same thing twice; now once, plus the action."
       },
       {
         "id": "fpd-apostille",
@@ -44,118 +58,78 @@
           "uk": "У країні видачі",
           "en": "In the issuing country"
         },
+        "forSovietCertificate": [
+          "after1991",
+          "notSoviet"
+        ],
         "text": {
-          "ru": "**Из стран Гаагской конвенции** — с апостилем.\n\n**Из стран вне конвенции** — с дипломатическим заверением. Копии заверяют так же.",
-          "uk": "**З країн Гаазької конвенції** — з апостилем.\n\n**З країн поза конвенцією** — із дипломатичним засвідченням. Копії засвідчують так само.",
-          "en": "**From Hague Convention countries**, an apostille.\n\n**From non-Convention countries**, diplomatic certification. Copies are certified the same way."
+          "ru": "**Из стран Гаагской конвенции** — с апостилем, например из Армении, Беларуси, Казахстана, Украины. Срока у апостиля нет: поставленный давно тоже действует.\n\n**Из стран вне конвенции**, например из Иордании, — с дипломатическим заверением. Копии заверяют так же.",
+          "uk": "**З країн Гаазької конвенції** — з апостилем, наприклад з Білорусі, Вірменії, Казахстану, України. Апостиль не має строку дії: поставлений давно теж чинний.\n\n**З країн поза конвенцією**, наприклад з Йорданії, — із дипломатичним засвідченням. Копії засвідчують так само.",
+          "en": "**From Hague Convention countries**, an apostille — for example, from Armenia, Belarus, Kazakhstan or Ukraine. An apostille does not expire: an old one is still valid.\n\n**From non-Convention countries**, such as Jordan, diplomatic certification. Copies are certified the same way."
         },
         "confidence": "confirmed",
         "sourceIds": [
-          "MIGRATION-RATIFICATION"
+          "MIGRATION-RATIFICATION",
+          "HCCH-APOSTILLE-HB-2023",
+          "HCCH-APOSTILLE-STATUS"
         ],
-        "note": "Q32 closed 2026-11-16: the states a bilateral treaty may exempt are in translations.bilateralExemptionStates (probable). The card still asks for the apostille and does not name them: Cyprus says «In practice, the Apostille Convention is preferred» (HCCH-CY-APOSTILLE-2021), and an apostilled document is always accepted. Partner practice 2026-11-16 (q80): Russia without an apostille, Ukraine and Belarus with one — fpd-apostille-practice (probable). Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows). Subtitle on 2026-11-21 (Design)."
-      },
-      {
-        "id": "fpd-apostille-where",
-        "kind": "where",
-        "text": {
-          "ru": "Апостиль ставят в стране, которая выдала документ. Сам апостиль не истекает — срок бывает только у документа.",
-          "uk": "Апостиль ставлять у країні, яка видала документ. Сам апостиль не спливає — строк буває лише в документа.",
-          "en": "The apostille is issued in the country that issued the document. The apostille itself doesn’t expire; only the document can."
-        },
-        "confidence": "confirmed",
-        "sourceIds": [
-          "HCCH-APOSTILLE-HB-2023"
-        ],
-        "note": "Apostille Handbook (2023), paras 28 and 306; the Competent Authority of the State of origin issues it (Convention arts 3, 6)."
+        "note": "Q32 closed 2026-11-16: the states a bilateral treaty may exempt are in translations.bilateralExemptionStates (probable). The card still asks for the apostille and does not name them: Cyprus says «In practice, the Apostille Convention is preferred» (HCCH-CY-APOSTILLE-2021), and an apostilled document is always accepted. Partner practice 2026-11-16 (q80): Russia without an apostille, Ukraine and Belarus with one — fpd-apostille-practice (probable). Item title on 2026-11-21 (owner at the show: the card read as one block; items under expandable rows). Subtitle on 2026-11-21 (Design). 2026-12-15 day (D360, HQ board check): hidden when the birth certificate answer is before1992 — the row «Апостиль или заверение — В стране выдачи» would contradict fpd-ussr-before1992 («Апостиль и повторное не нужны») on the same screen. The tip says it once (D326); no «not needed» row. The rule stays official for every other document and answer; cards without the question (marriage, diploma) show it as before. 2026-12-15 evening (D361, «each fact once», owner by the board card-length-26; texts wait for Olesya's proofreading): the row now holds every apostille fact once. Merged in: the examples of Hague parties and Jordan outside it (were in fpd-apostille-practice; HCCH-APOSTILLE-STATUS, official) and «the apostille does not expire» (was fpd-apostille-where; HCCH-APOSTILLE-HB-2023 paras 26 and 28, official) — so the row stays confirmed. «Апостиль ставят в стране, которая выдала документ» is not repeated: the row's subtitle «В стране выдачи» says it. fpd-apostille-where is removed; the birth, marriage and diploma cards have no «Где и как получить» section now. 2026-12-15 late evening (D361, owner via HQ: the card read as if only Ukraine had been in the USSR): the example countries in alphabetical order of each language, not Ukraine first; UA «Апостиль не має строку дії» (QA: more natural)."
       },
       {
         "id": "fpd-apostille-practice",
         "kind": "tip",
         "text": {
-          "ru": "**Документы из России** принимают без апостиля: это позволяет договор Кипра с Россией о правовой помощи.\n\n**Остальные страны** — с апостилем, например Украина, Беларусь, Казахстан, Армения.\n\n**Вне Гаагской конвенции**, как Иордания, — дипломатическое заверение вместо апостиля.",
-          "uk": "**Документи з Росії** приймають без апостиля: це дозволяє договір Кіпру з Росією про правову допомогу.\n\n**Решта країн** — з апостилем, наприклад Україна, Білорусь, Казахстан, Вірменія.\n\n**Поза Гаазькою конвенцією**, як Йорданія, — дипломатичне засвідчення замість апостиля.",
-          "en": "**Documents from Russia** are accepted without an apostille under the Cyprus–Russia legal assistance treaty.\n\n**All other countries** need an apostille — for example, Ukraine, Belarus, Kazakhstan or Armenia.\n\n**Outside the Hague Convention**, as with Jordan, diplomatic certification replaces the apostille."
+          "ru": "**Документы из России** принимают без апостиля — по договору о правовой помощи между Кипром и Россией.",
+          "uk": "**Документи з Росії** приймають без апостиля — за договором про правову допомогу між Кіпром і Росією.",
+          "en": "**Documents from Russia** are accepted without an apostille under the Cyprus–Russia legal assistance treaty."
         },
+        "forSovietCertificate": [
+          "after1991",
+          "notSoviet"
+        ],
         "confidence": "probable",
         "sourceIds": [
           "PARTNER-PRACTICE-2026",
-          "HCCH-CY-APOSTILLE-2021",
-          "HCCH-APOSTILLE-STATUS"
+          "HCCH-CY-APOSTILLE-2021"
         ],
-        "note": "Partner practice, 2026-11-16 (q80): Russia without an apostille, Ukraine and Belarus with one. Owner 22.11.2026: the rule for all countries — Russia without, the others with an apostille. Cyprus lists treaties with Russia, Ukraine, Belarus and Georgia (rules translations.bilateralExemptionStates) but says it prefers the apostille (HCCH-CY-APOSTILLE-2021); in practice it is asked for Ukraine and Belarus, so for every country but Russia the card asks for the apostille — an apostilled document is always accepted (Georgia and EU public documents under Regulation 2016/1191 may be exempt, not named on purpose). Hague parties checked on the HCCH status table (HCCH-APOSTILLE-STATUS, last update 30.06.2026, read 2026-11-22): Ukraine, Belarus, Kazakhstan, Armenia are parties; Cyprus objected to no accession (A** of Azerbaijan, Kyrgyzstan, Tajikistan, Uzbekistan, India, China: objections by others only). Jordan is not a party — diplomatic certification (fpd-apostille, MIGRATION-RATIFICATION). Owner 22.11 also asked for bold on the key parts: a view change, waits for the markup agreed with Design. 22.11.2026, Design's board audit: «из остальных стран» (all but Russia), because fpd-apostille next to it uses «из других стран» for countries outside the Hague Convention."
+        "note": "Partner practice, 2026-11-16 (q80): Russia without an apostille, Ukraine and Belarus with one. Owner 22.11.2026: the rule for all countries — Russia without, the others with an apostille. Cyprus lists treaties with Russia, Ukraine, Belarus and Georgia (rules translations.bilateralExemptionStates) but says it prefers the apostille (HCCH-CY-APOSTILLE-2021); in practice it is asked for Ukraine and Belarus, so for every country but Russia the card asks for the apostille — an apostilled document is always accepted (Georgia and EU public documents under Regulation 2016/1191 may be exempt, not named on purpose). Hague parties checked on the HCCH status table (HCCH-APOSTILLE-STATUS, last update 30.06.2026, read 2026-11-22): Ukraine, Belarus, Kazakhstan, Armenia are parties; Cyprus objected to no accession (A** of Azerbaijan, Kyrgyzstan, Tajikistan, Uzbekistan, India, China: objections by others only). Jordan is not a party — diplomatic certification (fpd-apostille, MIGRATION-RATIFICATION). Owner 22.11 also asked for bold on the key parts: a view change, waits for the markup agreed with Design. 22.11.2026, Design's board audit: «из остальных стран» (all but Russia), because fpd-apostille next to it uses «из других стран» for countries outside the Hague Convention. 2026-12-15 (D360, QA): hidden when the birth certificate answer is before1992 — «Ukraine — with an apostille» would contradict fpd-ussr-before1992 («accepted as is from any republic»); the tip is about documents of the independent states. Cards without the question (marriage, diploma) show it as before. 2026-12-15 evening (D361, «each fact once», owner by the board card-length-26; texts wait for Olesya's proofreading): only the Russia exception stays here, in view (Design's board: it must not hide in the collapsed row). «Остальные страны — с апостилем, например …» and «Вне Гаагской конвенции, как Иордания, — дипломатическое заверение» repeated the row fpd-apostille and moved into it (HCCH-APOSTILLE-STATUS went with them). «между Кипром и Россией», not «Кипра с Россией»: the treaty was signed with the USSR (1984) and is in force between Cyprus and Russia."
       }
     ],
     "sovietCertificate": [
       {
-        "id": "fpd-ussr-russia",
+        "id": "fpd-ussr-before1992",
         "kind": "tip",
         "text": {
-          "ru": "**Из России**: советское свидетельство принимают как есть — дубликат не нужен, переводят само свидетельство.",
-          "uk": "**З Росії**: радянське свідоцтво приймають як є — дублікат не потрібен, перекладають саме свідоцтво.",
-          "en": "**From Russia**: a Soviet certificate is accepted as it is — no duplicate needed; translate the certificate itself."
+          "ru": "**Выдано до 1992 года**: принимают как есть — из любой республики СССР. Апостиль не нужен, переводят само свидетельство. Повторное свидетельство обычно не нужно; нужно ли оно вам — уточните у юриста.",
+          "uk": "**Видане до 1992 року**: приймають як є — з будь-якої республіки СРСР. Апостиль не потрібен, перекладають саме свідоцтво. Повторне свідоцтво зазвичай не потрібне; чи потрібне воно вам — з’ясуйте в юриста.",
+          "en": "**Issued before 1992**: accepted as is from any Soviet republic. No apostille is needed; the certificate itself is translated. A repeat certificate is usually not needed — check with a lawyer whether you need one."
         },
         "forSovietCertificate": [
-          "russia"
+          "before1992"
         ],
         "confidence": "probable",
         "sourceIds": [
+          "PARTNER-PRACTICE-2026",
           "FOUNDER-USSR-BIRTH-CERT"
         ],
-        "note": "D349, 2026-12-12: the owner filed his own fast track application with a USSR birth certificate from Russia (FOUNDER-USSR-BIRTH-CERT); «Олесю можно не ждать — это подтверждённая информация»; the partner is asked to confirm or correct (olesya q116). No Cyprus or Russian official source says it; no apostille for Russia is fpd-apostille-practice. 2026-12-13, plan 26 (A): fpd-ussr split by country into fpd-ussr-russia, fpd-ussr-ukraine and fpd-ussr-other, moved with fpd-ussr-ua to block sovietCertificate (birth and marriage certificates only; the diploma card showed them by mistake through foreignPublicDocument). Texts unchanged."
+        "note": "D360 (owner, 2026-12-15; q116): the partner, 14–15.12 — certificates issued in the USSR are accepted without an apostille from any republic (a Belarusian one with no problems; applicants from different republics say the same; in the fast track chat people file with USSR certificates); the owner filed with a Russian one (D349). Ukraine does not apostille Soviet originals at all (UA-APOSTILLE-RULES-2023, p. 4), so Cyprus cannot be asking for one. Likely legal reason — article 15 of the USSR–Cyprus treaty of 19.01.1984, not said on the card (not an official CRMD position). Replaces fpd-ussr-russia, fpd-ussr-ukraine and fpd-ussr-other (2026-12-13–15, by where the record is kept). «Ukraine included» answers fpd-apostille-practice («Ukraine — with an apostille», for documents of independent Ukraine) on the same card. No-break space after «1992» (RU, UA). 2026-12-15 evening (D361, «each fact once», owner by the board card-length-26; texts wait for Olesya's proofreading): plainer words; «свидетельство» said once. Same facts. 2026-12-15 late evening (D361, owner via HQ: the card read as if only Ukraine had been in the USSR): «из Украины тоже» dropped — «из любой республики СССР» covers every republic, Ukraine included (owner: «как-будто Украина единственная кто была в СССР»). 2026-12-16 (HQ, A+): main got its own wording of this tip for the 22.12 build («свидетельство принимают как есть из любой республики СССР», cards 2026.12.16-1); merged here, the D361 wording above wins (same facts). Olesya's q118 edits apply to this text. 2026-12-16 night (D362, owner «А коротко», by the q118 board; Olesya q118): the short card. «Апостиль не нужен» and, for everyone, «Повторное свидетельство обычно не нужно; нужно ли оно вам — уточните у юриста» — Olesya's «необходимость получить дубликат … уточните у юриста» from her «In general» sentence on all Soviet certificates; it replaces the Ukraine-only «по желанию» tip (birth-ussr-ua-passport, dropped). Her «по закону» is not said: Cyprus names the 1984 USSR treaty (Law 172/1986) only for Russia, Ukraine, Belarus and Georgia and prefers the apostille (HCCH-CY-APOSTILLE-2021, re-read 16.12; spec/research/63, «16.12, вечер»), so «any republic» rests on practice — probable."
       },
       {
-        "id": "fpd-ussr-ukraine",
+        "id": "fpd-ussr-after1991",
         "kind": "tip",
         "text": {
-          "ru": "**Из Украины**: на советское свидетельство Украина апостиль не ставит, поэтому нужно повторное свидетельство нового образца с апостилем — его и переводят.",
-          "uk": "**З України**: на радянське свідоцтво Україна апостиль не ставить, тому потрібне повторне свідоцтво нового зразка з апостилем — його й перекладають.",
-          "en": "**From Ukraine**: Ukraine doesn’t apostille Soviet certificates, so a repeat certificate in the current format with an apostille is needed, and that is what gets translated."
+          "ru": "**Выдано с 1992 года** на бланке СССР: такое свидетельство за границей обычно не принимают — нужно повторное нового образца. Его выдаёт ЗАГС страны, где хранится запись; переводят уже его.",
+          "uk": "**Видане з 1992 року** на бланку СРСР: таке свідоцтво за кордоном зазвичай не приймають — потрібне повторне нового зразка. Його видає орган РАЦС країни, де зберігається запис; перекладають уже його.",
+          "en": "**Issued after 1991** on a USSR form, the certificate is usually not accepted abroad: a repeat certificate in the current format is needed. It comes from the civil registry of the country that keeps the record; that is what gets translated."
         },
         "forSovietCertificate": [
-          "ukraine"
-        ],
-        "confidence": "probable",
-        "sourceIds": [
-          "UA-APOSTILLE-RULES-2023",
-          "PARTNER-PRACTICE-2026"
-        ],
-        "note": "2026-12-12, Ukrainian readers of the UA texts (via the owner): Ukrainians must get a new-format certificate. UA-APOSTILLE-RULES-2023, p. 4: originals of documents issued by bodies of the former Soviet republics are not accepted for an apostille (except UkrSSR education documents), and a copy of a civil-status document gets one only after the original — so a Soviet certificate with the record in Ukraine cannot be apostilled at all. Split by where the record is kept, not by citizenship. Not said on purpose: a repeat certificate issued by the embassy itself (p. 3; olesya q116). Probable: the apostille for Ukrainian documents is itself partner practice (fpd-apostille-practice). Order-by times — rules.v1.json documents[birth_certificate].leadTime. 2026-12-13, plan 26 (A): fpd-ussr split by country into fpd-ussr-russia, fpd-ussr-ukraine and fpd-ussr-other, moved with fpd-ussr-ua to block sovietCertificate (birth and marriage certificates only; the diploma card showed them by mistake through foreignPublicDocument). Texts unchanged."
-      },
-      {
-        "id": "fpd-ussr-ua",
-        "kind": "tip",
-        "text": {
-          "ru": "Повторное свидетельство из Украины можно получить, не въезжая туда. Без доверенности его может получить родитель, по доверенности — другой человек; по словам посольства, это занимает 7–10 дней. Через посольство Украины в Никосии — дольше: от 3 месяцев до года.",
-          "uk": "Повторне свідоцтво з України можна отримати, не їдучи туди. Без довіреності його може отримати один із батьків, за довіреністю — інша людина; за словами посольства, це займає 7–10 днів. Через посольство України в Нікосії — довше: від 3 місяців до року.",
-          "en": "A repeat certificate from Ukraine can be obtained without going there. A parent can get it without a power of attorney, anyone else with one; according to the embassy, this takes 7–10 days. Through the Embassy of Ukraine in Nicosia it takes longer, from 3 months to a year."
-        },
-        "forSovietCertificate": [
-          "ukraine"
-        ],
-        "confidence": "confirmed",
-        "sourceIds": [
-          "UA-EMBASSY-CY-DOCS-REQUEST",
-          "UA-MINJUST-REPEAT-CERT"
-        ],
-        "note": "D349, 2026-12-12: the owner — many Ukrainians cannot go back to Ukraine or would not be let out again, so the card says how to get the repeat certificate from Cyprus. Embassy of Ukraine in Cyprus (UA-EMBASSY-CY-DOCS-REQUEST, page of 17.03.2025): a parent gets a repeat birth certificate «взагалі без будь-яких доручень»; a third person in Ukraine with a power of attorney (relatives, friends, a lawyer or notary) sends the document «протягом 7-10 днів»; the embassy's own request from Ukraine takes «від 3 до 6 місяців (в даний час до 1 року)», 45 € with an apostille plus the apostille state fee, and the embassy advises it only when a power of attorney is impossible. Ministry of Justice (UA-MINJUST-REPEAT-CERT): a repeat certificate has the same legal force as the first, a representative with a notarised power of attorney may get it, under martial law at any DRATsS office on government-controlled territory. An apostille may be asked for by any person or their representative (UA-APOSTILLE-RULES-2023, p. 5). Fees and the power of attorney at the embassy (28–55 €) are in the source note, not on the card. Not said: Diia — delivery only within Ukraine, no online apostille yet (research 12.12, kmu.gov.ua 30.11.2026 and 02.03.2026, not added as sources). Times feed a future «order by» field (rules/SCHEMA.md, q31): 7–10 days with a power of attorney, 3–12 months via the embassy. 13.12, «Дизайн» (d128): no-break space in «7–10 дней» and «3 месяцев» (U+2060 after the en dash is refused by the validator as an invisible character): «3» hung at the line end on SE and Android 360. 2026-12-13: moved to block sovietCertificate, only for «ukraine» once the person has answered."
-      },
-      {
-        "id": "fpd-ussr-other",
-        "kind": "tip",
-        "text": {
-          "ru": "**Из других стран**: свидетельство, выданное ещё в СССР, лучше заменить дубликатом из страны, где хранится запись, и переводить уже дубликат — с апостилем, если он нужен документам этой страны.",
-          "uk": "**З інших країн**: свідоцтво, видане ще в СРСР, краще замінити дублікатом із країни, де зберігається запис, і перекладати вже дублікат — з апостилем, якщо він потрібен документам цієї країни.",
-          "en": "**From other countries**: a certificate issued back in the USSR is best replaced with a duplicate from the country that keeps the record; translate the duplicate, with an apostille if that country’s documents need one."
-        },
-        "forSovietCertificate": [
-          "otherUssr"
+          "after1991"
         ],
         "confidence": "probable",
         "sourceIds": [
           "PARTNER-PRACTICE-2026"
         ],
-        "note": "Partner practice, 2026-11-16 (q80): for certificates from the former Soviet republics people are advised to get a duplicate, apostille it and only then translate it. Belarus, Kazakhstan and the other republics stay so until the partner answers olesya q116. 2026-12-13, plan 26 (A): fpd-ussr split by country into fpd-ussr-russia, fpd-ussr-ukraine and fpd-ussr-other, moved with fpd-ussr-ua to block sovietCertificate (birth and marriage certificates only; the diploma card showed them by mistake through foreignPublicDocument). Texts unchanged."
+        "note": "D360 (owner, 2026-12-15; q116): the partner, 14.12 — certificates of the «transitional period» (no USSR any more, the forms still Soviet) need a duplicate with an apostille; 15.12 — a Kyrgyz certificate on a Soviet-style form issued after the USSR was replaced. «Usually» — a law firm's page (inseinin.com.ua, 12.10.2026, read by HQ's research 14.12, not a source here) says Ukraine's 1991–2003 forms are «for use abroad in most cases not suitable». That a repeat certificate is needed is the window's main line (canon documents.birthCert.repeat.need, since 15.12 without «с апостилем»: Russia's documents need none); whether an apostille is needed is fpd-apostille and fpd-apostille-practice, where it is put — fpd-apostille-where; not repeated here (D326). How to get it from Cyprus: Russia and Ukraine — birth-ussr-repeat-remote (birth card; was fpd-ussr-ru and fpd-ussr-ua until D361); the other republics — no route of their own yet, the window says to ask that country's embassy (spec/research/63). No-break space after «1992» (RU, UA). 2026-12-15 evening (D361, «each fact once», owner by the board card-length-26; texts wait for Olesya's proofreading): plainer words. «на бланке СССР» stays: the block is also on the marriage card, which has no question, and a modern certificate issued after 1991 is accepted. Same facts. 2026-12-16 night (D362, owner «А коротко», by the q118 board; Olesya q118: «после 1992 если бланк СССР — получайте дубликат»): the short card says outright that a repeat certificate in the current format is needed and where it comes from. No paths, times or «заказать до» any more (no window, no reminder for this card): Olesya found them too much, and no source gives one time for every country (spec/research/63, «16.12, вечер»)."
       }
     ]
   },
@@ -178,7 +152,7 @@
           },
           "text": {
             "ru": "Онлайн через DIGIPOL с подтверждённым CY Login или лично в районном отделе выдачи справок. Иностранцам к заявке — ВНЖ и паспорт.",
-            "uk": "Онлайн через DIGIPOL з підтвердженим CY Login або особисто в районному відділі видачі довідок. Іноземцям до заяви — посвідка і паспорт.",
+            "uk": "Онлайн через DIGIPOL з підтвердженим CY Login або особисто в районному відділі видачі довідок. Іноземцям до заяви — посвідка на проживання і паспорт.",
             "en": "Online via DIGIPOL with a verified CY Login, or in person at the district certificate office. Foreign nationals attach their residence permit and passport."
           },
           "confidence": "confirmed",
@@ -269,7 +243,7 @@
           },
           "text": {
             "ru": "Услуга «Social Insurance Account Statement», вход с подтверждённым CY Login. В ней все взносы или взносы за один год; для официальных целей она тоже годится.",
-            "uk": "Послуга «Social Insurance Account Statement», вхід із підтвердженим CY Login. У ній усі внески або внески за один рік; для офіційних цілей вона теж годиться.",
+            "uk": "Послуга «Social Insurance Account Statement», вхід із підтвердженим CY Login. У ній зазначено всі внески або внески за один рік; її також можна використовувати для офіційних цілей.",
             "en": "The “Social Insurance Account Statement” service; logging in needs a verified CY Login. It shows all contributions or those of one year and can be used for official purposes."
           },
           "confidence": "confirmed",
@@ -293,7 +267,7 @@
           },
           "text": {
             "ru": "Справку — certificate of social contributions — запрашивают **письмом** в соцстрах своего района.",
-            "uk": "Довідку — certificate of social contributions — запитують **листом** до соцстраху свого району.",
+            "uk": "Довідку (certificate of social contributions) можна отримати, надіславши **письмовий запит** до служби соціального страхування свого району.",
             "en": "It is requested **by email** from the social insurance office of the district."
           },
           "list": [
@@ -435,8 +409,8 @@
             "en": "In the M127 form"
           },
           "text": {
-            "ru": "Раздел «Δημοσιεύματα»: кто подал заявление, где живёт и куда писать тем, кто знает причину отказать",
-            "uk": "Розділ «Δημοσιεύματα»: хто подав заяву, де живе і куди писати тим, хто знає причину відмовити",
+            "ru": "Раздел «Δημοσιεύματα»: кто подал заявление, где живёт и куда писать тем, кому известны основания для отказа",
+            "uk": "Розділ «Δημοσιεύματα»: хто подав заяву, де живе і куди писати тим, кому відомі підстави для відмови",
             "en": "Section «Δημοσιεύματα»: who has applied, where they live, and where anyone who knows a reason to refuse can write"
           },
           "confidence": "confirmed",
@@ -658,7 +632,7 @@
           "kind": "where",
           "text": {
             "ru": "В самом бланке M127, раздел V, — страны, где человек был за время жизни на Кипре: страна и даты «с» и «по». Цель поездки бланк не спрашивает.",
-            "uk": "У самому бланку M127, розділ V, — країни, де людина була за час життя на Кіпрі: країна та дати «з» і «по». Мету поїздки бланк не запитує.",
+            "uk": "У самому бланку M127, розділ V, — країни, де людина була за час життя на Кіпрі: країна та дати «з» і «до». Мету поїздки у бланку не потрібно зазначати.",
             "en": "The M127 form itself, section V, lists the countries visited while living in Cyprus: the country and the “from” and “to” dates. The form does not ask the purpose of the trip."
           },
           "confidence": "confirmed",
@@ -801,7 +775,7 @@
           "kind": "tip",
           "text": {
             "ru": "**Со статусом BCS** справка не нужна: так сказано в списке M127, страница M127 такого исключения не называет. По практике вместо справки принимают отметку BCS на ARC.\n\n**Супруг** прикладывает копию ARC главного заявителя с этой отметкой.\n\n**Запасной вариант** — письмо компании о том, что она входит в перечень.",
-            "uk": "**Зі статусом BCS** довідка не потрібна: так сказано у списку M127, сторінка M127 такого виключення не називає. За практикою замість довідки приймають позначку BCS на ARC.\n\n**Чоловік або дружина** додає копію ARC головного заявника з цією позначкою.\n\n**Запасний варіант** — лист компанії про те, що вона входить до переліку.",
+            "uk": "**Зі статусом BCS** довідка не потрібна: так сказано у списку M127, сторінка M127 такого винятку не називає. За практикою замість довідки приймають позначку BCS на ARC.\n\n**Чоловік або дружина** додає копію ARC головного заявника з цією позначкою.\n\n**Запасний варіант** — лист компанії про те, що вона входить до переліку.",
             "en": "**With BCS status**, the certificate is not needed: the M127 list says so, though the M127 page names no such exception. In practice the BCS mark on the ARC is accepted instead.\n\n**A spouse** attaches a copy of the main applicant’s ARC with that mark.\n\n**The fallback** is a letter from the company saying it is on the list."
           },
           "confidence": "probable",
@@ -884,15 +858,15 @@
           "list": [
             {
               "text": {
-                "ru": "**Экзамен A2 или B1** — сертификат об успешной сдаче экзамена по греческому, по случаю",
-                "uk": "**Іспит A2 або B1** — сертифікат про успішне складання іспиту з грецької, за випадком",
+                "ru": "**Экзамен A2 или B1** — сертификат об успешной сдаче экзамена по греческому, в зависимости от случая",
+                "uk": "**Іспит A2 або B1** — сертифікат про успішне складання іспиту з грецької мови, залежно від ситуації",
                 "en": "**A2 or B1 exam**: a certificate of success in a Greek language exam, as applicable"
               }
             },
             {
               "text": {
                 "ru": "**Школа UCY** — сертификат Школы современного греческого Университета Кипра",
-                "uk": "**Школа UCY** — сертифікат Школи сучасної грецької Університету Кіпру",
+                "uk": "**Школа UCY** — сертифікат Школи сучасної грецької мови Університету Кіпру",
                 "en": "**UCY school**: a certificate from the School of Modern Greek of the University of Cyprus"
               }
             },
@@ -975,8 +949,8 @@
           "id": "greek-noterm",
           "kind": "tip",
           "text": {
-            "ru": "Срок годности греческого сертификата в списке M127 не указан — в отличие от справки о несудимости. По практике Министерство внутренних дел принимает сертификат любой давности.",
-            "uk": "Строк чинності грецького сертифіката в списку M127 не зазначено — на відміну від довідки про несудимість. За практикою Міністерство внутрішніх справ приймає сертифікат будь-якої давності.",
+            "ru": "Срок годности сертификата по греческому в списке M127 не указан — в отличие от справки о несудимости. По практике Министерство внутренних дел принимает сертификат любой давности.",
+            "uk": "Строк чинності сертифіката з грецької мови в списку M127 не зазначено — на відміну від довідки про несудимість. За практикою Міністерство внутрішніх справ приймає сертифікат будь-якої давності.",
             "en": "The M127 list sets no validity term for the Greek certificate, unlike the criminal record certificate. In practice the Ministry of the Interior accepts a certificate of any age."
           },
           "confidence": "probable",
@@ -996,7 +970,7 @@
           "kind": "submit",
           "text": {
             "ru": "Сертификат об успешной сдаче экзамена по основам современной политической и общественной жизни Кипра с результатом не ниже проходного балла.\n\nОригинал или копия в списке не указаны.",
-            "uk": "Сертифікат про успішне складання іспиту з основ сучасного політичного й суспільного життя Кіпру з результатом не нижче прохідного балу.\n\nОригінал чи копія в списку не зазначені.",
+            "uk": "Сертифікат про успішне складання іспиту з основ сучасного політичного й суспільного життя Кіпру з результатом не нижче прохідного бала.\n\nОригінал чи копія в списку не зазначені.",
             "en": "A certificate of success in the evaluation exam on the basic elements of the contemporary political and social reality of Cyprus, with a result at or above the pass mark.\n\nThe list does not say original or copy."
           },
           "confidence": "confirmed",

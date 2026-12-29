@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "checkedAt": "2026-11-30",
+  "checkedAt": "2026-12-27",
   "sources": [
     {
       "id": "MOI-M127",
@@ -94,11 +94,11 @@
         "en": "Law 76(I)/2024: citizenship amendments",
         "uk": "Закон 76(I)/2024: поправки про громадянство"
       },
-      "url": "https://cylaw.org/nomoi/arith/2024_1_076.pdf",
+      "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/826FAF3838C15042C2258B2E0021A40A/$file/5001%2031%205%202024%20PARARTHMA%201o%20MEROS%20I.pdf",
       "kind": "official",
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-12-24",
       "openedInResearch": true,
-      "note": "Re-read 2026-10-26 (WebFetch copy, 3 pages, Greek). s.4(δ) replaces the opening of art. 111B(2): highly skilled person «το οποίο έχει γνώση της ελληνικής γλώσσας επιπέδου Α2 ή Β1»; prior periods «δεν είναι μικρότερα των τεσσάρων (4) ετών για τον κάτοχο πιστοποιητικού γλωσσομάθειας επιπέδου Α2 ή των τριών (3) ετών για τον κάτοχο πιστοποιητικού γλωσσομάθειας επιπέδου Β1» or of a Greek-medium school diploma or degree. No «τουλάχιστον» next to the level (Q22). s.4(β) adds «και προφορική» to 111B(1)(δ). 22.11.2026: name says what is amended (Design's audit of the source board). 22.11.2026: name fits two plaque lines on Android 360 (DESIGN.md п. 40, D262). Re-read 2026-11-24 in Chrome (r10): the PDF is the same (Last-Modified 03.06.2024)."
+      "note": "Re-read 2026-10-26 (WebFetch copy, 3 pages, Greek). s.4(δ) replaces the opening of art. 111B(2): highly skilled person «το οποίο έχει γνώση της ελληνικής γλώσσας επιπέδου Α2 ή Β1»; prior periods «δεν είναι μικρότερα των τεσσάρων (4) ετών για τον κάτοχο πιστοποιητικού γλωσσομάθειας επιπέδου Α2 ή των τριών (3) ετών για τον κάτοχο πιστοποιητικού γλωσσομάθειας επιπέδου Β1» or of a Greek-medium school diploma or degree. No «τουλάχιστον» next to the level (Q22). s.4(β) adds «και προφορική» to 111B(1)(δ). 22.11.2026: name says what is amended (Design's audit of the source board). 22.11.2026: name fits two plaque lines on Android 360 (DESIGN.md п. 40, D262). Re-read 2026-11-24 in Chrome (r10): the PDF is the same (Last-Modified 03.06.2024). 24.12.2026 (r82, n29): the link is the Official Gazette copy, no. 5001, 31.05.2024, Annex I Part I, p. 354 (spec/research/67, «Законы в Официальной газете»), in place of the cylaw PDF (https://cylaw.org/nomoi/arith/2024_1_076.pdf, the same law; the quotes above were read in the cylaw copy, the Gazette copy was found by its number, issue and page): Google Play asked for official sources, and cylaw is a private site."
     },
     {
       "id": "KDP-117-2024",
@@ -106,13 +106,13 @@
       "name": {
         "ru": "Акт 117/2024: признанные сертификаты греческого",
         "en": "Act 117/2024: recognised Greek certificates",
-        "uk": "Акт 117/2024: визнані сертифікати з грецької"
+        "uk": "Акт 117/2024: визнані сертифікати з грецької мови"
       },
-      "url": "https://www.cylaw.org/KDP/data/2024_1_117.pdf",
+      "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/7329A4A122CF8228C2258AEF0024C7E3/$file/5863%2029%203%202024%20PARARTIMA%203o%20MEROS%20I.pdf",
       "kind": "official",
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-12-24",
       "openedInResearch": true,
-      "note": "Re-read 2026-10-28 (WebFetch copy, 1 page, Greek; Official Gazette 5863, 29.3.2024, made 21.3.2024 under art. 111B(1)(δ)): names only the Centre for the Greek Language certificate; no mention of the University of Cyprus. Re-read 2026-10-26 (WebFetch copy, 1 page, Greek). Recognises the Centre for the Greek Language certificate «ως το πιστοποιητικό γλωσσομάθειας για τα επίπεδα γνώσης της Ελληνικής γλώσσας Α2 και Β1»; no «τουλάχιστον» or higher-level clause (Q22). Superseded in scope by KDP-402-2024, which lists all accepted certificates. Re-read 2026-11-12 (cylaw PDF): the Minister of Interior designates «το Πιστοποιητικό Επιτυχίας σε Εξετάσεις Πιστοποίησης Ελληνομάθειας που διεξάγονται από το Κέντρο Ελληνικής Γλώσσας της Ελληνικής Δημοκρατίας μέσω της Υπηρεσίας Εξετάσεων … ως το πιστοποιητικό γλωσσομάθειας για τα επίπεδα … Α2 και Β1 … για σκοπούς υποβολής αίτησης για πολιτογράφηση» (29.3.2024). 22.11.2026: name fits two plaque lines on Android 360 (DESIGN.md п. 40, D262)."
+      "note": "Re-read 2026-10-28 (WebFetch copy, 1 page, Greek; Official Gazette 5863, 29.3.2024, made 21.3.2024 under art. 111B(1)(δ)): names only the Centre for the Greek Language certificate; no mention of the University of Cyprus. Re-read 2026-10-26 (WebFetch copy, 1 page, Greek). Recognises the Centre for the Greek Language certificate «ως το πιστοποιητικό γλωσσομάθειας για τα επίπεδα γνώσης της Ελληνικής γλώσσας Α2 και Β1»; no «τουλάχιστον» or higher-level clause (Q22). Superseded in scope by KDP-402-2024, which lists all accepted certificates. Re-read 2026-11-12 (cylaw PDF): the Minister of Interior designates «το Πιστοποιητικό Επιτυχίας σε Εξετάσεις Πιστοποίησης Ελληνομάθειας που διεξάγονται από το Κέντρο Ελληνικής Γλώσσας της Ελληνικής Δημοκρατίας μέσω της Υπηρεσίας Εξετάσεων … ως το πιστοποιητικό γλωσσομάθειας για τα επίπεδα … Α2 και Β1 … για σκοπούς υποβολής αίτησης για πολιτογράφηση» (29.3.2024). 22.11.2026: name fits two plaque lines on Android 360 (DESIGN.md п. 40, D262). 24.12.2026 (r82, n29): the link is the Official Gazette copy, no. 5863, 29.03.2024, Annex III Part I, p. 741, the last page of the PDF (spec/research/67), in place of the cylaw PDF (https://www.cylaw.org/KDP/data/2024_1_117.pdf); the Gazette page was read on screen on 2026-12-24: the same order of the Minister of the Interior under art. 111B(1)(δ)."
     },
     {
       "id": "KDP-402-2024",
@@ -120,13 +120,27 @@
       "name": {
         "ru": "Акт 402/2024: подтверждения греческого A2/B1",
         "en": "Act 402/2024: accepted proof of Greek A2/B1",
-        "uk": "Акт 402/2024: підтвердження грецької A2/B1"
+        "uk": "Акт 402/2024: підтвердження грецької мови A2/B1"
       },
-      "url": "https://www.cylaw.org/KDP/data/2024_1_402.pdf",
+      "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/2324BECEA1F213F1C2258BE40022EB92/$file/5910%2029%2011%202024%20PARARTIMA%203o%20MEROS%20I.pdf",
       "kind": "official",
-      "checkedAt": "2026-11-24",
+      "checkedAt": "2026-12-24",
       "openedInResearch": true,
-      "note": "Re-read 2026-10-28 (WebFetch copy, 1 page, Greek, text layer readable). Items 4 and 5 verbatim: «Το Πιστοποιητικό Επιτυχίας σε Εξετάσεις Ελληνομάθειας (Επίπεδα Α2 και Β1) του Σχολείου Ελληνικής Γλώσσας της Φιλοσοφικής Σχολής του Πανεπιστημίου Κύπρου» and «Το Πιστοποιητικό επιτυχούς παρακολούθησης προγράμματος Ελληνικής Γλώσσας (Επίπεδα Α2 και Β1)» of the same School, each «θα πρέπει απαραίτητα να συνοδεύεται από βεβαίωση με πρωτότυπη σφραγίδα του Σχολείου Ελληνικής Γλώσσας». The UCY School certificate is accepted at a level, not as a level exemption: removed from routes.*.language.exemption. In force on publication («τίθεται σε ισχύ με τη δημοσίευσή του»). Read 2026-10-26 (WebFetch copy, 1 page, Greek; Official Gazette 5910, 29.11.2024, made 22.11.2024 under art. 111B(1)(δ)). Sets «τα αποδεκτά τεκμήρια γνώσης της Ελληνικής Γλώσσας για τα επίπεδα Α2 και Β1»: 1) Centre for the Greek Language certificate (A2 and B1) offered in Cyprus via the MOEC Examination Service; 2) MOEC basic-knowledge certificate (A2) for migrants, held until 2023; 3) MOEC B1 certificate, held until 2022; 4) UCY School of Greek Language certificate (A2 and B1) «το οποίο θα πρέπει απαραίτητα να συνοδεύεται από βεβαίωση με πρωτότυπη σφραγίδα»; 5) UCY course completion certificate (A2 and B1), same stamp requirement. No higher-level clause (Q22). 22.11.2026: name fits two plaque lines on Android 360 (DESIGN.md п. 40, D262)."
+      "note": "Re-read 2026-10-28 (WebFetch copy, 1 page, Greek, text layer readable). Items 4 and 5 verbatim: «Το Πιστοποιητικό Επιτυχίας σε Εξετάσεις Ελληνομάθειας (Επίπεδα Α2 και Β1) του Σχολείου Ελληνικής Γλώσσας της Φιλοσοφικής Σχολής του Πανεπιστημίου Κύπρου» and «Το Πιστοποιητικό επιτυχούς παρακολούθησης προγράμματος Ελληνικής Γλώσσας (Επίπεδα Α2 και Β1)» of the same School, each «θα πρέπει απαραίτητα να συνοδεύεται από βεβαίωση με πρωτότυπη σφραγίδα του Σχολείου Ελληνικής Γλώσσας». The UCY School certificate is accepted at a level, not as a level exemption: removed from routes.*.language.exemption. In force on publication («τίθεται σε ισχύ με τη δημοσίευσή του»). Read 2026-10-26 (WebFetch copy, 1 page, Greek; Official Gazette 5910, 29.11.2024, made 22.11.2024 under art. 111B(1)(δ)). Sets «τα αποδεκτά τεκμήρια γνώσης της Ελληνικής Γλώσσας για τα επίπεδα Α2 και Β1»: 1) Centre for the Greek Language certificate (A2 and B1) offered in Cyprus via the MOEC Examination Service; 2) MOEC basic-knowledge certificate (A2) for migrants, held until 2023; 3) MOEC B1 certificate, held until 2022; 4) UCY School of Greek Language certificate (A2 and B1) «το οποίο θα πρέπει απαραίτητα να συνοδεύεται από βεβαίωση με πρωτότυπη σφραγίδα»; 5) UCY course completion certificate (A2 and B1), same stamp requirement. No higher-level clause (Q22). 22.11.2026: name fits two plaque lines on Android 360 (DESIGN.md п. 40, D262). 24.12.2026 (r82, n29): the link is the Official Gazette copy, no. 5910, 29.11.2024, Annex III Part I, PDF page 83 (printed 2731) (spec/research/67), in place of the cylaw PDF (https://www.cylaw.org/KDP/data/2024_1_402.pdf). Text re-read in the Gazette PDF: the five items as above, «Το παρόν Διάταγμα τίθεται σε ισχύ με τη δημοσίευσή του», made 22.11.2024."
+    },
+    {
+      "id": "KDP-401-2024",
+      "title": "KDP 401/2024: fee for the accelerated examination of a naturalisation application (art. 111B(7))",
+      "name": {
+        "ru": "Акт 401/2024: пошлина за ускоренное рассмотрение",
+        "en": "Act 401/2024: accelerated examination fee",
+        "uk": "Акт 401/2024: мито за прискорений розгляд"
+      },
+      "url": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/2324BECEA1F213F1C2258BE40022EB92/$file/5910%2029%2011%202024%20PARARTIMA%203o%20MEROS%20I.pdf",
+      "kind": "official",
+      "checkedAt": "2026-12-24",
+      "openedInResearch": true,
+      "note": "Read 2026-12-24 (r82) in the Official Gazette no. 5910, 29.11.2024, Annex III Part I, PDF page 82 (printed 2730), the same issue as KDP-402-2024. The Minister of the Interior, under art. 111B(7) of the Civil Registry Law, sets «το τέλος της αίτησης για απόκτηση της κυπριακής υπηκοότητας με πολιτογράφηση με διαδικασία ταχείας εξέτασης» at «5 χιλιάδων ευρώ»; made 22.11.2024, in force on publication. Matches routes.fast_track_*.fees.acceleratedEUR 5000 (MOI-M127, M127 list item 16). The order sets only this fee: applicationEUR 500 and onApprovalEUR 500 come from the M127 page."
     },
     {
       "id": "CYLAW-CAP105-18H",
@@ -148,7 +162,7 @@
       "name": {
         "ru": "Закон 143(I)/2009: греческий A2 и экзамен для LTR",
         "en": "Law 143(I)/2009: Greek A2 and exam for LTR",
-        "uk": "Закон 143(I)/2009: грецька A2 та іспит для LTR"
+        "uk": "Закон 143(I)/2009: грецька мова A2 та іспит для LTR"
       },
       "url": "https://www.cylaw.org/nomoi/arith/2009_1_143.pdf",
       "kind": "official",
@@ -428,7 +442,7 @@
       "name": {
         "ru": "Миграционный департамент: ВНЖ BCS, подача и сроки",
         "en": "Migration Department: BCS permit, filing and timing",
-        "uk": "Міграційний департамент: посвідка BCS, подача і строки"
+        "uk": "Міграційний департамент: посвідка BCS, подання і строки"
       },
       "url": "https://www.gov.cy/mip-md/en/documents/procedure-for-application-submission-for-entry-and-residence-processing-time-and-maximum-duration-of-residence/",
       "kind": "official",
@@ -540,7 +554,7 @@
       "name": {
         "ru": "Университет Кипра: греческий, январь 2027",
         "en": "University of Cyprus: Greek, January 2027",
-        "uk": "Університет Кіпру: грецька, січень 2027"
+        "uk": "Університет Кіпру: грецька мова, січень 2027"
       },
       "url": "https://www.ucy.ac.cy/mogr/certification-exams/general-information/",
       "kind": "official",
@@ -1263,7 +1277,7 @@
       "name": {
         "ru": "Университет Кипра: экзамены по греческому",
         "en": "University of Cyprus: Greek exams",
-        "uk": "Університет Кіпру: іспити з грецької"
+        "uk": "Університет Кіпру: іспити з грецької мови"
       },
       "url": "https://www.ucy.ac.cy/mogr/greek-language-certification-exams/general-information/?lang=en",
       "kind": "official",
@@ -1277,7 +1291,7 @@
       "name": {
         "ru": "Университет Кипра: греческий, январь 2026",
         "en": "University of Cyprus: Greek, January 2026",
-        "uk": "Університет Кіпру: грецька, січень 2026"
+        "uk": "Університет Кіпру: грецька мова, січень 2026"
       },
       "url": "https://www.ucy.ac.cy/mogr/greek-language-certification-exams/greek-language-examinations-january-2026/?lang=en",
       "kind": "official",
@@ -1444,14 +1458,14 @@
       "title": "Migration Department: family members of Cypriots (posted 30.12.2025)",
       "name": {
         "ru": "Миграционный департамент: члены семьи граждан Кипра",
-        "en": "Migration Department: family members of Cypriots",
+        "en": "Migration Department: family members of Cypriot citizens",
         "uk": "Міграційний департамент: члени сім’ї громадян Кіпру"
       },
       "url": "https://www.gov.cy/mip-md/en/documents/temporary-residence/family-members-of-cypriots/",
       "kind": "official",
-      "checkedAt": "2026-11-21",
+      "checkedAt": "2026-12-27",
       "openedInResearch": true,
-      "note": "Read 2026-11-21 in the in-app browser. Non-dependent family members of Cypriot citizens, «spouses/ partners and parents of minor Cypriot citizens have free access to the labour market including self-employment»."
+      "note": "Read 2026-11-21 in the in-app browser. Non-dependent family members of Cypriot citizens, «spouses/ partners and parents of minor Cypriot citizens have free access to the labour market including self-employment». Re-read 2026-12-27 (r87): «The entry and residence for third-country nationals who are family members of a Cypriot citizen is governed by the Aliens and Immigration Law (Cap. 105).» Family members: «Third country nationals who have conducted a marriage or a civil union with a Cypriot citizen»; direct ascendants of a minor Cypriot citizen; descendants under 21 or dependent; dependent ascendants. Retention after divorce, annulment or death: «can apply for a residence permit as other family member of Cypriot citizen, given that the marriage lasted for a long period of time …»; «These persons retain a residence right exclusively on a personal basis.» Re-entry with a valid permit «provided that the person concerned has not remained outside the Republic for more than three months». «In case of employment the maximum duration of residence permit is five years.» «The family members of the Cypriot citizens may reside in the Republic without a time limit, provided that their residence conditions continue to be met». «Non-dependent family members of Cypriot citizens, i.e. spouses/ partners and parents of minor Cypriot citizens have free access to the labour market including self-employment.» Fees: residence permit without employment €50, with remunerated employment €80, first registration €70. Not in the online renewal service (GOVCY-ONLINE-RENEWAL)."
     },
     {
       "id": "AIDA-CY-TP-2025",
@@ -1673,9 +1687,9 @@
       },
       "url": "",
       "kind": "practice",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-15",
       "openedInResearch": true,
-      "note": "The project's partner, who helps applicants (her name is not shown in the app, D93). Recorded from the call of 2026-11-04 (D95, D97 in docs/DECISIONS.md) and her comments of 2026-10-29: the date on the ARC is the start of residence — in her Figma comments of 2026-11-05 (D99): the Alien Registration Certificate, the yellow A4 sheet, not the residence permit card; without an ARC while living legally it is temporary protection or study, which do not count; the BCS mark on the main applicant's ARC is accepted instead of the BCS certificate and the spouse attaches a copy of it; the company's email «your company is on the list» is the fallback; for ordinary naturalisation absences up to 90 days a year do not interrupt the residence period; children are registered as citizens after the parent's ID card; on the family branch of fast track the employee files first as the main applicant and the family member right after (Figma comments 2026-11-05, D100). Practice of one person: probable at most, never confirmed. Answers of 2026-11-06 in the tracker (q66–q72): the €500 is paid at the same District Administration, no appointment; at the court the stamps cost €9, no appointment; the time for the ID number is not regulated; the ID card is by online booking; children (M126) — after the parent's ID card, fee €80, decision from 8 months; the old ARC is handed in to migration; the bank guarantee is returned after the person it covers becomes a citizen, by email to migration@md.mip.gov.cy with the passport, the guarantee form and an application, no set time; ordinary naturalisation has the same steps. q72: children's birth certificates were asked with M127 in her own case — conflicts with D97, not in the rules until the owner decides. Meeting with the owner 2026-11-14 (D212, D213): q87 — filing appointments on weekdays from 8 to 14, public holidays are non-working; q92 — the Greek and civic exam certificates have no validity term («Сроков годности нет»); q93 — the Ministry of the Interior accepts the ΚΕΓ (Ελληνομάθεια) certificate, no refusals; people mostly sit it at the University of Cyprus in May. Tracker comments of 2026-11-12 and 2026-11-16 (q57, q74–q90): the social contributions certificate by email to the district Social Insurance office or in person at a ΚΕΠ, 5 years of it and of tax returns (not regulated); the newspaper notice ordered by email to a daily (Alithia, Cyprus Mail, Haravgi, O Phileleftheros, Politis), about €50, an invoice and then the publication days; in towns mukhtars are by quarter, no appointment, usually a donation, certified on the spot; the Cyprus criminal record online or in person alike, the same day to two weeks; first BCS permit — the same 6 and 4 months as for general employment, Cyprus medical tests submitted right away; documents from Russia accepted without an apostille, from Ukraine and Belarus with one; Soviet-era certificates — a duplicate, apostilled, then translated; the refusal letter states the reason, and after refusals for too few days or integration people mostly file again; days in the north after a crossing are absence and show in the migration printout, the fast track interview does not ask about the north; children's birth certificates are asked for children under 18 (q75). 22.11.2026: name rewritten for a person without context (owner's remark at the show, step 18a). Tracker answer of 2026-12-07 (q112): a family member may file on the family branch after the main applicant while the main application is under consideration; after the decision — unclear, not stated officially, no precedents known. Tracker q49 (2026-11-03, addendum 2026-12-07), checks before filing: passport validity and the previous passports for all the years in Cyprus; the criminal record's validity; the BCS certificate or the BCS mark on the permit (she says «пинк-слип»; 2026-11-05 — the ARC); social insurance and tax returns for the whole period needed. Tracker answers of 2026-12-13: q104 — the Cyprus criminal record is mostly taken in person, sometimes made on the spot, sometimes a wait, two weeks the longest she knows; q59 — at the interview applicants bring whatever they can, no confirmation it helps; the interview is in Nicosia (a Google Maps place «Citizenship interview», not an official address); q111 — the Greek exam May 2027 dates she gave are the Centre's dates for Greece and abroad (the Cyprus days are announced separately); q114 — the asterisk on the Nicosia airport question was accidental."
+      "note": "The project's partner, who helps applicants (her name is not shown in the app, D93). Recorded from the call of 2026-11-04 (D95, D97 in docs/DECISIONS.md) and her comments of 2026-10-29: the date on the ARC is the start of residence — in her Figma comments of 2026-11-05 (D99): the Alien Registration Certificate, the yellow A4 sheet, not the residence permit card; without an ARC while living legally it is temporary protection or study, which do not count; the BCS mark on the main applicant's ARC is accepted instead of the BCS certificate and the spouse attaches a copy of it; the company's email «your company is on the list» is the fallback; for ordinary naturalisation absences up to 90 days a year do not interrupt the residence period; children are registered as citizens after the parent's ID card; on the family branch of fast track the employee files first as the main applicant and the family member right after (Figma comments 2026-11-05, D100). Practice of one person: probable at most, never confirmed. Answers of 2026-11-06 in the tracker (q66–q72): the €500 is paid at the same District Administration, no appointment; at the court the stamps cost €9, no appointment; the time for the ID number is not regulated; the ID card is by online booking; children (M126) — after the parent's ID card, fee €80, decision from 8 months; the old ARC is handed in to migration; the bank guarantee is returned after the person it covers becomes a citizen, by email to migration@md.mip.gov.cy with the passport, the guarantee form and an application, no set time; ordinary naturalisation has the same steps. q72: children's birth certificates were asked with M127 in her own case — conflicts with D97, not in the rules until the owner decides. Meeting with the owner 2026-11-14 (D212, D213): q87 — filing appointments on weekdays from 8 to 14, public holidays are non-working; q92 — the Greek and civic exam certificates have no validity term («Сроков годности нет»); q93 — the Ministry of the Interior accepts the ΚΕΓ (Ελληνομάθεια) certificate, no refusals; people mostly sit it at the University of Cyprus in May. Tracker comments of 2026-11-12 and 2026-11-16 (q57, q74–q90): the social contributions certificate by email to the district Social Insurance office or in person at a ΚΕΠ, 5 years of it and of tax returns (not regulated); the newspaper notice ordered by email to a daily (Alithia, Cyprus Mail, Haravgi, O Phileleftheros, Politis), about €50, an invoice and then the publication days; in towns mukhtars are by quarter, no appointment, usually a donation, certified on the spot; the Cyprus criminal record online or in person alike, the same day to two weeks; first BCS permit — the same 6 and 4 months as for general employment, Cyprus medical tests submitted right away; documents from Russia accepted without an apostille, from Ukraine and Belarus with one; Soviet-era certificates — a duplicate, apostilled, then translated; the refusal letter states the reason, and after refusals for too few days or integration people mostly file again; days in the north after a crossing are absence and show in the migration printout, the fast track interview does not ask about the north; children's birth certificates are asked for children under 18 (q75). 22.11.2026: name rewritten for a person without context (owner's remark at the show, step 18a). Tracker answer of 2026-12-07 (q112): a family member may file on the family branch after the main applicant while the main application is under consideration; after the decision — unclear, not stated officially, no precedents known. Tracker q49 (2026-11-03, addendum 2026-12-07), checks before filing: passport validity and the previous passports for all the years in Cyprus; the criminal record's validity; the BCS certificate or the BCS mark on the permit (she says «пинк-слип»; 2026-11-05 — the ARC); social insurance and tax returns for the whole period needed. Tracker answers of 2026-12-13: q104 — the Cyprus criminal record is mostly taken in person, sometimes made on the spot, sometimes a wait, two weeks the longest she knows; q59 — at the interview applicants bring whatever they can, no confirmation it helps; the interview is in Nicosia (a Google Maps place «Citizenship interview», not an official address); q111 — the Greek exam May 2027 dates she gave are the Centre's dates for Greece and abroad (the Cyprus days are announced separately); q114 — the asterisk on the Nicosia airport question was accidental. Tracker answer of 2026-12-14 (q116) and her chat with the owner of 14–15.12 (D360): certificates issued in the USSR are accepted without an apostille from any former republic, Ukraine too (a Belarusian one with no problems); a Soviet-style form issued after the USSR needs a duplicate with an apostille (a Kyrgyz case); some lawyers ask Ukrainians for a repeat certificate when the passport says Ukraine and the certificate USSR — no official requirement, by choice; keep the spelling of the name the same in every translation. q117 (2026-12-14): the affidavit on the mother's change of surname is not officially required, but her clients were asked for it."
     },
     {
       "id": "GOVCY-ID-SERVICE",
@@ -2103,7 +2117,7 @@
       "name": {
         "ru": "Служба экзаменов Кипра: греческий, май 2026",
         "en": "Cyprus Examinations Service: Greek, May 2026",
-        "uk": "Служба іспитів Кіпру: грецька, травень 2026"
+        "uk": "Служба іспитів Кіпру: грецька мова, травень 2026"
       },
       "url": "https://enimerosi.moec.gov.cy/archeia/1/ypp19692a",
       "kind": "official",
@@ -2143,85 +2157,85 @@
       "id": "VISITCYPRUS-HOLIDAYS",
       "title": "Deputy Ministry of Tourism (official tourism portal): time, working hours and public holidays",
       "name": {
-        "ru": "Министерство туризма Кипра: рабочие часы и праздники",
+        "ru": "Замминистерство туризма Кипра: рабочие часы и праздники",
         "en": "Cyprus Deputy Ministry of Tourism: working hours and public holidays",
-        "uk": "Міністерство туризму Кіпру: робочі години і свята"
+        "uk": "Віцеміністерство туризму Кіпру: робочі години і свята"
       },
       "url": "https://www.visitcyprus.com/useful-info/time-working-hours-holidays/",
       "kind": "official",
       "checkedAt": "2026-12-01",
       "openedInResearch": true,
-      "note": "Re-read 2026-12-01 by rules-researcher (WebFetch, EN) for the practice gaps (spec/research/59): the same fixed-date list, «April 1st – National Anniversary Day», «October 28th – Greek National Anniversary Day»; Tsiknopempti is not in the list and not mentioned on the page; «All public services, private enterprises, banks and shops are closed on Public Holidays». Re-read 2026-11-28 by rules-researcher (WebFetch, EN) for the practice bank: «GMT+2», public services Monday to Friday, the same fixed-date list (1 Jan, 6 Jan, 25 Mar, 1 Apr, 1 May, 15 Aug, 1 Oct, 28 Oct, 24-26 Dec), Green Monday 23/2 in 2026. Read 2026-11-21 in the in-app browser, EN and GR (https://www.visitcyprus.com/el/el-practical-information/time-working-hour-holidays-2); the site calls itself «THE OFFICIAL PORTAL OF CYPRUS TOURISM», Deputy Ministry of Tourism. «Public service operating hours are flexible all year round. Operating days are from Monday to Friday, starting between 07:30 – 08:30 and closing between 15:00 – 16:00.» «The days listed below are Public Holidays in Cyprus. All public services, private enterprises, banks and shops are closed on Public Holidays … Banks are closed on Easter Tuesday but not on Christmas Eve.» Fixed: 1 Jan, 6 Jan, 25 Mar, 1 Apr, 1 May, 15 Aug, 1 Oct, 28 Oct, 24, 25, 26 Dec; movable: Green Monday, Good Friday, Easter Monday, Pentecost Monday (Kataklysmos). EN table 2025–2029 and GR table 2023–2027 of the movable days; GR typos «3/52» (2024 Good Friday, 3/5) and «12/5» (2026 Easter Sunday, 12/4). Names on the EN page (rules-researcher and qa-verifier, 2026-11-28): 1 Jan New Year’s Day, 6 Jan Epiphany, 25 Mar Greek National Day, 1 Apr National Anniversary Day, 1 May Labour Day, 15 Aug Assumption, 1 Oct Cyprus Independence Day, 28 Oct Greek National Anniversary Day, 24 Dec Christmas Eve, 25 Dec Christmas Day, 26 Dec Boxing Day; clocks change on the last Sunday of March and of October; Green Monday 3/3 in 2025, 23/2 in 2026, 15/3 in 2027. Re-read 2026-11-28 (second round of the practice bank, WebFetch): list entries «Variable – Green Monday (50 Days before Greek Orthodox Easter)», «Variable – Good Friday (Greek Orthodox Church)», «Variable – Easter Monday (Greek Orthodox Church)», «Variable – Pentecost – Kataklysmos (Festival of the Flood)»; the page has no further description of Kataklysmos."
+      "note": "Re-read 2026-12-01 by rules-researcher (WebFetch, EN) for the practice gaps (spec/research/59): the same fixed-date list, «April 1st – National Anniversary Day», «October 28th – Greek National Anniversary Day»; Tsiknopempti is not in the list and not mentioned on the page; «All public services, private enterprises, banks and shops are closed on Public Holidays». Re-read 2026-11-28 by rules-researcher (WebFetch, EN) for the practice bank: «GMT+2», public services Monday to Friday, the same fixed-date list (1 Jan, 6 Jan, 25 Mar, 1 Apr, 1 May, 15 Aug, 1 Oct, 28 Oct, 24-26 Dec), Green Monday 23/2 in 2026. Read 2026-11-21 in the in-app browser, EN and GR (https://www.visitcyprus.com/el/el-practical-information/time-working-hour-holidays-2); the site calls itself «THE OFFICIAL PORTAL OF CYPRUS TOURISM», Deputy Ministry of Tourism. «Public service operating hours are flexible all year round. Operating days are from Monday to Friday, starting between 07:30 – 08:30 and closing between 15:00 – 16:00.» «The days listed below are Public Holidays in Cyprus. All public services, private enterprises, banks and shops are closed on Public Holidays … Banks are closed on Easter Tuesday but not on Christmas Eve.» Fixed: 1 Jan, 6 Jan, 25 Mar, 1 Apr, 1 May, 15 Aug, 1 Oct, 28 Oct, 24, 25, 26 Dec; movable: Green Monday, Good Friday, Easter Monday, Pentecost Monday (Kataklysmos). EN table 2025–2029 and GR table 2023–2027 of the movable days; GR typos «3/52» (2024 Good Friday, 3/5) and «12/5» (2026 Easter Sunday, 12/4). Names on the EN page (rules-researcher and qa-verifier, 2026-11-28): 1 Jan New Year’s Day, 6 Jan Epiphany, 25 Mar Greek National Day, 1 Apr National Anniversary Day, 1 May Labour Day, 15 Aug Assumption, 1 Oct Cyprus Independence Day, 28 Oct Greek National Anniversary Day, 24 Dec Christmas Eve, 25 Dec Christmas Day, 26 Dec Boxing Day; clocks change on the last Sunday of March and of October; Green Monday 3/3 in 2025, 23/2 in 2026, 15/3 in 2027. Re-read 2026-11-28 (second round of the practice bank, WebFetch): list entries «Variable – Green Monday (50 Days before Greek Orthodox Easter)», «Variable – Good Friday (Greek Orthodox Church)», «Variable – Easter Monday (Greek Orthodox Church)», «Variable – Pentecost – Kataklysmos (Festival of the Flood)»; the page has no further description of Kataklysmos. 24.12.2026 (r82): RU and UA name — the Deputy Ministry (Υφυπουργείο), «Замминистерство» / «Віцеміністерство», as the EN name and spec/research/67, row 15."
     },
     {
       "id": "VISITCYPRUS-ABOUT",
       "title": "Deputy Ministry of Tourism (visitcyprus.com): About Cyprus",
       "name": {
-        "ru": "Министерство туризма Кипра: о Кипре",
+        "ru": "Замминистерство туризма Кипра: о Кипре",
         "en": "Cyprus Deputy Ministry of Tourism: about Cyprus",
-        "uk": "Міністерство туризму Кіпру: про Кіпр"
+        "uk": "Віцеміністерство туризму Кіпру: про Кіпр"
       },
       "url": "https://www.visitcyprus.com/useful-info/about-cyprus/",
       "kind": "official",
       "checkedAt": "2026-12-01",
       "openedInResearch": true,
-      "note": "Re-read 2026-12-01 by rules-researcher (WebFetch, EN) for the practice gaps (spec/research/59): «Cyprus has been divided since 1974 as a result of the Turkish military invasion and occupation.»; «The areas not under the effective control of the Government of the Republic of Cyprus» are separated by a UN-controlled buffer zone; no percentage, area, population, rank among the islands, neighbours, flag or anthem on the page. Read 2026-11-28 by rules-researcher (WebFetch): «an island country in the Eastern Mediterranean»; capital Lefkosia (Nicosia); Lemesos, Larnaka, Pafos, Ammochostos District (Ayia Napa and Protaras); «The Troodos range dominates the mountainous interior»; island divided since 1974, «United Nations-controlled buffer zone». The page has no area, highest peak or rank among the islands. Wording: «Ammochostos District (Famagusta), which includes Ayia Napa and Protaras»."
+      "note": "Re-read 2026-12-01 by rules-researcher (WebFetch, EN) for the practice gaps (spec/research/59): «Cyprus has been divided since 1974 as a result of the Turkish military invasion and occupation.»; «The areas not under the effective control of the Government of the Republic of Cyprus» are separated by a UN-controlled buffer zone; no percentage, area, population, rank among the islands, neighbours, flag or anthem on the page. Read 2026-11-28 by rules-researcher (WebFetch): «an island country in the Eastern Mediterranean»; capital Lefkosia (Nicosia); Lemesos, Larnaka, Pafos, Ammochostos District (Ayia Napa and Protaras); «The Troodos range dominates the mountainous interior»; island divided since 1974, «United Nations-controlled buffer zone». The page has no area, highest peak or rank among the islands. Wording: «Ammochostos District (Famagusta), which includes Ayia Napa and Protaras». 24.12.2026 (r82): RU and UA name — the Deputy Ministry (Υφυπουργείο), «Замминистерство» / «Віцеміністерство», as the EN name and spec/research/67, row 15."
     },
     {
       "id": "VISITCYPRUS-REGIONS",
       "title": "Deputy Ministry of Tourism (visitcyprus.com): Regions and cities",
       "name": {
-        "ru": "Министерство туризма Кипра: районы и города",
+        "ru": "Замминистерство туризма Кипра: районы и города",
         "en": "Cyprus Deputy Ministry of Tourism: regions and cities",
-        "uk": "Міністерство туризму Кіпру: райони й міста"
+        "uk": "Віцеміністерство туризму Кіпру: райони й міста"
       },
       "url": "https://www.visitcyprus.com/category/discover-cyprus/regions-cities/",
       "kind": "official",
       "checkedAt": "2026-11-28",
       "openedInResearch": true,
-      "note": "Read 2026-11-28 by rules-researcher (WebFetch): regions Pafos, Lefkosia, Lemesos, Larnaka, Ammochostos, Troodos; towns Pafos, Lefkosia, Lemesos, Larnaka; Lefkosia «the only divided capital in the world»; Troodos «the island's green heart». No area or peaks on the page."
+      "note": "Read 2026-11-28 by rules-researcher (WebFetch): regions Pafos, Lefkosia, Lemesos, Larnaka, Ammochostos, Troodos; towns Pafos, Lefkosia, Lemesos, Larnaka; Lefkosia «the only divided capital in the world»; Troodos «the island's green heart». No area or peaks on the page. 24.12.2026 (r82): RU and UA name — the Deputy Ministry (Υφυπουργείο), «Замминистерство» / «Віцеміністерство», as the EN name and spec/research/67, row 15."
     },
     {
       "id": "VISITCYPRUS-CLIMATE",
       "title": "Deputy Ministry of Tourism (visitcyprus.com): Climate and weather",
       "name": {
-        "ru": "Министерство туризма Кипра: климат",
+        "ru": "Замминистерство туризма Кипра: климат",
         "en": "Cyprus Deputy Ministry of Tourism: climate",
-        "uk": "Міністерство туризму Кіпру: клімат"
+        "uk": "Віцеміністерство туризму Кіпру: клімат"
       },
       "url": "https://www.visitcyprus.com/useful-info/climate-weather",
       "kind": "official",
       "checkedAt": "2026-11-28",
       "openedInResearch": true,
-      "note": "Read 2026-11-28 by rules-researcher (WebFetch): «long dry summers from mid-May to mid-October»; mild winters December to February with short autumn and spring; January the coolest month; sea above 22°C from June to November, peak 27°C in August, 16-17°C in January-March; about six hours of sunshine a day in December and January, 11.5 hours over the six summer months; snow on the Troodos Mountains. No rainfall totals. Also: snow on Troodos usually before Christmas, February suits skiing; January about 10°C on the central plain and 3°C on higher Troodos."
+      "note": "Read 2026-11-28 by rules-researcher (WebFetch): «long dry summers from mid-May to mid-October»; mild winters December to February with short autumn and spring; January the coolest month; sea above 22°C from June to November, peak 27°C in August, 16-17°C in January-March; about six hours of sunshine a day in December and January, 11.5 hours over the six summer months; snow on the Troodos Mountains. No rainfall totals. Also: snow on Troodos usually before Christmas, February suits skiing; January about 10°C on the central plain and 3°C on higher Troodos. 24.12.2026 (r82): RU and UA name — the Deputy Ministry (Υφυπουργείο), «Замминистерство» / «Віцеміністерство», as the EN name and spec/research/67, row 15."
     },
     {
       "id": "VISITCYPRUS-LANGUAGES",
       "title": "Deputy Ministry of Tourism (visitcyprus.com): Languages and religions",
       "name": {
-        "ru": "Министерство туризма Кипра: языки и религии",
+        "ru": "Замминистерство туризма Кипра: языки и религии",
         "en": "Cyprus Deputy Ministry of Tourism: languages and religions",
-        "uk": "Міністерство туризму Кіпру: мови й релігії"
+        "uk": "Віцеміністерство туризму Кіпру: мови й релігії"
       },
       "url": "https://www.visitcyprus.com/useful-info/languages-religions",
       "kind": "official",
       "checkedAt": "2026-11-28",
       "openedInResearch": true,
-      "note": "Read 2026-11-28 by rules-researcher (WebFetch, twice): «The official languages of the island are Greek and Turkish, whilst English is widely spoken.» «French, German and Russian are also spoken within the tourism industry.» «the majority of Greek-Cypriots are Greek Orthodox Christians»; other denominations: Armenians, Maronites, Roman Catholics; «The Turkish-Cypriot community is predominantly Muslim.» No population shares."
+      "note": "Read 2026-11-28 by rules-researcher (WebFetch, twice): «The official languages of the island are Greek and Turkish, whilst English is widely spoken.» «French, German and Russian are also spoken within the tourism industry.» «the majority of Greek-Cypriots are Greek Orthodox Christians»; other denominations: Armenians, Maronites, Roman Catholics; «The Turkish-Cypriot community is predominantly Muslim.» No population shares. 24.12.2026 (r82): RU and UA name — the Deputy Ministry (Υφυπουργείο), «Замминистерство» / «Віцеміністерство», as the EN name and spec/research/67, row 15."
     },
     {
       "id": "VISITCYPRUS-CURRENCY",
       "title": "Deputy Ministry of Tourism (visitcyprus.com): Money and currency",
       "name": {
-        "ru": "Министерство туризма Кипра: деньги и валюта",
+        "ru": "Замминистерство туризма Кипра: деньги и валюта",
         "en": "Cyprus Deputy Ministry of Tourism: money and currency",
-        "uk": "Міністерство туризму Кіпру: гроші й валюта"
+        "uk": "Віцеміністерство туризму Кіпру: гроші й валюта"
       },
       "url": "https://www.visitcyprus.com/useful-info/money-currency",
       "kind": "official",
       "checkedAt": "2026-11-28",
       "openedInResearch": true,
-      "note": "Read 2026-11-28 by rules-researcher (WebFetch): euro introduced as official currency on 1 January 2008, replacing the Cyprus pound at a fixed rate of €1 = CY£0.585274; banknotes 5, 10, 20, 50, 100, 200, 500; coins 1, 2, 5, 10, 20, 50 cent, 1 and 2 euro; «One Euro is divided into 100 cent»; coins valid in every Eurozone country; all banks exchange foreign currency, Central Bank of Cyprus for detailed rates. Also on the page: «Visa and MasterCard are the most-accepted types»; «Contactless is widely used»; «Foreign currency can also be exchanged at hotels» (re-read by qa-verifier 2026-11-28)."
+      "note": "Read 2026-11-28 by rules-researcher (WebFetch): euro introduced as official currency on 1 January 2008, replacing the Cyprus pound at a fixed rate of €1 = CY£0.585274; banknotes 5, 10, 20, 50, 100, 200, 500; coins 1, 2, 5, 10, 20, 50 cent, 1 and 2 euro; «One Euro is divided into 100 cent»; coins valid in every Eurozone country; all banks exchange foreign currency, Central Bank of Cyprus for detailed rates. Also on the page: «Visa and MasterCard are the most-accepted types»; «Contactless is widely used»; «Foreign currency can also be exchanged at hotels» (re-read by qa-verifier 2026-11-28). 24.12.2026 (r82): RU and UA name — the Deputy Ministry (Υφυπουργείο), «Замминистерство» / «Віцеміністерство», as the EN name and spec/research/67, row 15."
     },
     {
       "id": "MOA-GSD-GEOLOGY",
@@ -2285,7 +2299,7 @@
       "name": {
         "ru": "Служба экзаменов Кипра: греческий 2023, место",
         "en": "Cyprus Examinations Service: Greek 2023, venue",
-        "uk": "Служба іспитів Кіпру: грецька 2023, місце"
+        "uk": "Служба іспитів Кіпру: грецька мова 2023, місце"
       },
       "url": "https://enimerosi.moec.gov.cy/archeia/1/ypp15595a",
       "kind": "official",
@@ -2313,7 +2327,7 @@
       "name": {
         "ru": "Служба экзаменов Кипра: итоги по греческому, 2026",
         "en": "Cyprus Examinations Service: Greek results, 2026",
-        "uk": "Служба іспитів Кіпру: результати з грецької, 2026"
+        "uk": "Служба іспитів Кіпру: результати з грецької мови, 2026"
       },
       "url": "https://enimerosi.moec.gov.cy/archeia/1/ypp20315a",
       "kind": "official",
@@ -2327,7 +2341,7 @@
       "name": {
         "ru": "Служба экзаменов Кипра: греческий, май 2025",
         "en": "Cyprus Examinations Service: Greek, May 2025",
-        "uk": "Служба іспитів Кіпру: грецька, травень 2025"
+        "uk": "Служба іспитів Кіпру: грецька мова, травень 2025"
       },
       "url": "https://enimerosi.moec.gov.cy/archeia/1/ypp18156a",
       "kind": "official",
@@ -2341,7 +2355,7 @@
       "name": {
         "ru": "Служба экзаменов Кипра: итоги по греческому, 2025",
         "en": "Cyprus Examinations Service: Greek results, 2025",
-        "uk": "Служба іспитів Кіпру: результати з грецької, 2025"
+        "uk": "Служба іспитів Кіпру: результати з грецької мови, 2025"
       },
       "url": "https://enimerosi.moec.gov.cy/archeia/1/ypp18842a",
       "kind": "official",
@@ -2355,7 +2369,7 @@
       "name": {
         "ru": "Служба экзаменов Кипра: греческий, май 2024",
         "en": "Cyprus Examinations Service: Greek, May 2024",
-        "uk": "Служба іспитів Кіпру: грецька, травень 2024"
+        "uk": "Служба іспитів Кіпру: грецька мова, травень 2024"
       },
       "url": "https://enimerosi.moec.gov.cy/archeia/1/ypp16664a",
       "kind": "official",
@@ -2369,7 +2383,7 @@
       "name": {
         "ru": "Служба экзаменов Кипра: итоги по греческому, 2024",
         "en": "Cyprus Examinations Service: Greek results, 2024",
-        "uk": "Служба іспитів Кіпру: результати з грецької, 2024"
+        "uk": "Служба іспитів Кіпру: результати з грецької мови, 2024"
       },
       "url": "https://enimerosi.moec.gov.cy/archeia/1/ypp17290a",
       "kind": "official",
@@ -2425,7 +2439,7 @@
       "name": {
         "ru": "Опыт основателя этого приложения: сертификат по греческому (Ελληνομάθεια)",
         "en": "Experience of this app’s founder: the Greek certificate (Ελληνομάθεια)",
-        "uk": "Досвід засновника цього застосунку: сертифікат з грецької (Ελληνομάθεια)"
+        "uk": "Досвід засновника цього застосунку: сертифікат з грецької мови (Ελληνομάθεια)"
       },
       "url": "",
       "kind": "applicant",
@@ -2453,7 +2467,7 @@
       "name": {
         "ru": "Рассказ заявителя: сертификат по греческому (Ελληνομάθεια), 2026",
         "en": "Applicant’s account: the Greek certificate (Ελληνομάθεια), 2026",
-        "uk": "Розповідь заявника: сертифікат з грецької (Ελληνομάθεια), 2026"
+        "uk": "Розповідь заявника: сертифікат з грецької мови (Ελληνομάθεια), 2026"
       },
       "url": "",
       "kind": "applicant",
@@ -2557,7 +2571,7 @@
       "kind": "official",
       "checkedAt": "2026-12-12",
       "openedInResearch": true,
-      "note": "Government portal, Ministry of Justice explanation published 24.06.2026; read 2026-12-12 in the in-app browser (UK). Repeat certificates are issued by DRATsS offices and by Ukraine's diplomatic and consular missions abroad, from the civil-status record; «свідоцтва … видані як при державній реєстрації …, так і повторно, мають однакову юридичну силу»; they may be issued to a representative with a notarised power of attorney or to a lawyer; under martial law any DRATsS office on government-controlled territory; an application can also be filed on the Diia portal, with delivery by Ukrposhta within the region. Used in document-cards fpd-ussr-ua."
+      "note": "Government portal, Ministry of Justice explanation published 24.06.2026; read 2026-12-12 in the in-app browser (UK). Repeat certificates are issued by DRATsS offices and by Ukraine's diplomatic and consular missions abroad, from the civil-status record; «свідоцтва … видані як при державній реєстрації …, так і повторно, мають однакову юридичну силу»; they may be issued to a representative with a notarised power of attorney or to a lawyer; under martial law any DRATsS office on government-controlled territory; an application can also be filed on the Diia portal, with delivery by Ukrposhta within the region. Used in document-cards birth-ussr-repeat-remote."
     },
     {
       "id": "UA-EMBASSY-CY-DOCS-REQUEST",
@@ -2571,7 +2585,7 @@
       "kind": "official",
       "checkedAt": "2026-12-12",
       "openedInResearch": true,
-      "note": "Page «Процедура витребування документів», published 17.03.2025; read 2026-12-12 in the in-app browser (UK; WebFetch gets 403 on mfa.gov.ua). «Процес витребування документів є достатньо тривалим - від 3 до 6 місяців (в даний час до 1 року). Тому наполегливо радимо вдаватися до цієї процедури лише у випадку неможливості оформлення доручення на ім'я третьої особи в Україні (рідні, знайомі, адвокат чи нотаріус), які можуть … надіслати необхідний вам документ вже протягом 7-10 днів.» «повторне свідоцтво про народження незалежно від вашого віку може бути отримане одним з батьків взагалі без будь-яких доручень». Consular fee: «За витребування документа - 18 євро»; «За витребування засвідченого документа (апостиль) - 45 євро»; plus a receipt for the apostille state fee to the State Treasury, «610 грн» on the page (may be outdated). Documents: appointment, passport for travel abroad, the form in Ukrainian in 3 copies per document. Power of attorney at the embassy (page «Вартість оформлення довіреності», published 04.03.2021, read 2026-12-12): «від 28 євро до 55 євро, залежно від змісту довіреності»; registration in the Unified Register of Powers of Attorney 18 €; paid at Bank of Cyprus. Used in document-cards fpd-ussr-ua."
+      "note": "Page «Процедура витребування документів», published 17.03.2025; read 2026-12-12 in the in-app browser (UK; WebFetch gets 403 on mfa.gov.ua). «Процес витребування документів є достатньо тривалим - від 3 до 6 місяців (в даний час до 1 року). Тому наполегливо радимо вдаватися до цієї процедури лише у випадку неможливості оформлення доручення на ім'я третьої особи в Україні (рідні, знайомі, адвокат чи нотаріус), які можуть … надіслати необхідний вам документ вже протягом 7-10 днів.» «повторне свідоцтво про народження незалежно від вашого віку може бути отримане одним з батьків взагалі без будь-яких доручень». Consular fee: «За витребування документа - 18 євро»; «За витребування засвідченого документа (апостиль) - 45 євро»; plus a receipt for the apostille state fee to the State Treasury, «610 грн» on the page (may be outdated). Documents: appointment, passport for travel abroad, the form in Ukrainian in 3 copies per document. Power of attorney at the embassy (page «Вартість оформлення довіреності», published 04.03.2021, read 2026-12-12): «від 28 євро до 55 євро, залежно від змісту довіреності»; registration in the Unified Register of Powers of Attorney 18 €; paid at Bank of Cyprus. Used in document-cards birth-ussr-repeat-remote."
     },
     {
       "id": "CARITAS-MUKHTAR-2026",
@@ -2689,99 +2703,99 @@
       "id": "VISITCYPRUS-COMMUNICATIONS",
       "title": "Deputy Ministry of Tourism (visitcyprus.com): Communications",
       "name": {
-        "ru": "Министерство туризма Кипра: связь и почта",
+        "ru": "Замминистерство туризма Кипра: связь и почта",
         "en": "Cyprus Deputy Ministry of Tourism: communications and post",
-        "uk": "Міністерство туризму Кіпру: зв’язок і пошта"
+        "uk": "Віцеміністерство туризму Кіпру: зв’язок і пошта"
       },
       "url": "https://www.visitcyprus.com/useful-info/communications",
       "kind": "official",
       "checkedAt": "2026-11-28",
       "openedInResearch": true,
-      "note": "Read 2026-11-28 by rules-researcher (WebFetch, EN; quotes as returned by the tool, other lines are its paraphrase): «dial 00357, and then the eight-digit phone number» to call Cyprus from abroad; calls within Cyprus use only the eight-digit number; to call abroad from Cyprus dial 00, then the country code and number; code list on the page: Greece 0030, Italy 0039, France 0033, Germany 0049, Malta 00356, Finland 00358, Ireland 00353, Cyprus 00357. Mail can be sent from post offices and from yellow street mailboxes; district post offices in major towns are open all day Monday to Friday; «All close on Sundays and public holidays». The page says nothing about SIM cards, roaming or emergency numbers; operators are listed in a directory on the regulator's site (ocecpr.ee.cy)."
+      "note": "Read 2026-11-28 by rules-researcher (WebFetch, EN; quotes as returned by the tool, other lines are its paraphrase): «dial 00357, and then the eight-digit phone number» to call Cyprus from abroad; calls within Cyprus use only the eight-digit number; to call abroad from Cyprus dial 00, then the country code and number; code list on the page: Greece 0030, Italy 0039, France 0033, Germany 0049, Malta 00356, Finland 00358, Ireland 00353, Cyprus 00357. Mail can be sent from post offices and from yellow street mailboxes; district post offices in major towns are open all day Monday to Friday; «All close on Sundays and public holidays». The page says nothing about SIM cards, roaming or emergency numbers; operators are listed in a directory on the regulator's site (ocecpr.ee.cy). 24.12.2026 (r82): RU and UA name — the Deputy Ministry (Υφυπουργείο), «Замминистерство» / «Віцеміністерство», as the EN name and spec/research/67, row 15."
     },
     {
       "id": "VISITCYPRUS-TRANSPORT",
       "title": "Deputy Ministry of Tourism (visitcyprus.com): Transportation",
       "name": {
-        "ru": "Министерство туризма Кипра: транспорт и дороги",
+        "ru": "Замминистерство туризма Кипра: транспорт и дороги",
         "en": "Cyprus Deputy Ministry of Tourism: transport and driving",
-        "uk": "Міністерство туризму Кіпру: транспорт і дороги"
+        "uk": "Віцеміністерство туризму Кіпру: транспорт і дороги"
       },
       "url": "https://www.visitcyprus.com/useful-info/transportation",
       "kind": "official",
       "checkedAt": "2026-11-28",
       "openedInResearch": true,
-      "note": "Read 2026-11-28 by rules-researcher (WebFetch, EN, twice; quotes as returned by the tool): «Traffic moves on the LEFT hand-side of the road, NOT on the right.» «The maximum speed limit on the motorways is 100 km/h and the lower speed limit is 65 km/h.» «The use of seat–belts is compulsory (front and back).» «Children must use the child restraint appropriate for their weight.» «Hands free during driving is mandatory.» «The law states that both the driver and passenger must wear a helmet.» «When hiring a car, the insurance is only valid within the area under the control of the Republic of Cyprus.» «Cyprus does not have a train or underground transport system.» Urban taxis «are equipped with taximeters – the use of which is obligatory.» «may enter the Republic of Cyprus only through the International Airports of Larnaka and Pafos.» Four bus types (airport transfer, interurban, urban, rural). In an accident call 112. Taxi tariffs, alcohol limit and fuel prices exist on the page but were not used (they age). Re-read by qa-verifier 2026-11-28: «Hands free during driving is mandatory. … the driver should take all necessary measures to ensure that his/her hands are free … Therefore the use of a mobile phone is strictly prohibited»."
+      "note": "Read 2026-11-28 by rules-researcher (WebFetch, EN, twice; quotes as returned by the tool): «Traffic moves on the LEFT hand-side of the road, NOT on the right.» «The maximum speed limit on the motorways is 100 km/h and the lower speed limit is 65 km/h.» «The use of seat–belts is compulsory (front and back).» «Children must use the child restraint appropriate for their weight.» «Hands free during driving is mandatory.» «The law states that both the driver and passenger must wear a helmet.» «When hiring a car, the insurance is only valid within the area under the control of the Republic of Cyprus.» «Cyprus does not have a train or underground transport system.» Urban taxis «are equipped with taximeters – the use of which is obligatory.» «may enter the Republic of Cyprus only through the International Airports of Larnaka and Pafos.» Four bus types (airport transfer, interurban, urban, rural). In an accident call 112. Taxi tariffs, alcohol limit and fuel prices exist on the page but were not used (they age). Re-read by qa-verifier 2026-11-28: «Hands free during driving is mandatory. … the driver should take all necessary measures to ensure that his/her hands are free … Therefore the use of a mobile phone is strictly prohibited». 24.12.2026 (r82): RU and UA name — the Deputy Ministry (Υφυπουργείο), «Замминистерство» / «Віцеміністерство», as the EN name and spec/research/67, row 15."
     },
     {
       "id": "VISITCYPRUS-HEALTH",
       "title": "Deputy Ministry of Tourism (visitcyprus.com): Health and safety",
       "name": {
-        "ru": "Министерство туризма Кипра: здоровье и безопасность",
+        "ru": "Замминистерство туризма Кипра: здоровье и безопасность",
         "en": "Cyprus Deputy Ministry of Tourism: health and safety",
-        "uk": "Міністерство туризму Кіпру: здоров’я і безпека"
+        "uk": "Віцеміністерство туризму Кіпру: здоров’я і безпека"
       },
       "url": "https://www.visitcyprus.com/useful-info/health-safety",
       "kind": "official",
       "checkedAt": "2026-11-28",
       "openedInResearch": true,
-      "note": "Read 2026-11-28 by rules-researcher (WebFetch, EN; quotes as returned by the tool, other lines are its paraphrase): «In case of emergency: 112.»; 112 for ambulance, fire service and police; pharmacies are marked by a green cross; phone use while driving is strictly prohibited, hands-free use is mandatory; in an accident call 112 immediately. The page does not mention the EHIC, forest fires, snakes or 199. Hospital numbers, on-call doctor lines, pharmacy hours and the vaccination remark were not used (they age)."
+      "note": "Read 2026-11-28 by rules-researcher (WebFetch, EN; quotes as returned by the tool, other lines are its paraphrase): «In case of emergency: 112.»; 112 for ambulance, fire service and police; pharmacies are marked by a green cross; phone use while driving is strictly prohibited, hands-free use is mandatory; in an accident call 112 immediately. The page does not mention the EHIC, forest fires, snakes or 199. Hospital numbers, on-call doctor lines, pharmacy hours and the vaccination remark were not used (they age). 24.12.2026 (r82): RU and UA name — the Deputy Ministry (Υφυπουργείο), «Замминистерство» / «Віцеміністерство», as the EN name and spec/research/67, row 15."
     },
     {
       "id": "VISITCYPRUS-ENTRY",
       "title": "Deputy Ministry of Tourism (visitcyprus.com): Entry requirements",
       "name": {
-        "ru": "Министерство туризма Кипра: условия въезда",
+        "ru": "Замминистерство туризма Кипра: условия въезда",
         "en": "Cyprus Deputy Ministry of Tourism: entry requirements",
-        "uk": "Міністерство туризму Кіпру: умови в’їзду"
+        "uk": "Віцеміністерство туризму Кіпру: умови в’їзду"
       },
       "url": "https://www.visitcyprus.com/useful-info/entry-requirements",
       "kind": "official",
       "checkedAt": "2026-11-28",
       "openedInResearch": true,
-      "note": "Read 2026-11-28 by rules-researcher (WebFetch, EN, twice; quotes as returned by the tool): «a member of the EU since May 01, 2004»; citizens of EU countries, Switzerland, Iceland, Liechtenstein and Norway «may enter Cyprus with their national identity card, provided there is a photograph»; legal entry points «Larnaka and Pafos International Airports / seaports of Lemesos (Limassol), Larnaka (Larnaca), Pafos (Paphos) and Latsi»; «the Ministry of Foreign Affairs is the Ministry in charge of consular and entry requirement matters.» Pets from EU states need «either a passport or an Animal Health Certificate» (paraphrase). The page does not mention Schengen, ETIAS or a currency declaration and shows no update date (© 2025). Customs allowance of €430 and the visa list were not used."
+      "note": "Read 2026-11-28 by rules-researcher (WebFetch, EN, twice; quotes as returned by the tool): «a member of the EU since May 01, 2004»; citizens of EU countries, Switzerland, Iceland, Liechtenstein and Norway «may enter Cyprus with their national identity card, provided there is a photograph»; legal entry points «Larnaka and Pafos International Airports / seaports of Lemesos (Limassol), Larnaka (Larnaca), Pafos (Paphos) and Latsi»; «the Ministry of Foreign Affairs is the Ministry in charge of consular and entry requirement matters.» Pets from EU states need «either a passport or an Animal Health Certificate» (paraphrase). The page does not mention Schengen, ETIAS or a currency declaration and shows no update date (© 2025). Customs allowance of €430 and the visa list were not used. 24.12.2026 (r82): RU and UA name — the Deputy Ministry (Υφυπουργείο), «Замминистерство» / «Віцеміністерство», as the EN name and spec/research/67, row 15."
     },
     {
       "id": "VISITCYPRUS-GASTRONOMY",
       "title": "Deputy Ministry of Tourism (visitcyprus.com): Gastronomy",
       "name": {
-        "ru": "Министерство туризма Кипра: кухня",
+        "ru": "Замминистерство туризма Кипра: кухня",
         "en": "Cyprus Deputy Ministry of Tourism: gastronomy",
-        "uk": "Міністерство туризму Кіпру: кухня"
+        "uk": "Віцеміністерство туризму Кіпру: кухня"
       },
       "url": "https://www.visitcyprus.com/discover-cyprus/gastronomy",
       "kind": "official",
       "checkedAt": "2026-11-28",
       "openedInResearch": true,
-      "note": "Read 2026-11-28 by rules-researcher (WebFetch, EN; quotes as returned by the tool, other lines are its paraphrase): meze is «a variety of small dishes that combine to create a feast»; afelia is a pork dish, pork shoulder cubes marinated in red dry wine; roast goat meat is a separate recipe; olive oil is «liquid gold»; the page does not describe halloumi, zivania, commandaria, loukoumi, souvlaki or koupepia."
+      "note": "Read 2026-11-28 by rules-researcher (WebFetch, EN; quotes as returned by the tool, other lines are its paraphrase): meze is «a variety of small dishes that combine to create a feast»; afelia is a pork dish, pork shoulder cubes marinated in red dry wine; roast goat meat is a separate recipe; olive oil is «liquid gold»; the page does not describe halloumi, zivania, commandaria, loukoumi, souvlaki or koupepia. 24.12.2026 (r82): RU and UA name — the Deputy Ministry (Υφυπουργείο), «Замминистерство» / «Віцеміністерство», as the EN name and spec/research/67, row 15."
     },
     {
       "id": "VISITCYPRUS-LOCAL-DRINKS",
       "title": "Deputy Ministry of Tourism (visitcyprus.com): Local drinks",
       "name": {
-        "ru": "Министерство туризма Кипра: местные напитки",
+        "ru": "Замминистерство туризма Кипра: местные напитки",
         "en": "Cyprus Deputy Ministry of Tourism: local drinks",
-        "uk": "Міністерство туризму Кіпру: місцеві напої"
+        "uk": "Віцеміністерство туризму Кіпру: місцеві напої"
       },
       "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-drinks",
       "kind": "official",
       "checkedAt": "2026-11-28",
       "openedInResearch": true,
-      "note": "Read 2026-11-28 by rules-researcher (WebFetch, EN; quotes as returned by the tool, other lines are its paraphrase): Commandaria, a sweet dessert wine that «can lay claim to the world's oldest wine still in production»; Zivania, a «potent 'firewater' spirit», made from «the glut of grapes»; Cyprus coffee «served in tiny demitasse cups due to its strength»; Frappe is iced coffee; Airani is a yogurt drink; Soumada is a warming almond drink for colder months. Wine tradition «dates back over 4,000 years»."
+      "note": "Read 2026-11-28 by rules-researcher (WebFetch, EN; quotes as returned by the tool, other lines are its paraphrase): Commandaria, a sweet dessert wine that «can lay claim to the world's oldest wine still in production»; Zivania, a «potent 'firewater' spirit», made from «the glut of grapes»; Cyprus coffee «served in tiny demitasse cups due to its strength»; Frappe is iced coffee; Airani is a yogurt drink; Soumada is a warming almond drink for colder months. Wine tradition «dates back over 4,000 years». 24.12.2026 (r82): RU and UA name — the Deputy Ministry (Υφυπουργείο), «Замминистерство» / «Віцеміністерство», as the EN name and spec/research/67, row 15."
     },
     {
       "id": "VISITCYPRUS-LOCAL-PRODUCE",
       "title": "Deputy Ministry of Tourism (visitcyprus.com): Local produce",
       "name": {
-        "ru": "Министерство туризма Кипра: местные продукты",
+        "ru": "Замминистерство туризма Кипра: местные продукты",
         "en": "Cyprus Deputy Ministry of Tourism: local produce",
-        "uk": "Міністерство туризму Кіпру: місцеві продукти"
+        "uk": "Віцеміністерство туризму Кіпру: місцеві продукти"
       },
       "url": "https://www.visitcyprus.com/discover-cyprus/food-drink/local-produce",
       "kind": "official",
       "checkedAt": "2026-11-28",
       "openedInResearch": true,
-      "note": "Read 2026-11-28 by rules-researcher (WebFetch, EN; quotes as returned by the tool): halloumi «made using goat and sheep's milk»; the page does not state its protected status and does not name cow's milk. Also on the page: carob pods and syrup in desserts, olive oil «world renowned», wildflower honey, aromatic sausages; loukoumi is not mentioned."
+      "note": "Read 2026-11-28 by rules-researcher (WebFetch, EN; quotes as returned by the tool): halloumi «made using goat and sheep's milk»; the page does not state its protected status and does not name cow's milk. Also on the page: carob pods and syrup in desserts, olive oil «world renowned», wildflower honey, aromatic sausages; loukoumi is not mentioned. 24.12.2026 (r82): RU and UA name — the Deputy Ministry (Υφυπουργείο), «Замминистерство» / «Віцеміністерство», as the EN name and spec/research/67, row 15."
     },
     {
       "id": "OCECPR-HOME",
@@ -3263,29 +3277,29 @@
       "id": "VISITCYPRUS-SALT-LAKE",
       "title": "Deputy Ministry of Tourism (visitcyprus.com): Larnaka (Larnaca) Salt Lake",
       "name": {
-        "ru": "Министерство туризма Кипра: Солёное озеро Ларнаки",
+        "ru": "Замминистерство туризма Кипра: Солёное озеро Ларнаки",
         "en": "Cyprus Deputy Ministry of Tourism: Larnaka Salt Lake",
-        "uk": "Міністерство туризму Кіпру: Солоне озеро Ларнаки"
+        "uk": "Віцеміністерство туризму Кіпру: Солоне озеро Ларнаки"
       },
       "url": "https://visitcyprus.com/?p=469487",
       "kind": "official",
       "checkedAt": "2026-12-02",
       "openedInResearch": true,
-      "note": "Read 2026-12-02 by rules-researcher (WebFetch, EN; quotes as returned by the tool): page title «Larnaka (Larnaca) Salt Lake - Visit Cyprus»; «the second largest salt-lake in Cyprus and measures 2,2 square kilometres»; the lake fills with water in winter (tool paraphrase) and hosts «thousands of flamingos that stay between November and March», with wild ducks and other water birds; «Located southwest of Larnaka town and east of the villages of Meneou and Dromolaxia». The short link opens the page; its permalink is probably https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake-2/ (inferred by the tool from the breadcrumbs, not opened)."
+      "note": "Read 2026-12-02 by rules-researcher (WebFetch, EN; quotes as returned by the tool): page title «Larnaka (Larnaca) Salt Lake - Visit Cyprus»; «the second largest salt-lake in Cyprus and measures 2,2 square kilometres»; the lake fills with water in winter (tool paraphrase) and hosts «thousands of flamingos that stay between November and March», with wild ducks and other water birds; «Located southwest of Larnaka town and east of the villages of Meneou and Dromolaxia». The short link opens the page; its permalink is probably https://www.visitcyprus.com/discover-cyprus/nature/excursions/larnaka-larnaca-salt-lake-2/ (inferred by the tool from the breadcrumbs, not opened). 24.12.2026 (r82): RU and UA name — the Deputy Ministry (Υφυπουργείο), «Замминистерство» / «Віцеміністерство», as the EN name and spec/research/67, row 15."
     },
     {
       "id": "VISITCYPRUS-OMODOS",
       "title": "Deputy Ministry of Tourism (visitcyprus.com): Omodos village",
       "name": {
-        "ru": "Министерство туризма Кипра: деревня Омодос",
+        "ru": "Замминистерство туризма Кипра: деревня Омодос",
         "en": "Cyprus Deputy Ministry of Tourism: Omodos village",
-        "uk": "Міністерство туризму Кіпру: село Омодос"
+        "uk": "Віцеміністерство туризму Кіпру: село Омодос"
       },
       "url": "https://www.visitcyprus.com/?p=472616",
       "kind": "official",
       "checkedAt": "2026-12-02",
       "openedInResearch": true,
-      "note": "Read 2026-12-02 by rules-researcher (WebFetch, EN; quotes as returned by the tool): page title «Omodos village - Visit Cyprus»; «Located in the Lemesos (Limassol) district»; «wine producing village»; «sits at an altitude of 800 metres on the Troodos mountain range»; «Famous for its wine, Zivania spirit, handmade narrow-knit lacing and 'arkatena' bread»; «the monastery of Timios Stavros (Holy Cross), with its old icons and impressive woodcarvings»."
+      "note": "Read 2026-12-02 by rules-researcher (WebFetch, EN; quotes as returned by the tool): page title «Omodos village - Visit Cyprus»; «Located in the Lemesos (Limassol) district»; «wine producing village»; «sits at an altitude of 800 metres on the Troodos mountain range»; «Famous for its wine, Zivania spirit, handmade narrow-knit lacing and 'arkatena' bread»; «the monastery of Timios Stavros (Holy Cross), with its old icons and impressive woodcarvings». 24.12.2026 (r82): RU and UA name — the Deputy Ministry (Υφυπουργείο), «Замминистерство» / «Віцеміністерство», as the EN name and spec/research/67, row 15."
     },
     {
       "id": "UNESCO-ICH-TSIATTISTA",
@@ -3510,6 +3524,132 @@
       "checkedAt": "2026-12-07",
       "openedInResearch": true,
       "note": "Read 2026-12-07 in the in-app browser (Greek page; the English one has no koumbaros lines). «Οι κουμπάροι χορεύουν τα ρούχα του γαμπρού σ’ ένα πανέρι.» «Κατά τη διάρκεια του μυστηρίου όλοι οι κουμπάροι άλλαζαν βέρες.» A folklore page in the past tense; no author or date shown."
+    },
+    {
+      "id": "RU-143FZ-ART9",
+      "title": "Federal Law 143-FZ «On civil status acts», art. 9 (repeat certificate), as amended 04.08.2026",
+      "name": {
+        "ru": "ФЗ 143 «Об актах гражданского состояния», ст. 9",
+        "en": "Russian law on civil status acts, art. 9",
+        "uk": "Закон Росії про акти цивільного стану, ст. 9"
+      },
+      "url": "https://www.consultant.ru/document/cons_doc_LAW_16758/1b062c16d27cfdeecb6e2dd2fcc76e226df3c11f/",
+      "kind": "official",
+      "checkedAt": "2026-12-15",
+      "openedInResearch": true,
+      "note": "Text of the federal law (ConsultantPlus, version of 04.08.2026), read 2026-12-15 in the in-app browser (RU). P. 4: a person applying in person gets the repeat certificate «в день обращения» from the record in the Unified State Register of civil status records (ЕГР ЗАГС); if the record is not there, the paper record is checked, with no term in days. P. 2: the repeat certificate goes to the person or to «иному лицу в случае представления нотариально удостоверенной доверенности». P. 5: the request and the issue may go through a multifunctional centre (МФЦ). Used in document-cards birth-ussr-repeat-remote (spec/research/63, «15.12, вечер»)."
+    },
+    {
+      "id": "RU-MOS-ZAGS-REPEAT",
+      "title": "Moscow city portal: how to restore documents issued by a civil registry office",
+      "name": {
+        "ru": "Портал Москвы: повторные документы ЗАГС",
+        "en": "Moscow city portal: repeat civil registry documents",
+        "uk": "Портал Москви: повторні документи РАЦС"
+      },
+      "url": "https://www.mos.ru/otvet-dokumenti/kak-vosstanovit-dokumenty-vydannye-v-zagse/",
+      "kind": "official",
+      "checkedAt": "2026-12-15",
+      "openedInResearch": true,
+      "note": "mos.ru instruction «Как восстановить документы, выданные в загсе», read 2026-12-15 in the in-app browser (RU). For a document issued in Russia: apply at any «Мои документы» centre in Moscow by appointment; «в случае наличия сведений в Едином государственном реестре … выдается в день обращения, в иных случаях … не позднее чем через 30 дней»; a representative with a notarised power of attorney may apply. These are Moscow's terms; no federal number for the paper-record check was found. Used in document-cards birth-ussr-repeat-remote."
+    },
+    {
+      "id": "RU-MID-REPEAT-CERT",
+      "title": "Russian Foreign Ministry consular portal: repeat civil status certificate at a mission abroad",
+      "name": {
+        "ru": "МИД России: повторное свидетельство за рубежом",
+        "en": "Russian Foreign Ministry: repeat certificate abroad",
+        "uk": "МЗС Росії: повторне свідоцтво за кордоном"
+      },
+      "url": "https://www.kdmid.ru/cons/registration-of-acts-of-civil-status/repeated-certificate-of-state-registration-of-civil-status-act/",
+      "kind": "official",
+      "checkedAt": "2026-12-15",
+      "openedInResearch": true,
+      "note": "kdmid.ru, read 2026-12-15 in the in-app browser (RU). A Russian mission abroad issues a repeat certificate only «на основании находящихся в загранучреждении на хранении записей» — the same day in person, by post on a written request. A certificate whose record is in Russia is not issued there. Background for spec/research/63 («15.12, вечер»): why the card names a power of attorney, not the embassy, for a record kept in Russia."
+    },
+    {
+      "id": "RU-MID-DOC-REQUEST",
+      "title": "Russian Foreign Ministry consular portal: requesting documents from Russia through a mission",
+      "name": {
+        "ru": "МИД России: истребование документов из России",
+        "en": "Russian Foreign Ministry: requesting documents from Russia",
+        "uk": "МЗС Росії: витребування документів з Росії"
+      },
+      "url": "https://www.kdmid.ru/cons/discovery-of-documents/",
+      "kind": "official",
+      "checkedAt": "2026-12-15",
+      "openedInResearch": true,
+      "note": "kdmid.ru «Истребование документов из Российской Федерации», read 2026-12-15 in the in-app browser (RU). Missions request personal documents from Russia under the joint MFA and Ministry of Justice order No. 26686/377 of 20.12.2024; the application is filed at the mission in person; no term is given on the page. The order itself (PDF on kdmid.ru) is a scan without a text layer; its terms were not read. Background for spec/research/63: no Russia path in leadTime, the term of this route is unknown."
+    },
+    {
+      "id": "RU-MID-NOTARY-POA",
+      "title": "Russian Foreign Ministry consular portal: powers of attorney certified at a mission abroad",
+      "name": {
+        "ru": "МИД России: удостоверение доверенностей",
+        "en": "Russian Foreign Ministry: powers of attorney",
+        "uk": "МЗС Росії: посвідчення довіреностей"
+      },
+      "url": "https://www.kdmid.ru/cons/notary/certification-of-powers-of-attorney/",
+      "kind": "official",
+      "checkedAt": "2026-12-15",
+      "openedInResearch": true,
+      "note": "kdmid.ru, section «Нотариат» of consular functions abroad, read 2026-12-15 in the in-app browser (RU). Consular officers certify powers of attorney; the term must be stated, a power of attorney without a date is void; one with no term is valid for a year (Civil Code art. 186). Used in document-cards birth-ussr-repeat-remote."
+    },
+    {
+      "id": "RU-MID-CY-OFFICES",
+      "title": "Russian Foreign Ministry consular portal: Russian consular offices in Cyprus",
+      "name": {
+        "ru": "МИД России: консульские учреждения на Кипре",
+        "en": "Russian Foreign Ministry: consular offices in Cyprus",
+        "uk": "МЗС Росії: консульські установи на Кіпрі"
+      },
+      "url": "https://www.kdmid.ru/docs/cyprus/russian-consular-offices/",
+      "kind": "official",
+      "checkedAt": "2026-12-15",
+      "openedInResearch": true,
+      "note": "kdmid.ru, read 2026-12-15 in the in-app browser (RU). The Embassy of the Russian Federation in the Republic of Cyprus, Nicosia (Engomi), with a consular section. Used in document-cards birth-ussr-repeat-remote («посольство России в Никосии»)."
+    },
+    {
+      "id": "RU-MID-NOTARY",
+      "title": "Russian Foreign Ministry consular portal: notarial acts at missions abroad",
+      "name": {
+        "ru": "МИД России: нотариат за рубежом",
+        "en": "Russian Foreign Ministry: notarial acts abroad",
+        "uk": "МЗС Росії: нотаріат за кордоном"
+      },
+      "url": "https://www.kdmid.ru/cons/notary/",
+      "kind": "official",
+      "checkedAt": "2026-12-15",
+      "openedInResearch": true,
+      "note": "kdmid.ru, section «Нотариат» of consular functions abroad, read 2026-12-15 in the in-app browser (RU). «Согласно статье 1 Основ законодательства Российской Федерации о нотариате нотариальные действия от имени Российской Федерации на территории других государств совершают должностные лица консульских учреждений»; the consul «Удостоверяет сделки (в том числе договоры, завещания, доверенности)»; notarial acts are done on the day all documents are presented and the fees paid. So a power of attorney certified by the consul is a notarially certified one in the sense of 143-FZ art. 9 p. 2 (RU-143FZ-ART9). Used in document-cards birth-ussr-repeat-remote."
+    },
+    {
+      "id": "MIPMD-MEU2",
+      "title": "Migration Department: third-country family members of an EU/EEA citizen, residence card MEU2",
+      "name": {
+        "ru": "Миграционный департамент: члены семьи граждан ЕС, карта MEU2",
+        "en": "Migration Department: family members of EU citizens, MEU2 card",
+        "uk": "Міграційний департамент: члени сім’ї громадян ЄС, картка MEU2"
+      },
+      "url": "https://www.gov.cy/mip-md/en/documents/e-u-e-e-a-citizens-and-family-members-2/e-u-e-e-a-citizens-family-member-2/entry-and-residence-of-third-country-nationals-who-are-family-members-of-an-e-u-e-e-a-citizen-meu2/",
+      "kind": "official",
+      "checkedAt": "2026-12-27",
+      "openedInResearch": true,
+      "note": "Read 2026-12-27 in the in-app browser (r87). Rights «provided by the Law regarding the right of citizens of the Union and their family members to move and reside freely within the territory of the Republic» (EU, EEA and Switzerland). Family members: the spouse or civil partner, descendants under 21 or dependent, dependent ascendants. Application MEU2 within four months of entry, fee €20. «The Residence Card shall be valid for five years from the date of the issue or for the envisaged period of residence of the Union citizen, if this period is less than five years.» «The validity of the residence card shall not be affected by temporary absences not exceeding six months a year … or by one absence of a maximum of twelve consecutive months for important reasons such as pregnancy and childbirth, serious illness, study or vocational training, or a posting in another Member State or a third country. The Residence Card will be revoked when the holder’s absence exceeds these time periods.» «Family members of Union citizens enjoy free access to employment, including employed or self-employed activity.» Retention after the citizen’s death or departure, or after divorce (marriage of at least three years, one of them in Cyprus, and other cases), «exclusively on personal basis». Permanent residence after five years — card MEU3 (separate page, not read)."
+    },
+    {
+      "id": "MOI-M125",
+      "title": "MoI: Cypriot citizenship due to marriage or civil partnership with a Cypriot citizen, form M125 (posted 01.07.2025)",
+      "name": {
+        "ru": "МВД Кипра: гражданство по браку, заявление M125",
+        "en": "Ministry of Interior of Cyprus: citizenship by marriage, application form M125",
+        "uk": "МВС Кіпру: громадянство за шлюбом, заява M125"
+      },
+      "url": "https://www.gov.cy/moi/en/documents/acquisition-of-cypriot-citizenship-due-to-marriage-civil-partnership-with-a-cypriot-citizen-form-m125/",
+      "kind": "official",
+      "checkedAt": "2026-12-27",
+      "openedInResearch": true,
+      "note": "Read 2026-12-27 in the in-app browser (r87). Right to apply: persons who «have completed three years of marriage or civil partnership prior to the submission of the application and residing in the Republic (residence of the couple in the Republic for at least six months each year and the overall stay of the couple in the Republic for the past three years, which immediately precedes the date of submission of the application, should not be less than two years)», or three years of marriage or partnership while permanently residing abroad. Fee €300 and two stamps of €8,54; after approval a declaration of harmonious cohabitation. Not a naturalisation route of the app (fast track only, D127): named only in the note of cypriot_family_member, spec/research/46, section 12."
     }
   ]
 }
